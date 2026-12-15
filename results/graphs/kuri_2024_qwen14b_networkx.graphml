@@ -1,0 +1,480 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="order" attr.type="long" />
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="description" attr.type="string" />
+  <key id="d4" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d3" for="node" attr.name="clusters" attr.type="string" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;武汉锐科光纤激光技术股份有限公司&quot;">
+      <data key="d0">"COMPANY"</data>
+      <data key="d1">"武汉锐科光纤激光技术股份有限公司是一家专业从事光纤激光器及其关键器件与材料的研发、生产和销售的国家火炬计划重点高新技术企业。"&lt;SEP&gt;"武汉锐科光纤激光技术股份有限公司是一家研发和生产多种波段激光器的公司。"&lt;SEP&gt;"武汉锐科光纤激光技术股份有限公司是发布该年度报告摘要的企业。"&lt;SEP&gt;"武汉锐科光纤激光技术股份有限公司是报告中提到的上市公司。"&lt;SEP&gt;"武汉锐科光纤激光技术股份有限公司是报告中讨论的公司。"</data>
+      <data key="d2">chunk-a0cd548a6284a3977c59a21facd795e5&lt;SEP&gt;chunk-6d14d4dadc954fbbf8217d161174d0af&lt;SEP&gt;chunk-01524898b98ca9fd540cd3b1abd60fd2&lt;SEP&gt;chunk-0e9046b231150133f6a90e183bf71937&lt;SEP&gt;chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;立信会计师事务所（特殊普通合伙）&quot;">
+      <data key="d0">"SUPPLIER"</data>
+      <data key="d1">"立信会计师事务所是为公司提供年度财务报告审计服务的供应商。"</data>
+      <data key="d2">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;564,821,828 股&quot;">
+      <data key="d0">"FINANCIAL_METRIC"</data>
+      <data key="d1">"这是公司的股本数量，用于计算利润分配的基础。"</data>
+      <data key="d2">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;连续光纤激光器、脉冲光纤激光器、准连续光纤激光器、窄线宽光纤激光器、直接半导体和超快激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"这是公司的六大类产品，涵盖了从近红外波段到可见光及紫外波段的多种激光产品。"</data>
+      <data key="d2">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;2024 年年度报告摘要&quot;">
+      <data key="d0">"TIME_PERIOD"</data>
+      <data key="d1">"这是公司的年度报告摘要，涵盖了公司在 2024 年的经营情况和未来规划。"</data>
+      <data key="d2">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;连续光纤激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"连续光纤激光器是该公司的一种产品，功率范围从300W到200,000W。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;准连续光纤激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"准连续光纤激光器也是该公司生产的产品之一，功率范围为75W至15,000W。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;脉冲光纤激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"脉冲光纤激光器是公司产品的一部分，功率范围从200W到2,000W。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;窄线宽光纤激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"窄线宽光纤激光器是公司的另一款产品，功率范围为100W至2,000W。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;直接半导体激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"直接半导体激光器是公司生产的产品之一，功率从1,000W到10,000W不等。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;超快激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"超快激光器包括多种类型如红外、绿光和紫外激光器。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;单模万瓦激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"单模万瓦激光器是公司产品之一，具有高输出功率和强环境适应性。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;高脉冲能量纳秒光纤激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"高脉冲能量纳秒光纤激光器是公司的另一款产品，设计用于多种应用领域。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+    </node>
+    <node id="&quot;极致风冷2000W光纤激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"极致风冷2000W光纤激光器具有健康管理系统和模块化集成特性。"</data>
+      <data key="d2">chunk-f1ca838e336717828fb41c79389aab07</data>
+    </node>
+    <node id="&quot;2000W 光纤激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"2000W 光纤激光器是公司的产品之一，广泛应用于航空航天、汽车制造等领域。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;HWS1200A-S&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"HWS1200A-S 是公司的一款风冷三合一光纤激光器产品。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;RFL-6000-IRW&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"RFL-6000-IRW 是公司的锐智系列光纤激光器产品，应用于板材切割、焊接等领域。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;RFL-C12000HZ&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"RFL-C12000HZ 是公司的一款辉智系列光纤激光器产品，具有智能算法调控功能。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;RFL-A20000D&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"RFL-A20000D 是公司的高功率直接半导体激光器产品，适用于多种应用场合。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;C035H&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"C035H 是公司的一款极致 3000W 光纤激光器产品，广泛应用于航空航天、钢铁冶金等领域。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+    </node>
+    <node id="&quot;213NM 深紫外激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"213nm 深紫外激光器是公司的深紫外激光器产品，具有光纤倍频方案设计。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+    </node>
+    <node id="&quot;355NM 紫外固体激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"355nm 紫外固体激光器是公司的一款紫外固体激光器产品，应用于玻璃标记等领域。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937</data>
+    </node>
+    <node id="&quot;450NM 蓝光半导体激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"450nm 蓝光半导体激光器是公司的蓝光半导体激光器产品，具有水低吸收特性。"&lt;SEP&gt;"这是一种具有高吸收特性的蓝光半导体激光器产品，适用于医疗外科手术。"</data>
+      <data key="d2">chunk-0e9046b231150133f6a90e183bf71937&lt;SEP&gt;chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;锐科激光&quot;">
+      <data key="d0">"COMPANY"</data>
+      <data key="d1">"锐科激光是报告中提到的公司，专注于激光技术的研发和应用。"</data>
+      <data key="d2">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;600W 掺铥激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"这是一种功率为 600W 的掺铥激光器，广泛应用于医疗、塑料焊接和科学研究等领域。"</data>
+      <data key="d2">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;P300HA-E 小型化风冷清洗激光器&quot;">
+      <data key="d0">"PRODUCT"</data>
+      <data key="d1">"这是一种小型化的风冷清洗激光器产品，平均输出功率为 300W，主要用于激光清洗。"</data>
+      <data key="d2">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;华曙高科&quot;">
+      <data key="d0">"SUPPLIER"</data>
+      <data key="d1">"华曙高科是锐科激光的战略合作供应商之一，在激光技术领域有深入的合作关系。"</data>
+      <data key="d2">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;上海船舶工艺研究所&quot;">
+      <data key="d0">"CUSTOMER"</data>
+      <data key="d1">"上海船舶工艺研究所是锐科激光的客户，双方在激光器底层技术和应用方面进行战略合作。"</data>
+      <data key="d2">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;航天增材&quot;">
+      <data key="d0">"CUSTOMER"</data>
+      <data key="d1">"航天增材是锐科激光的战略合作客户之一，在航空航天领域有深入的合作关系。"</data>
+      <data key="d2">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;2024 年&quot;">
+      <data key="d0">"TIME_PERIOD"</data>
+      <data key="d1">"报告中提到的公司业绩和新产品发布的时间段为 2024 年。"</data>
+      <data key="d2">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+    </node>
+    <node id="&quot;2024年年度报告摘要&quot;">
+      <data key="d0">"TIME_PERIOD"</data>
+      <data key="d1">"这是公司发布的2024年的年度报告摘要，包含了财务数据和会计政策变更的信息。"</data>
+      <data key="d2">chunk-a0cd548a6284a3977c59a21facd795e5</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;《企业会计准则应用指南汇编 2024》和《企业会计准则解释第 18 号》&quot;">
+      <data key="d0">"TECHNOLOGY"</data>
+      <data key="d1">"这是公司自2024年1月1日起执行的新的会计准则，影响了公司的财务报告方式。"</data>
+      <data key="d2">chunk-a0cd548a6284a3977c59a21facd795e5</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;资产总额&quot;">
+      <data key="d0">"FINANCIAL_METRIC"</data>
+      <data key="d1">"这是公司在报告中列出的一个关键财务指标，反映了公司的总资产情况。"</data>
+      <data key="d2">chunk-a0cd548a6284a3977c59a21facd795e5</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;归属于上市公司股东的净利润&quot;">
+      <data key="d0">"FINANCIAL_METRIC"</data>
+      <data key="d1">"公司各季度扣除少数股东损益后的利润指标。"&lt;SEP&gt;"这是公司年度报告摘要中的一个重要的财务指标，表示了归属于上市股东的净收益。"</data>
+      <data key="d2">chunk-a0cd548a6284a3977c59a21facd795e5&lt;SEP&gt;chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;营业收入&quot;">
+      <data key="d0">"FINANCIAL_METRIC"</data>
+      <data key="d1">"公司各季度的总收入指标。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;归属于上市公司股东的扣除非经常性损益的净利润&quot;">
+      <data key="d0">"FINANCIAL_METRIC"</data>
+      <data key="d1">"公司各季度扣除非经常性项目影响后的净利润指标。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+    </node>
+    <node id="&quot;经营活动产生的现金流量净额&quot;">
+      <data key="d0">"FINANCIAL_METRIC"</data>
+      <data key="d1">"公司各季度经营活动产生的现金流净值。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;中国航天三江集团有限公司&quot;">
+      <data key="d0">"COMPANY"</data>
+      <data key="d1">"公司的主要股东之一，持股比例为33.80%。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;闫大鹏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"公司的一名自然人股东，其弟为闫长鹍"&lt;SEP&gt;"持有公司9.03%股份的自然人股东。"</data>
+      <data key="d2">chunk-a3a316253b5c9deb6571e81824e26466&lt;SEP&gt;chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;卢昆忠&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"持有公司2.98%股份的自然人股东，部分股份被质押。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;闫长鹍&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"公司的一名自然人股东，与另一股东闫大鹏有亲属关系"&lt;SEP&gt;"持有公司1.43%股份的自然人股东。"</data>
+      <data key="d2">chunk-a3a316253b5c9deb6571e81824e26466&lt;SEP&gt;chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;王克寒&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"持有公司1.39%股份的自然人股东。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+    </node>
+    <node id="&quot;李成&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"持有公司1.25%股份的自然人股东。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+    </node>
+    <node id="&quot;江苏新恒通投资集团有限公司&quot;">
+      <data key="d0">"COMPANY"</data>
+      <data key="d1">"持有公司0.69%股份的国有法人股东，部分股份被冻结。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+    </node>
+    <node id="&quot;香港中央结算有限公司&quot;">
+      <data key="d0">"COMPANY"</data>
+      <data key="d1">"持有公司0.62%股份的其他类型股东。"</data>
+      <data key="d2">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+    </node>
+    <node id="&quot;招商银行股份有限公司－南方中证1000交易型开放式指数证券投资基金&quot;">
+      <data key="d0">"CUSTOMER"</data>
+      <data key="d1">"持有公司0.49%股份的投资基金，属于公司的客户之一。"&lt;SEP&gt;"该基金是公司的股东之一，持股比例为0.49%"</data>
+      <data key="d2">chunk-a3a316253b5c9deb6571e81824e26466&lt;SEP&gt;chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;韩美娟&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"公司的一名自然人股东，持股比例为0.38%"</data>
+      <data key="d2">chunk-a3a316253b5c9deb6571e81824e26466</data>
+    </node>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;立信会计师事务所（特殊普通合伙）&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司聘请立信会计师事务所进行年度财务报告的审计工作，表明双方存在合作关系。"</data>
+      <data key="d6">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;564,821,828 股&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司以该股数为基础进行利润分配预案的制定。"</data>
+      <data key="d6">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;连续光纤激光器、脉冲光纤激光器、准连续光纤激光器、窄线宽光纤激光器、直接半导体和超快激光器&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司提供这些产品，表明其业务范围广泛且具有竞争力。"</data>
+      <data key="d6">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;2024 年年度报告摘要&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司发布了该年度报告摘要以供投资者了解其财务状况和发展计划。"</data>
+      <data key="d6">chunk-6d14d4dadc954fbbf8217d161174d0af</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;连续光纤激光器&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司生产多种波段的连续光纤激光器产品，功率范围广泛。"</data>
+      <data key="d6">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;准连续光纤激光器&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司还提供准连续光纤激光器，适用于精密加工和焊接等应用。"</data>
+      <data key="d6">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;脉冲光纤激光器&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司生产的脉冲光纤激光器广泛应用于切割、表面处理等领域。"</data>
+      <data key="d6">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;窄线宽光纤激光器&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司研发的窄线宽光纤激光器具有高输出功率和窄光谱特性。"</data>
+      <data key="d6">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;直接半导体激光器&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"公司生产的直接半导体激光器适用于多种焊接应用。"</data>
+      <data key="d6">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;超快激光器&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司提供各种类型的超快激光器，应用于LED、PCB等领域。"</data>
+      <data key="d6">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;单模万瓦激光器&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司的单模万瓦激光器具有高输出功率和强环境适应性。"</data>
+      <data key="d6">chunk-f1ca838e336717828fb41c79389aab07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;2000W 光纤激光器&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司提供 2000W 光纤激光器产品。"</data>
+      <data key="d6">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;HWS1200A-S&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司提供 HWS1200A-S 风冷三合一光纤激光器产品。"</data>
+      <data key="d6">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;RFL-6000-IRW&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司提供 RFL-6000-IRW 锐智系列光纤激光器产品。"</data>
+      <data key="d6">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;RFL-C12000HZ&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司提供 RFL-C12000HZ 辉智系列光纤激光器产品，具有智能算法调控功能。"</data>
+      <data key="d6">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;RFL-A20000D&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司提供 RFL-A20000D 高功率直接半导体激光器产品。"</data>
+      <data key="d6">chunk-0e9046b231150133f6a90e183bf71937</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;2024年年度报告摘要&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"公司在2024年发布了该年度的报告摘要，其中包含公司的财务信息和其他重要事项。"</data>
+      <data key="d6">chunk-a0cd548a6284a3977c59a21facd795e5</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;《企业会计准则应用指南汇编 2024》和《企业会计准则解释第 18 号》&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司根据这些新会计准则调整了其财务报表的列报方式，特别是将保证类质量保证金从销售费用调整至营业成本。"</data>
+      <data key="d6">chunk-a0cd548a6284a3977c59a21facd795e5</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;资产总额&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司在2024年的总资产有所下降，反映了公司的财务状况变化。"</data>
+      <data key="d6">chunk-a0cd548a6284a3977c59a21facd795e5</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;归属于上市公司股东的净利润&quot;">
+      <data key="d4">18.0</data>
+      <data key="d5">"公司在报告中详细列出了各季度扣除少数股东损益后的利润情况。"&lt;SEP&gt;"公司报告了其在不同时间段内的净利润情况，并显示了与前一年度相比的变化趋势。"</data>
+      <data key="d6">chunk-a0cd548a6284a3977c59a21facd795e5&lt;SEP&gt;chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;营业收入&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"公司在报告中披露了四个季度的营业收入数据。"</data>
+      <data key="d6">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;经营活动产生的现金流量净额&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司披露了四个季度的经营现金流净值，反映了公司的运营状况。"</data>
+      <data key="d6">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;中国航天三江集团有限公司&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"作为主要股东之一，持有公司33.80%的股份。"</data>
+      <data key="d6">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;闫大鹏&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"作为自然人股东，持有公司9.03%的股份。"</data>
+      <data key="d6">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;卢昆忠&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"作为自然人股东，持有2.98%的股份，并且部分股份被质押。"</data>
+      <data key="d6">chunk-01524898b98ca9fd540cd3b1abd60fd2</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;武汉锐科光纤激光技术股份有限公司&quot;" target="&quot;招商银行股份有限公司－南方中证1000交易型开放式指数证券投资基金&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"该基金是公司的主要股东之一。"</data>
+      <data key="d6">chunk-a3a316253b5c9deb6571e81824e26466</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;450NM 蓝光半导体激光器&quot;" target="&quot;锐科激光&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司在医疗外科手术领域提供这种高吸收特性的蓝光半导体激光器产品。"</data>
+      <data key="d6">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;锐科激光&quot;" target="&quot;600W 掺铥激光器&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"公司提供的掺铥激光器广泛应用于多个细分市场，如医疗、塑料焊接和科学研究等。"</data>
+      <data key="d6">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;锐科激光&quot;" target="&quot;P300HA-E 小型化风冷清洗激光器&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"这种小型化的风冷清洗激光器是公司为特定应用领域设计的产品之一。"</data>
+      <data key="d6">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;锐科激光&quot;" target="&quot;华曙高科&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"双方在激光技术底层和应用方面达成战略合作，共同拓展市场。"</data>
+      <data key="d6">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;锐科激光&quot;" target="&quot;上海船舶工艺研究所&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"公司与该研究所在多个领域进行合作，提供定制化的激光光源产品和服务。"</data>
+      <data key="d6">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;锐科激光&quot;" target="&quot;航天增材&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"双方在航空航天高端制造等领域开展战略合作，共同推动技术进步和市场拓展。"</data>
+      <data key="d6">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;锐科激光&quot;" target="&quot;2024 年&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"公司在 2024 年推出了多款新产品，并取得了显著的业绩增长。"</data>
+      <data key="d6">chunk-9c0e2eaf93267b73ff9add46b01d472f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;闫大鹏&quot;" target="&quot;闫长鹍&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"两人是兄弟关系。"</data>
+      <data key="d6">chunk-a3a316253b5c9deb6571e81824e26466</data>
+      <data key="d7">1</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,656 @@
+{
+  "5": {
+    "report_string": "# Perovskite Solar Cells Community\n\nPotential for low-cost, high-efficiency solar conversion\n\n## [\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## {\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## \"\n\n\n\n## s\n\n\n\n## u\n\n\n\n## m\n\n\n\n## m\n\n\n\n## a\n\n\n\n## r\n\n\n\n## y\n\n\n\n## \"\n\n\n\n## :\n\n\n\n##  \n\n\n\n## \"\n\n\n\n## P\n\n\n\n## e\n\n\n\n## r\n\n\n\n## o\n\n\n\n## v\n\n\n\n## s\n\n\n\n## k\n\n\n\n## i\n\n\n\n## t\n\n\n\n## e\n\n\n\n##  \n\n\n\n## S\n\n\n\n## o\n\n\n\n## l\n\n\n\n## a\n\n\n\n## r\n\n\n\n##  \n\n\n\n## C\n\n\n\n## e\n\n\n\n## l\n\n\n\n## l\n\n\n\n## s\n\n\n\n##  \n\n\n\n## (\n\n\n\n## P\n\n\n\n## S\n\n\n\n## C\n\n\n\n## s\n\n\n\n## )\n\n\n\n##  \n\n\n\n## a\n\n\n\n## s\n\n\n\n##  \n\n\n\n## t\n\n\n\n## h\n\n\n\n## e\n\n\n\n##  \n\n\n\n## c\n\n\n\n## e\n\n\n\n## n\n\n\n\n## t\n\n\n\n## r\n\n\n\n## a\n\n\n\n## l\n\n\n\n##  \n\n\n\n## e\n\n\n\n## n\n\n\n\n## t\n\n\n\n## i\n\n\n\n## t\n\n\n\n## y\n\n",
+    "report_json": {
+      "title": "Perovskite Solar Cells Community",
+      "summary": "Potential for low-cost, high-efficiency solar conversion",
+      "rating": 7.0,
+      "rating_explanation": "The impact severity rating is high due to the potential for significant advancements in solar technology and its widespread adoption, which could disrupt traditional photovoltaic industries.",
+      "findings": "[\n        {\n            \"summary\": \"Perovskite Solar Cells (PSCs) as the central entity",
+      "explanation": "The potential for low-cost"
+    },
+    "level": 1,
+    "title": "Cluster 5",
+    "edges": [
+      [
+        "\"CRYSTALLINE SILICON\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"BIPV\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"THIN FILM PHOTOVOLTAICS\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"TANDEM STRUCTURES\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"SOLVENT ENGINEERING\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"RENEWABLE ENERGY\""
+      ],
+      [
+        "\"PCE\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"2D PEROVSKITES\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"MANUFACTURING PROCESS\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"2D PEROVSKITES\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"DEVICE PERFORMANCE\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"HTL\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"STABILITY\""
+      ]
+    ],
+    "nodes": [
+      "\"RENEWABLE ENERGY\"",
+      "\"TANDEM STRUCTURES\"",
+      "\"DEVICE PERFORMANCE\"",
+      "\"2D PEROVSKITES\"",
+      "\"SOLVENT ENGINEERING\"",
+      "\"BIPV\"",
+      "\"PSCS\"",
+      "\"THIN FILM PHOTOVOLTAICS\"",
+      "\"CRYSTALLINE SILICON\""
+    ],
+    "chunk_ids": [
+      "chunk-d655a6bc3a29013e25d857eb07567c53",
+      "chunk-5f60c536f55cb65d3f2f580cf324e04c",
+      "chunk-c76efd6a0e55b6469513c17bc77e8b01",
+      "chunk-90ab7d2cc39818fa13e7bc38631de4ae",
+      "chunk-81c2ea0689def4e4caf4c8646228d9cc"
+    ],
+    "occurrence": 0.625,
+    "sub_communities": []
+  },
+  "8": {
+    "report_string": "# Perovskite Solar Cell Stability Community\n\nHydrophobic nature's role in 2D perovskites\n\n## [\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## {\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## \"\n\n\n\n## s\n\n\n\n## u\n\n\n\n## m\n\n\n\n## m\n\n\n\n## a\n\n\n\n## r\n\n\n\n## y\n\n\n\n## \"\n\n\n\n## :\n\n\n\n##  \n\n\n\n## \"\n\n\n\n## S\n\n\n\n## t\n\n\n\n## a\n\n\n\n## b\n\n\n\n## i\n\n\n\n## l\n\n\n\n## i\n\n\n\n## t\n\n\n\n## y\n\n\n\n##  \n\n\n\n## a\n\n\n\n## s\n\n\n\n##  \n\n\n\n## a\n\n\n\n##  \n\n\n\n## k\n\n\n\n## e\n\n\n\n## y\n\n\n\n##  \n\n\n\n## p\n\n\n\n## e\n\n\n\n## r\n\n\n\n## f\n\n\n\n## o\n\n\n\n## r\n\n\n\n## m\n\n\n\n## a\n\n\n\n## n\n\n\n\n## c\n\n\n\n## e\n\n\n\n##  \n\n\n\n## m\n\n\n\n## e\n\n\n\n## t\n\n\n\n## r\n\n\n\n## i\n\n\n\n## c\n\n",
+    "report_json": {
+      "title": "Perovskite Solar Cell Stability Community",
+      "summary": "Hydrophobic nature's role in 2D perovskites",
+      "rating": 7.0,
+      "rating_explanation": "The impact severity rating is moderate to high due to the critical role of perovskite solar cells in renewable energy technology and their potential for significant improvements through enhanced stability.",
+      "findings": "[\n        {\n            \"summary\": \"Stability as a key performance metric",
+      "explanation": "The hydrophobic"
+    },
+    "level": 1,
+    "title": "Cluster 8",
+    "edges": [
+      [
+        "\"HTL\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"POST-TREATMENT ANNEALING\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"ETL\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"STABILITY\"",
+        "\"TWO-STEP SPIN COATING\""
+      ],
+      [
+        "\"4 OCTAHEDRAL FRAMEWORK\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"ENCAPSULATION TECHNIQUES\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"NORMAL STRUCTURE\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"ONE-STEP SPIN COATING\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"STABILITY\"",
+        "\"Α-FAPBI3\""
+      ],
+      [
+        "\"FAPBI3\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"INVERTED STRUCTURE\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"2D PEROVSKITES\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"MATERIALS ENGINEERING\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"STABILITY\""
+      ]
+    ],
+    "nodes": [
+      "\"ONE-STEP SPIN COATING\"",
+      "\"MATERIALS ENGINEERING\"",
+      "\"ETL\"",
+      "\"NORMAL STRUCTURE\"",
+      "\"ENCAPSULATION TECHNIQUES\"",
+      "\"TWO-STEP SPIN COATING\"",
+      "\"INVERTED STRUCTURE\"",
+      "\"4 OCTAHEDRAL FRAMEWORK\"",
+      "\"STABILITY\""
+    ],
+    "chunk_ids": [
+      "chunk-d655a6bc3a29013e25d857eb07567c53",
+      "chunk-8130047c8f3fb4770ae775ad05e16988",
+      "chunk-5cf88a684699ae84f02f821cf6398d4a",
+      "chunk-48caa67f70073bdc5bf52f8f1738d1ca",
+      "chunk-90ab7d2cc39818fa13e7bc38631de4ae",
+      "chunk-d088cbe1e296a8b00f972166780f5543",
+      "chunk-fc884b66e58e79d87e17bbaa5757ff73"
+    ],
+    "occurrence": 0.875,
+    "sub_communities": []
+  },
+  "7": {
+    "report_string": "# FAPbI3 Perovskite Material and Post-Treatment Annealing\n\nThe community revolves around FAPbI3, a perovskite material used in solar cells, which requires post-treatment thermal annealing to achieve optimal stability. The relationships between these entities highlight the importance of proper processing techniques for achieving desired properties.\n\n## FAPbI3 as a key material\n\nFAPbI3, or formamidinium lead iodide, is identified as a perovskite material used in the photoactive layer of solar cells. This material's properties are crucial for the performance and efficiency of solar cells. The stability of FAPbI3 can significantly impact the overall effectiveness of these devices.\n\n## Post-treatment thermal annealing\n\nPost-treatment thermal annealing is a critical process required to ensure that FAPbI3 transitions from its δ-phase to the more stable α-phase. This process is essential for achieving optimal stability and minimizing residual PbI2, which can degrade performance over time.\n\n## Stability of pure FAPbI3\n\nPure FAPbI3 offers better thermal stability compared to other compositions but suffers from phase instability. This highlights the need for proper processing techniques such as post-treatment annealing to ensure long-term performance and reliability.\n\n## Impact of phase conversion on material properties\n\nThe text indicates that FAPbI3 requires a transition from its δ-phase to the α-phase through post-treatment thermal annealing. This phase change is critical for achieving desired material properties, including improved stability and reduced residual PbI2 content.\n\n## Role of post-treatment in ensuring complete phase conversion\n\nPost-treatment annealing ensures the complete phase conversion of FAPbI3 from its δ-phase to the α-phase. This process is essential for minimizing residual PbI2, which can negatively impact the material's stability and performance over time.",
+    "report_json": {
+      "title": "FAPbI3 Perovskite Material and Post-Treatment Annealing",
+      "summary": "The community revolves around FAPbI3, a perovskite material used in solar cells, which requires post-treatment thermal annealing to achieve optimal stability. The relationships between these entities highlight the importance of proper processing techniques for achieving desired properties.",
+      "rating": 4.0,
+      "rating_explanation": "The impact severity rating is moderate due to the critical role of FAPbI3 in solar cell technology and the necessity of post-treatment annealing for its stability.",
+      "findings": [
+        {
+          "summary": "FAPbI3 as a key material",
+          "explanation": "FAPbI3, or formamidinium lead iodide, is identified as a perovskite material used in the photoactive layer of solar cells. This material's properties are crucial for the performance and efficiency of solar cells. The stability of FAPbI3 can significantly impact the overall effectiveness of these devices."
+        },
+        {
+          "summary": "Post-treatment thermal annealing",
+          "explanation": "Post-treatment thermal annealing is a critical process required to ensure that FAPbI3 transitions from its δ-phase to the more stable α-phase. This process is essential for achieving optimal stability and minimizing residual PbI2, which can degrade performance over time."
+        },
+        {
+          "summary": "Stability of pure FAPbI3",
+          "explanation": "Pure FAPbI3 offers better thermal stability compared to other compositions but suffers from phase instability. This highlights the need for proper processing techniques such as post-treatment annealing to ensure long-term performance and reliability."
+        },
+        {
+          "summary": "Impact of phase conversion on material properties",
+          "explanation": "The text indicates that FAPbI3 requires a transition from its δ-phase to the α-phase through post-treatment thermal annealing. This phase change is critical for achieving desired material properties, including improved stability and reduced residual PbI2 content."
+        },
+        {
+          "summary": "Role of post-treatment in ensuring complete phase conversion",
+          "explanation": "Post-treatment annealing ensures the complete phase conversion of FAPbI3 from its δ-phase to the α-phase. This process is essential for minimizing residual PbI2, which can negatively impact the material's stability and performance over time."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 7",
+    "edges": [
+      [
+        "\"FAPBI3\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"POST-TREATMENT ANNEALING\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"FAPBI3\"",
+        "\"POST-TREATMENT ANNEALING\""
+      ]
+    ],
+    "nodes": [
+      "\"POST-TREATMENT ANNEALING\"",
+      "\"FAPBI3\""
+    ],
+    "chunk_ids": [
+      "chunk-5cf88a684699ae84f02f821cf6398d4a",
+      "chunk-d655a6bc3a29013e25d857eb07567c53"
+    ],
+    "occurrence": 0.25,
+    "sub_communities": []
+  },
+  "6": {
+    "report_string": "# Perovskite Solar Cell Manufacturing Community\n\nThe community revolves around the manufacturing processes and roll-to-roll manufacturing techniques used to produce perovskite solar cells (PSCs). Roll-to-roll manufacturing offers a path to lower production costs for large-area modules, while optimizing these processes is crucial for PSCs to compete with established photovoltaic technologies.\n\n## Roll-to-Roll Manufacturing as a Key Technique\n\nRoll-to-roll (R2R) manufacturing is identified as a high-throughput fabrication technique for producing large-area modules of perovskite solar cells (PSCs). This method offers significant advantages in terms of cost reduction and scalability, making it a critical component in the community's focus on PSC production. The R2R process can potentially revolutionize the manufacturing landscape by enabling more efficient and economical production methods.\n\n## Optimization of Manufacturing Processes\n\nThe optimization of manufacturing processes is crucial for perovskite solar cells (PSCs) to compete with established photovoltaic technologies. This highlights the importance of refining and improving the techniques used in PSC production, ensuring that they can deliver competitive performance and efficiency. The focus on process optimization underscores the ongoing efforts to enhance the technological capabilities within this community.\n\n## Economic Implications of R2R Manufacturing\n\nRoll-to-roll manufacturing offers a path to lower production costs for large-area modules of perovskite solar cells. This economic aspect is significant as it can drive the adoption and commercialization of PSCs, making them more competitive in the market. The potential cost savings associated with R2R manufacturing could have far-reaching implications for the industry, influencing both research and development efforts and investment decisions.\n\n## Technological Advancements in PSC Production\n\nThe community's focus on optimizing manufacturing processes and adopting roll-to-roll techniques indicates a commitment to advancing perovskite solar cell (PSC) technology. These advancements are essential for improving the efficiency, reliability, and cost-effectiveness of PSCs. The ongoing research and development efforts in this area could lead to significant breakthroughs that position PSCs as viable alternatives to traditional photovoltaic technologies.\n\n## Competitive Landscape\n\nThe emphasis on optimizing manufacturing processes for perovskite solar cells (PSCs) suggests a competitive landscape where various entities are striving to improve their production methods. This competition can drive innovation and technological progress, but it also implies that there is significant pressure to maintain or gain market share. The community's focus on process optimization indicates an awareness of the need to stay ahead in this competitive environment.",
+    "report_json": {
+      "title": "Perovskite Solar Cell Manufacturing Community",
+      "summary": "The community revolves around the manufacturing processes and roll-to-roll manufacturing techniques used to produce perovskite solar cells (PSCs). Roll-to-roll manufacturing offers a path to lower production costs for large-area modules, while optimizing these processes is crucial for PSCs to compete with established photovoltaic technologies.",
+      "rating": 4.0,
+      "rating_explanation": "The impact severity rating is moderate due to the potential technological advancements and economic implications of roll-to-roll manufacturing in perovskite solar cell production.",
+      "findings": [
+        {
+          "summary": "Roll-to-Roll Manufacturing as a Key Technique",
+          "explanation": "Roll-to-roll (R2R) manufacturing is identified as a high-throughput fabrication technique for producing large-area modules of perovskite solar cells (PSCs). This method offers significant advantages in terms of cost reduction and scalability, making it a critical component in the community's focus on PSC production. The R2R process can potentially revolutionize the manufacturing landscape by enabling more efficient and economical production methods."
+        },
+        {
+          "summary": "Optimization of Manufacturing Processes",
+          "explanation": "The optimization of manufacturing processes is crucial for perovskite solar cells (PSCs) to compete with established photovoltaic technologies. This highlights the importance of refining and improving the techniques used in PSC production, ensuring that they can deliver competitive performance and efficiency. The focus on process optimization underscores the ongoing efforts to enhance the technological capabilities within this community."
+        },
+        {
+          "summary": "Economic Implications of R2R Manufacturing",
+          "explanation": "Roll-to-roll manufacturing offers a path to lower production costs for large-area modules of perovskite solar cells. This economic aspect is significant as it can drive the adoption and commercialization of PSCs, making them more competitive in the market. The potential cost savings associated with R2R manufacturing could have far-reaching implications for the industry, influencing both research and development efforts and investment decisions."
+        },
+        {
+          "summary": "Technological Advancements in PSC Production",
+          "explanation": "The community's focus on optimizing manufacturing processes and adopting roll-to-roll techniques indicates a commitment to advancing perovskite solar cell (PSC) technology. These advancements are essential for improving the efficiency, reliability, and cost-effectiveness of PSCs. The ongoing research and development efforts in this area could lead to significant breakthroughs that position PSCs as viable alternatives to traditional photovoltaic technologies."
+        },
+        {
+          "summary": "Competitive Landscape",
+          "explanation": "The emphasis on optimizing manufacturing processes for perovskite solar cells (PSCs) suggests a competitive landscape where various entities are striving to improve their production methods. This competition can drive innovation and technological progress, but it also implies that there is significant pressure to maintain or gain market share. The community's focus on process optimization indicates an awareness of the need to stay ahead in this competitive environment."
+        }
+      ]
+    },
+    "level": 1,
+    "title": "Cluster 6",
+    "edges": [
+      [
+        "\"MANUFACTURING PROCESS\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"MANUFACTURING PROCESS\"",
+        "\"ROLL-TO-ROLL MANUFACTURING\""
+      ]
+    ],
+    "nodes": [
+      "\"MANUFACTURING PROCESS\"",
+      "\"ROLL-TO-ROLL MANUFACTURING\""
+    ],
+    "chunk_ids": [
+      "chunk-90ab7d2cc39818fa13e7bc38631de4ae"
+    ],
+    "occurrence": 0.125,
+    "sub_communities": []
+  },
+  "2": {
+    "report_string": "# Perovskite Solar Cell Community\n\nThe community revolves around perovskite solar cells (PSCs), with key entities including HTL, Blade Coating, NiOx, Spiro-MeOTAD, and Uniform Film Quality. These entities are interconnected through their roles in the device structure and fabrication process.\n\n## HTL as a crucial component\n\nHTL (Hole Transport Layer) is a key material used in perovskite solar cells, serving as the hole transport layer. It plays a critical role in the device structure and stability of PSCs. The text links HTL-based devices with improved stability, highlighting its importance in the community.\n\n## Blade Coating's significance\n\nBlade coating is a method used for depositing thin films, similar to D-bar but with a different coater design. It is critical for ensuring uniform film quality during the scalable fabrication process. The text states that blade coating is essential for achieving high-quality perovskite solar cells.\n\n## NiOx as an HTL material\n\nNiOx (Nickel oxide) is used as a hole transport layer material in perovskite solar cells. The text states that NiOx is prominently used due to its wide bandgap and high open-circuit voltage, giving high PCE when used in devices. This highlights the importance of NiOx in the community.\n\n## Spiro-MeOTAD's role\n\nSpiro-MeOTAD is an organic material widely used in n–i–p PSCs due to its favourable band alignment and straightforward processing. The text states that Spiro-MeOTAD is used as an electron transport layer material, indicating its critical role in the community.\n\n## Uniform Film Quality's importance\n\nUniform film quality during the scalable fabrication process is crucial for perovskite solar cells. The text states that blade coating is critical for ensuring uniform film quality, highlighting its importance in achieving high-quality devices.",
+    "report_json": {
+      "title": "Perovskite Solar Cell Community",
+      "summary": "The community revolves around perovskite solar cells (PSCs), with key entities including HTL, Blade Coating, NiOx, Spiro-MeOTAD, and Uniform Film Quality. These entities are interconnected through their roles in the device structure and fabrication process.",
+      "rating": 4.0,
+      "rating_explanation": "The impact severity rating is moderate due to the critical role of these materials and processes in advancing perovskite solar cell technology.",
+      "findings": [
+        {
+          "summary": "HTL as a crucial component",
+          "explanation": "HTL (Hole Transport Layer) is a key material used in perovskite solar cells, serving as the hole transport layer. It plays a critical role in the device structure and stability of PSCs. The text links HTL-based devices with improved stability, highlighting its importance in the community."
+        },
+        {
+          "summary": "Blade Coating's significance",
+          "explanation": "Blade coating is a method used for depositing thin films, similar to D-bar but with a different coater design. It is critical for ensuring uniform film quality during the scalable fabrication process. The text states that blade coating is essential for achieving high-quality perovskite solar cells."
+        },
+        {
+          "summary": "NiOx as an HTL material",
+          "explanation": "NiOx (Nickel oxide) is used as a hole transport layer material in perovskite solar cells. The text states that NiOx is prominently used due to its wide bandgap and high open-circuit voltage, giving high PCE when used in devices. This highlights the importance of NiOx in the community."
+        },
+        {
+          "summary": "Spiro-MeOTAD's role",
+          "explanation": "Spiro-MeOTAD is an organic material widely used in n–i–p PSCs due to its favourable band alignment and straightforward processing. The text states that Spiro-MeOTAD is used as an electron transport layer material, indicating its critical role in the community."
+        },
+        {
+          "summary": "Uniform Film Quality's importance",
+          "explanation": "Uniform film quality during the scalable fabrication process is crucial for perovskite solar cells. The text states that blade coating is critical for ensuring uniform film quality, highlighting its importance in achieving high-quality devices."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 2",
+    "edges": [
+      [
+        "\"HTL\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"HTL\"",
+        "\"SPIRO-MEOTAD\""
+      ],
+      [
+        "\"BLADE COATING\"",
+        "\"UNIFORM FILM QUALITY\""
+      ],
+      [
+        "\"HTL\"",
+        "\"NIOX\""
+      ],
+      [
+        "\"BLADE COATING\"",
+        "\"HTL\""
+      ],
+      [
+        "\"HTL\"",
+        "\"PSCS\""
+      ]
+    ],
+    "nodes": [
+      "\"SPIRO-MEOTAD\"",
+      "\"NIOX\"",
+      "\"UNIFORM FILM QUALITY\"",
+      "\"HTL\"",
+      "\"BLADE COATING\""
+    ],
+    "chunk_ids": [
+      "chunk-d655a6bc3a29013e25d857eb07567c53",
+      "chunk-5f60c536f55cb65d3f2f580cf324e04c",
+      "chunk-d24cbbad22315c1dcc9989a756f9f784",
+      "chunk-48caa67f70073bdc5bf52f8f1738d1ca",
+      "chunk-5cf88a684699ae84f02f821cf6398d4a",
+      "chunk-c76efd6a0e55b6469513c17bc77e8b01",
+      "chunk-90ab7d2cc39818fa13e7bc38631de4ae",
+      "chunk-fc884b66e58e79d87e17bbaa5757ff73"
+    ],
+    "occurrence": 1.0,
+    "sub_communities": []
+  },
+  "0": {
+    "report_string": "# Perovskite Solar Cells Community\n\nRole of Sol\n\n## [\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## {\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## \"\n\n\n\n## s\n\n\n\n## u\n\n\n\n## m\n\n\n\n## m\n\n\n\n## a\n\n\n\n## r\n\n\n\n## y\n\n\n\n## \"\n\n\n\n## :\n\n\n\n##  \n\n\n\n## \"\n\n\n\n## P\n\n\n\n## e\n\n\n\n## r\n\n\n\n## o\n\n\n\n## v\n\n\n\n## s\n\n\n\n## k\n\n\n\n## i\n\n\n\n## t\n\n\n\n## e\n\n\n\n##  \n\n\n\n## S\n\n\n\n## o\n\n\n\n## l\n\n\n\n## a\n\n\n\n## r\n\n\n\n##  \n\n\n\n## C\n\n\n\n## e\n\n\n\n## l\n\n\n\n## l\n\n\n\n## s\n\n\n\n##  \n\n\n\n## a\n\n\n\n## s\n\n\n\n##  \n\n\n\n## a\n\n\n\n##  \n\n\n\n## P\n\n\n\n## r\n\n\n\n## o\n\n\n\n## m\n\n\n\n## i\n\n\n\n## s\n\n\n\n## i\n\n\n\n## n\n\n\n\n## g\n\n\n\n##  \n\n\n\n## T\n\n\n\n## e\n\n\n\n## c\n\n\n\n## h\n\n\n\n## n\n\n\n\n## o\n\n\n\n## l\n\n\n\n## o\n\n\n\n## g\n\n\n\n## y\n\n",
+    "report_json": {
+      "title": "Perovskite Solar Cells Community",
+      "summary": "Role of Sol",
+      "rating": 7.0,
+      "rating_explanation": "The impact severity rating is high due to the potential for significant advancements in solar technology that could disrupt traditional photovoltaic materials like crystalline silicon.",
+      "findings": "[\n        {\n            \"summary\": \"Perovskite Solar Cells as a Promising Technology",
+      "explanation": "The text contrasts the energy-intensive production of crystalline silicon with the simpler fabrication methods required for perovskite solar cells. This highlights the potential cost savings and environmental benefits associated with PSCs, making them a more attractive option for both commercial and residential applications. The ease of production could accelerate their adoption in various sectors."
+    },
+    "level": 0,
+    "title": "Cluster 0",
+    "edges": [
+      [
+        "\"CRYSTALLINE SILICON\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"BIPV\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"MANUFACTURING PROCESS\"",
+        "\"ROLL-TO-ROLL MANUFACTURING\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"THIN FILM PHOTOVOLTAICS\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"TANDEM STRUCTURES\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"SOLVENT ENGINEERING\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"RENEWABLE ENERGY\""
+      ],
+      [
+        "\"PCE\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"2D PEROVSKITES\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"MANUFACTURING PROCESS\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"2D PEROVSKITES\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"DEVICE PERFORMANCE\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"HTL\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"STABILITY\""
+      ]
+    ],
+    "nodes": [
+      "\"RENEWABLE ENERGY\"",
+      "\"TANDEM STRUCTURES\"",
+      "\"ROLL-TO-ROLL MANUFACTURING\"",
+      "\"DEVICE PERFORMANCE\"",
+      "\"2D PEROVSKITES\"",
+      "\"SOLVENT ENGINEERING\"",
+      "\"MANUFACTURING PROCESS\"",
+      "\"BIPV\"",
+      "\"PSCS\"",
+      "\"THIN FILM PHOTOVOLTAICS\"",
+      "\"CRYSTALLINE SILICON\""
+    ],
+    "chunk_ids": [
+      "chunk-d655a6bc3a29013e25d857eb07567c53",
+      "chunk-5f60c536f55cb65d3f2f580cf324e04c",
+      "chunk-c76efd6a0e55b6469513c17bc77e8b01",
+      "chunk-90ab7d2cc39818fa13e7bc38631de4ae",
+      "chunk-81c2ea0689def4e4caf4c8646228d9cc"
+    ],
+    "occurrence": 0.625,
+    "sub_communities": [
+      "6",
+      "5"
+    ]
+  },
+  "3": {
+    "report_string": "# Perovskite Solar Cell Community\n\nAdvancements in solid-state counterparts\n\n## [\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## {\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## \"\n\n\n\n## s\n\n\n\n## u\n\n\n\n## m\n\n\n\n## m\n\n\n\n## a\n\n\n\n## r\n\n\n\n## y\n\n\n\n## \"\n\n\n\n## :\n\n\n\n##  \n\n\n\n## \"\n\n\n\n## P\n\n\n\n## C\n\n\n\n## E\n\n\n\n##  \n\n\n\n## a\n\n\n\n## s\n\n\n\n##  \n\n\n\n## a\n\n\n\n##  \n\n\n\n## k\n\n\n\n## e\n\n\n\n## y\n\n\n\n##  \n\n\n\n## p\n\n\n\n## e\n\n\n\n## r\n\n\n\n## f\n\n\n\n## o\n\n\n\n## r\n\n\n\n## m\n\n\n\n## a\n\n\n\n## n\n\n\n\n## c\n\n\n\n## e\n\n\n\n##  \n\n\n\n## m\n\n\n\n## e\n\n\n\n## t\n\n\n\n## r\n\n\n\n## i\n\n\n\n## c\n\n",
+    "report_json": {
+      "title": "Perovskite Solar Cell Community",
+      "summary": "Advancements in solid-state counterparts",
+      "rating": 3.0,
+      "rating_explanation": "The impact severity rating is moderate due to the ongoing research and development in perovskite solar cells, which could have significant implications for renewable energy technology.",
+      "findings": "[\n        {\n            \"summary\": \"PCE as a key performance metric",
+      "explanation": "Solid-state counterparts based on spiro-MeOTAD offer higher power conversion efficiencies compared to liquid electrolytes. This material represents a significant step forward in the development of perovskite solar cells"
+    },
+    "level": 0,
+    "title": "Cluster 3",
+    "edges": [
+      [
+        "\"LIQUID ELECTROLYTE-BASED PROTOTYPE\"",
+        "\"PCE\""
+      ],
+      [
+        "\"PCE\"",
+        "\"PSCS\""
+      ],
+      [
+        "\"PCE\"",
+        "\"SOLID-STATE COUNTERPARTS\""
+      ]
+    ],
+    "nodes": [
+      "\"PCE\"",
+      "\"SOLID-STATE COUNTERPARTS\"",
+      "\"LIQUID ELECTROLYTE-BASED PROTOTYPE\""
+    ],
+    "chunk_ids": [
+      "chunk-c76efd6a0e55b6469513c17bc77e8b01"
+    ],
+    "occurrence": 0.125,
+    "sub_communities": []
+  },
+  "1": {
+    "report_string": "# Perovskite Solar Cell Stability Community\n\nThermal annealing of FAPbI3\n\n## [\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## {\n\n\n\n## \n\n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n##  \n\n\n\n## \"\n\n\n\n## s\n\n\n\n## u\n\n\n\n## m\n\n\n\n## m\n\n\n\n## a\n\n\n\n## r\n\n\n\n## y\n\n\n\n## \"\n\n\n\n## :\n\n\n\n##  \n\n\n\n## \"\n\n\n\n## I\n\n\n\n## m\n\n\n\n## p\n\n\n\n## o\n\n\n\n## r\n\n\n\n## t\n\n\n\n## a\n\n\n\n## n\n\n\n\n## c\n\n\n\n## e\n\n\n\n##  \n\n\n\n## o\n\n\n\n## f\n\n\n\n##  \n\n\n\n## F\n\n\n\n## A\n\n\n\n## P\n\n\n\n## b\n\n\n\n## I\n\n\n\n## 3\n\n\n\n##  \n\n\n\n## m\n\n\n\n## a\n\n\n\n## t\n\n\n\n## e\n\n\n\n## r\n\n\n\n## i\n\n\n\n## a\n\n\n\n## l\n\n",
+    "report_json": {
+      "title": "Perovskite Solar Cell Stability Community",
+      "summary": "Thermal annealing of FAPbI3",
+      "rating": 7.0,
+      "rating_explanation": "The impact severity rating is moderate due to the critical role of perovskite solar cells in renewable energy technology and their current limitations in long-term stability.",
+      "findings": "[\n        {\n            \"summary\": \"Importance of FAPbI3 material",
+      "explanation": "Materials engineering is a key area for improving the long-term stability of perovskite solar cells. The text highlights that this focus area aims to address the current limitations in PSCs, particularly their poor stability compared to established technologies like crystalline silicon. This indicates the ongoing research and development efforts aimed at overcoming these challenges."
+    },
+    "level": 0,
+    "title": "Cluster 1",
+    "edges": [
+      [
+        "\"HTL\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"FAPBI3\"",
+        "\"POST-TREATMENT ANNEALING\""
+      ],
+      [
+        "\"POST-TREATMENT ANNEALING\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"ETL\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"STABILITY\"",
+        "\"TWO-STEP SPIN COATING\""
+      ],
+      [
+        "\"4 OCTAHEDRAL FRAMEWORK\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"ENCAPSULATION TECHNIQUES\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"NORMAL STRUCTURE\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"ONE-STEP SPIN COATING\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"STABILITY\"",
+        "\"Α-FAPBI3\""
+      ],
+      [
+        "\"FAPBI3\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"INVERTED STRUCTURE\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"2D PEROVSKITES\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"MATERIALS ENGINEERING\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"PSCS\"",
+        "\"STABILITY\""
+      ]
+    ],
+    "nodes": [
+      "\"ONE-STEP SPIN COATING\"",
+      "\"POST-TREATMENT ANNEALING\"",
+      "\"MATERIALS ENGINEERING\"",
+      "\"ETL\"",
+      "\"NORMAL STRUCTURE\"",
+      "\"ENCAPSULATION TECHNIQUES\"",
+      "\"TWO-STEP SPIN COATING\"",
+      "\"INVERTED STRUCTURE\"",
+      "\"4 OCTAHEDRAL FRAMEWORK\"",
+      "\"STABILITY\"",
+      "\"FAPBI3\""
+    ],
+    "chunk_ids": [
+      "chunk-d655a6bc3a29013e25d857eb07567c53",
+      "chunk-8130047c8f3fb4770ae775ad05e16988",
+      "chunk-5cf88a684699ae84f02f821cf6398d4a",
+      "chunk-48caa67f70073bdc5bf52f8f1738d1ca",
+      "chunk-90ab7d2cc39818fa13e7bc38631de4ae",
+      "chunk-d088cbe1e296a8b00f972166780f5543",
+      "chunk-fc884b66e58e79d87e17bbaa5757ff73"
+    ],
+    "occurrence": 0.875,
+    "sub_communities": [
+      "8",
+      "7"
+    ]
+  },
+  "4": {
+    "report_string": "# α-FAPBI3 and Δ-FAPBI3 Phase Transition Community\n\nThe community revolves around two key entities, α-FAPBI3 and Δ-FAPBI3, which are phases of the material FAPbI3. The summary highlights their relationship in terms of stability and phase transformation at different temperatures.\n\n## Stability of α-FAPBI3 at Higher Temperatures\n\nAt higher temperatures (>390 K), the α-phase of FAPbI3 is favoured due to higher entropy. This indicates that under certain conditions, the material may maintain its stability and photoactive properties, which could be beneficial for applications requiring high-temperature operation.\n\n## Unfavorable Transformation from α-FAPBI3 to Δ-FAPBI3\n\nThe α-phase of FAPbI3 undergoes an undesirable transformation to the δ-phase at room temperature. This phase transition is detrimental as the δ-phase is photo-inactive, yellow, and non-perovskite. The transformation could lead to a loss in performance and stability of devices or applications that rely on the α-phase for its photoactive properties.\n\n## α-FAPBI3's Photoactive Properties\n\nThe α-phase of FAPbI3 is the photoactive, black perovskite phase. This property makes it a critical component in applications such as solar cells and photodetectors where light absorption and conversion are essential. The stability and performance of these devices could be significantly impacted by the potential for phase transformation to the δ-phase.\n\n## Δ-FAPBI3's Characteristics\n\nThe δ-phase of FAPbI3 is photo-inactive, yellow, and non-perovskite. These characteristics make it less desirable for applications requiring high light absorption or photovoltaic performance. The presence of the δ-phase could pose challenges in maintaining the overall efficiency and stability of devices that incorporate both phases.\n\n## Room Temperature Stability Concerns\n\nThe transformation from α-FAPBI3 to Δ-FAPBI3 at room temperature is a significant concern. This phase transition can occur even under normal operating conditions, which could lead to performance degradation and potential failure of devices that rely on the photoactive properties of the α-phase. The stability of the material in real-world applications may be compromised by this transformation.",
+    "report_json": {
+      "title": "α-FAPBI3 and Δ-FAPBI3 Phase Transition Community",
+      "summary": "The community revolves around two key entities, α-FAPBI3 and Δ-FAPBI3, which are phases of the material FAPbI3. The summary highlights their relationship in terms of stability and phase transformation at different temperatures.",
+      "rating": 4.0,
+      "rating_explanation": "The impact severity rating is moderate due to the potential for instability and degradation of α-FAPBI3 under certain conditions, which could affect its performance in applications.",
+      "findings": [
+        {
+          "summary": "Stability of α-FAPBI3 at Higher Temperatures",
+          "explanation": "At higher temperatures (>390 K), the α-phase of FAPbI3 is favoured due to higher entropy. This indicates that under certain conditions, the material may maintain its stability and photoactive properties, which could be beneficial for applications requiring high-temperature operation."
+        },
+        {
+          "summary": "Unfavorable Transformation from α-FAPBI3 to Δ-FAPBI3",
+          "explanation": "The α-phase of FAPbI3 undergoes an undesirable transformation to the δ-phase at room temperature. This phase transition is detrimental as the δ-phase is photo-inactive, yellow, and non-perovskite. The transformation could lead to a loss in performance and stability of devices or applications that rely on the α-phase for its photoactive properties."
+        },
+        {
+          "summary": "α-FAPBI3's Photoactive Properties",
+          "explanation": "The α-phase of FAPbI3 is the photoactive, black perovskite phase. This property makes it a critical component in applications such as solar cells and photodetectors where light absorption and conversion are essential. The stability and performance of these devices could be significantly impacted by the potential for phase transformation to the δ-phase."
+        },
+        {
+          "summary": "Δ-FAPBI3's Characteristics",
+          "explanation": "The δ-phase of FAPbI3 is photo-inactive, yellow, and non-perovskite. These characteristics make it less desirable for applications requiring high light absorption or photovoltaic performance. The presence of the δ-phase could pose challenges in maintaining the overall efficiency and stability of devices that incorporate both phases."
+        },
+        {
+          "summary": "Room Temperature Stability Concerns",
+          "explanation": "The transformation from α-FAPBI3 to Δ-FAPBI3 at room temperature is a significant concern. This phase transition can occur even under normal operating conditions, which could lead to performance degradation and potential failure of devices that rely on the photoactive properties of the α-phase. The stability of the material in real-world applications may be compromised by this transformation."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 4",
+    "edges": [
+      [
+        "\"STABILITY\"",
+        "\"Α-FAPBI3\""
+      ],
+      [
+        "\"Α-FAPBI3\"",
+        "\"Δ-FAPBI3\""
+      ]
+    ],
+    "nodes": [
+      "\"Δ-FAPBI3\"",
+      "\"Α-FAPBI3\""
+    ],
+    "chunk_ids": [
+      "chunk-d655a6bc3a29013e25d857eb07567c53"
+    ],
+    "occurrence": 0.125,
+    "sub_communities": []
+  }
+}

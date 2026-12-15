@@ -1,0 +1,210 @@
+{
+  "2": {
+    "report_string": "# Perovskite Solar Cell Stability\n\nThe community focuses on the stability of perovskite solar cells (PSCs), a critical performance metric. Key entities include degradation mechanisms, co-evaporation process, bulky organic cations, and international standards like IEC61215. Relationships highlight how these factors influence PSC stability.\n\n## Stability as a crucial performance metric\n\nStability is identified as a key performance metric for perovskite solar cells (PSCs). This metric encompasses durability and longevity under various conditions, which are essential for the commercial viability of PSC technology. The stability of PSCs can be influenced by several factors including degradation mechanisms such as ion migration and phase segregation.\n\n## Role of co-evaporation in stability\n\nCo-evaporation is a process involving simultaneous vaporization and deposition of metal halide and ammonium/inorganic salts onto a substrate. Understanding the nucleation and growth mechanisms in this process is vital for producing stable perovskite films, thereby enhancing overall PSC performance.\n\n## Impact of bulky organic cations\n\nThe hydrophobic nature of bulky organic cations enhances the humidity resistance and environmental stability of PSCs. This characteristic plays a significant role in improving the long-term reliability of perovskite solar cells under varying environmental conditions.\n\n## Degradation mechanisms affecting stability\n\nDegradation mechanisms such as ion migration and phase segregation are critical factors that affect the long-term stability of PSCs. These mechanisms can lead to performance degradation over time, impacting the commercial viability of perovskite solar cells.\n\n## Standardization with IEC61215\n\nIEC61215 is an international standard used for testing solar photovoltaic modules. This standard protocol assesses the stability and durability of PSCs, providing a benchmark for evaluating their performance under real-world conditions.",
+    "report_json": {
+      "title": "Perovskite Solar Cell Stability",
+      "summary": "The community focuses on the stability of perovskite solar cells (PSCs), a critical performance metric. Key entities include degradation mechanisms, co-evaporation process, bulky organic cations, and international standards like IEC61215. Relationships highlight how these factors influence PSC stability.",
+      "rating": 7.0,
+      "rating_explanation": "The impact severity rating is high due to the critical importance of stability in determining the commercial viability of perovskite solar cells.",
+      "findings": [
+        {
+          "summary": "Stability as a crucial performance metric",
+          "explanation": "Stability is identified as a key performance metric for perovskite solar cells (PSCs). This metric encompasses durability and longevity under various conditions, which are essential for the commercial viability of PSC technology. The stability of PSCs can be influenced by several factors including degradation mechanisms such as ion migration and phase segregation."
+        },
+        {
+          "summary": "Role of co-evaporation in stability",
+          "explanation": "Co-evaporation is a process involving simultaneous vaporization and deposition of metal halide and ammonium/inorganic salts onto a substrate. Understanding the nucleation and growth mechanisms in this process is vital for producing stable perovskite films, thereby enhancing overall PSC performance."
+        },
+        {
+          "summary": "Impact of bulky organic cations",
+          "explanation": "The hydrophobic nature of bulky organic cations enhances the humidity resistance and environmental stability of PSCs. This characteristic plays a significant role in improving the long-term reliability of perovskite solar cells under varying environmental conditions."
+        },
+        {
+          "summary": "Degradation mechanisms affecting stability",
+          "explanation": "Degradation mechanisms such as ion migration and phase segregation are critical factors that affect the long-term stability of PSCs. These mechanisms can lead to performance degradation over time, impacting the commercial viability of perovskite solar cells."
+        },
+        {
+          "summary": "Standardization with IEC61215",
+          "explanation": "IEC61215 is an international standard used for testing solar photovoltaic modules. This standard protocol assesses the stability and durability of PSCs, providing a benchmark for evaluating their performance under real-world conditions."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 2",
+    "edges": [
+      [
+        "\"CO-EVAPORATION\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"BULKY ORGANIC CATION\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"BHT\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"DRY METHODS\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"DEGRADATION MECHANISMS\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"IEC61215\"",
+        "\"STABILITY\""
+      ]
+    ],
+    "nodes": [
+      "\"STABILITY\"",
+      "\"IEC61215\"",
+      "\"DEGRADATION MECHANISMS\"",
+      "\"CO-EVAPORATION\""
+    ],
+    "chunk_ids": [
+      "chunk-5f60c536f55cb65d3f2f580cf324e04c",
+      "chunk-d655a6bc3a29013e25d857eb07567c53",
+      "chunk-0679f172789afdae7825bb070a6904bb",
+      "chunk-c6ccb4532b1e165edd100321de7becdd",
+      "chunk-9712dc0a56fc9d37a5dab12d75784ddb",
+      "chunk-b9819513ea120f204abef4bea327b8d7",
+      "chunk-d088cbe1e296a8b00f972166780f5543"
+    ],
+    "occurrence": 1.0,
+    "sub_communities": []
+  },
+  "0": {
+    "report_string": "# Bulky Organic Cation and 2D Perovskite Layer\n\nThe community revolves around the relationship between bulky organic cations and the formation of a 2D perovskite layer. The stability of perovskite solar cells (PSCs) is influenced by the hydrophobic nature of these cations, which also affects the properties of the 2D perovskite layer.\n\n## Bulky Organic Cations Enhance Stability\n\nThe hydrophobic nature of bulky organic cations significantly enhances the stability of perovskite solar cells (PSCs). This relationship is crucial for improving the longevity and performance of PSCs, which are gaining attention in renewable energy research. The choice of these cations can influence not only the stability but also other critical properties such as efficiency and durability.\n\n## Formation and Properties of 2D Perovskite Layer\n\nThe selection of bulky organic cations plays a pivotal role in determining the formation and properties of the 2D perovskite layer. This layer serves dual purposes: it acts as a trap passivation agent for the surface of 3D perovskites, thereby reducing recombination losses, and it also prevents ion migration within the structure. The interplay between these cations and the 2D layer is essential in optimizing PSC performance.\n\n## Impact on Perovskite Solar Cells\n\nThe stability of perovskite solar cells (PSCs) is directly influenced by the choice of bulky organic cations. These cations contribute to the hydrophobic nature of PSCs, which in turn enhances their overall stability and performance. This aspect is critical for advancing the practical application of PSCs in renewable energy systems.",
+    "report_json": {
+      "title": "Bulky Organic Cation and 2D Perovskite Layer",
+      "summary": "The community revolves around the relationship between bulky organic cations and the formation of a 2D perovskite layer. The stability of perovskite solar cells (PSCs) is influenced by the hydrophobic nature of these cations, which also affects the properties of the 2D perovskite layer.",
+      "rating": 3.0,
+      "rating_explanation": "The impact severity rating is low due to its technical and scientific focus without direct implications for public safety or societal disruption.",
+      "findings": [
+        {
+          "summary": "Bulky Organic Cations Enhance Stability",
+          "explanation": "The hydrophobic nature of bulky organic cations significantly enhances the stability of perovskite solar cells (PSCs). This relationship is crucial for improving the longevity and performance of PSCs, which are gaining attention in renewable energy research. The choice of these cations can influence not only the stability but also other critical properties such as efficiency and durability."
+        },
+        {
+          "summary": "Formation and Properties of 2D Perovskite Layer",
+          "explanation": "The selection of bulky organic cations plays a pivotal role in determining the formation and properties of the 2D perovskite layer. This layer serves dual purposes: it acts as a trap passivation agent for the surface of 3D perovskites, thereby reducing recombination losses, and it also prevents ion migration within the structure. The interplay between these cations and the 2D layer is essential in optimizing PSC performance."
+        },
+        {
+          "summary": "Impact on Perovskite Solar Cells",
+          "explanation": "The stability of perovskite solar cells (PSCs) is directly influenced by the choice of bulky organic cations. These cations contribute to the hydrophobic nature of PSCs, which in turn enhances their overall stability and performance. This aspect is critical for advancing the practical application of PSCs in renewable energy systems."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 0",
+    "edges": [
+      [
+        "\"BULKY ORGANIC CATION\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"2D PEROVSKITE LAYER\"",
+        "\"BULKY ORGANIC CATION\""
+      ]
+    ],
+    "nodes": [
+      "\"2D PEROVSKITE LAYER\"",
+      "\"BULKY ORGANIC CATION\""
+    ],
+    "chunk_ids": [
+      "chunk-5f60c536f55cb65d3f2f580cf324e04c"
+    ],
+    "occurrence": 0.14285714285714285,
+    "sub_communities": []
+  },
+  "3": {
+    "report_string": "# Dry Methods and Lead Perovskites\n\nThe community focuses on dry methods used in perovskite solar cell manufacturing, specifically their application with lead perovskites. The key entities include Dry Methods and Lead Perovskites, which are linked through the process of depositing lead perovskites without solvents.\n\n## Dry Methods as a key process\n\nDry methods, such as thermal evaporation and co-evaporation, are central to this community. These techniques do not use solvents, which is significant in the context of perovskite solar cell manufacturing. The absence of solvent-based processes can lead to more efficient and environmentally friendly production methods.\n\n## Lead Perovskites as a critical material\n\nLead perovskites are used as active layers in dry methods, playing a crucial role in the performance of perovskite solar cells. The use of lead perovskites can enhance stability and efficiency in these devices.\n\n## Link between Dry Methods and Stability\n\nDry methods are associated with improved stability in perovskite solar cells, indicating that the process contributes positively to the longevity and reliability of these devices. This relationship underscores the importance of dry deposition techniques in advancing the technology.\n\n## Process-Material Relationship\n\nThe relationship between Dry Methods and Lead Perovskites is crucial as it describes how lead perovskites are deposited without solvents using dry methods. This process is essential for achieving high-quality films in solar cell manufacturing.",
+    "report_json": {
+      "title": "Dry Methods and Lead Perovskites",
+      "summary": "The community focuses on dry methods used in perovskite solar cell manufacturing, specifically their application with lead perovskites. The key entities include Dry Methods and Lead Perovskites, which are linked through the process of depositing lead perovskites without solvents.",
+      "rating": 3.0,
+      "rating_explanation": "The impact severity rating is low due to the technical nature of the community with no direct implications for public safety or societal issues.",
+      "findings": [
+        {
+          "summary": "Dry Methods as a key process",
+          "explanation": "Dry methods, such as thermal evaporation and co-evaporation, are central to this community. These techniques do not use solvents, which is significant in the context of perovskite solar cell manufacturing. The absence of solvent-based processes can lead to more efficient and environmentally friendly production methods."
+        },
+        {
+          "summary": "Lead Perovskites as a critical material",
+          "explanation": "Lead perovskites are used as active layers in dry methods, playing a crucial role in the performance of perovskite solar cells. The use of lead perovskites can enhance stability and efficiency in these devices."
+        },
+        {
+          "summary": "Link between Dry Methods and Stability",
+          "explanation": "Dry methods are associated with improved stability in perovskite solar cells, indicating that the process contributes positively to the longevity and reliability of these devices. This relationship underscores the importance of dry deposition techniques in advancing the technology."
+        },
+        {
+          "summary": "Process-Material Relationship",
+          "explanation": "The relationship between Dry Methods and Lead Perovskites is crucial as it describes how lead perovskites are deposited without solvents using dry methods. This process is essential for achieving high-quality films in solar cell manufacturing."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 3",
+    "edges": [
+      [
+        "\"DRY METHODS\"",
+        "\"LEAD PEROVSKITES\""
+      ],
+      [
+        "\"DRY METHODS\"",
+        "\"STABILITY\""
+      ]
+    ],
+    "nodes": [
+      "\"DRY METHODS\"",
+      "\"LEAD PEROVSKITES\""
+    ],
+    "chunk_ids": [
+      "chunk-b9819513ea120f204abef4bea327b8d7"
+    ],
+    "occurrence": 0.14285714285714285,
+    "sub_communities": []
+  },
+  "1": {
+    "report_string": "# BHT in Film Formation\n\nThe community focuses on the process of film formation, particularly the role of BHT (Butylated Hydroxytoluene) as a stabilizing agent. The key entities include BHT and Film Formation, with relationships highlighting how BHT is incorporated into the precursor solution to enhance stability during the deposition process.\n\n## BHT's role in film formation\n\nBHT plays a crucial role during the process of film formation by being incorporated into the precursor solution. This integration is essential for enhancing the stability and quality of the resulting films, as it modulates growth kinetics through interactions with perovskite precursors.\n\n## Stability enhancement mechanism\n\nThe counter anion in BHT molecules interacts with the perovskite precursor during film formation. This interaction helps to stabilize the structure of the deposited films, thereby improving their overall stability and performance characteristics.",
+    "report_json": {
+      "title": "BHT in Film Formation",
+      "summary": "The community focuses on the process of film formation, particularly the role of BHT (Butylated Hydroxytoluene) as a stabilizing agent. The key entities include BHT and Film Formation, with relationships highlighting how BHT is incorporated into the precursor solution to enhance stability during the deposition process.",
+      "rating": 3.0,
+      "rating_explanation": "The impact severity rating is low due to the technical nature of the community without significant public or societal implications.",
+      "findings": [
+        {
+          "summary": "BHT's role in film formation",
+          "explanation": "BHT plays a crucial role during the process of film formation by being incorporated into the precursor solution. This integration is essential for enhancing the stability and quality of the resulting films, as it modulates growth kinetics through interactions with perovskite precursors."
+        },
+        {
+          "summary": "Stability enhancement mechanism",
+          "explanation": "The counter anion in BHT molecules interacts with the perovskite precursor during film formation. This interaction helps to stabilize the structure of the deposited films, thereby improving their overall stability and performance characteristics."
+        }
+      ]
+    },
+    "level": 0,
+    "title": "Cluster 1",
+    "edges": [
+      [
+        "\"BHT\"",
+        "\"STABILITY\""
+      ],
+      [
+        "\"BHT\"",
+        "\"FILM FORMATION\""
+      ]
+    ],
+    "nodes": [
+      "\"FILM FORMATION\"",
+      "\"BHT\""
+    ],
+    "chunk_ids": [
+      "chunk-c6ccb4532b1e165edd100321de7becdd"
+    ],
+    "occurrence": 0.14285714285714285,
+    "sub_communities": []
+  }
+}

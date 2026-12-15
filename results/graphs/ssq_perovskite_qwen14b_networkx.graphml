@@ -1,0 +1,1775 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="order" attr.type="long" />
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="description" attr.type="string" />
+  <key id="d4" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d3" for="node" attr.name="clusters" attr.type="string" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;金属卤化物钙钛矿材料&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"金属卤化物钙钛矿材料是用于制造高效太阳能电池的核心光活性层材料。"</data>
+      <data key="d2">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+    </node>
+    <node id="&quot;光电转换效率(PCE)&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"光电转换效率是衡量太阳能电池性能的关键指标，特别是在评估PSCs的效能时至关重要。"</data>
+      <data key="d2">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+    </node>
+    <node id="&quot;电荷传输层(CSL)&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"电荷传输层在钙钛矿太阳能电池中负责有效收集和传输光生载流子，减少复合损失。"</data>
+      <data key="d2">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+    </node>
+    <node id="&quot;正常结构(N-I-P)&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"正常结构是PSCs的一种常见架构，其中n型和p型电极分别位于光活性层的两侧。"</data>
+      <data key="d2">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+    </node>
+    <node id="&quot;倒置结构(P-I-N)&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"倒置结构是另一种常见的PSCs架构，与正常结构相反，p型和n型电极的位置互换。"</data>
+      <data key="d2">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+    </node>
+    <node id="&quot;PSCS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Perovskite Solar Cells with different chemical compositions."&lt;SEP&gt;"Perovskite solar cells (PSCs) share a common architecture with charge-selective layers and electrodes."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;N–I–P STRUCTURE&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Normal or conventional PSC structure where light enters the ETL, passes through the perovskite layer, and reaches the HTL."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;P–I–N STRUCTURE&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Inverted PSC structure where light enters the HTL, passes through the perovskite layer, and reaches the ETL."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;ETL&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Electron transport layer (ETL) in the device structure."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;I-LAYER&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Intrinsic perovskite absorber layer in PSCs."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;HTL&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Hole transport layer (HTL) in the device structure."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;STABILITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Device stability is a performance metric for perovskite solar cells."&lt;SEP&gt;"Stability is a performance metric for perovskite solar cells."&lt;SEP&gt;"Stability is a performance metric of PSCs."&lt;SEP&gt;"Stability is crucial for the commercial viability of perovskite solar cells."&lt;SEP&gt;"Stability refers to the durability and longevity of PSCs under various conditions."&lt;SEP&gt;"The counter anion in BHT molecules may interact with the perovskite precursor, modulating growth kinetics to improve stability."&lt;SEP&gt;"The hydrophobic nature of many bulky organic cations enhances the humidity resistance and environmental stability of PSCs."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c&lt;SEP&gt;chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-0679f172789afdae7825bb070a6904bb&lt;SEP&gt;chunk-c6ccb4532b1e165edd100321de7becdd&lt;SEP&gt;chunk-9712dc0a56fc9d37a5dab12d75784ddb&lt;SEP&gt;chunk-b9819513ea120f204abef4bea327b8d7&lt;SEP&gt;chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;HYSTERESIS&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Hysteresis is a performance metric related to PSC behavior under varying conditions."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;EFFICIENCY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Efficiency is a key performance metric for PSCs."&lt;SEP&gt;"Efficiency is a key performance metric for perovskite solar cells."&lt;SEP&gt;"Efficiency of PSCs exceeding 30% in some cases."&lt;SEP&gt;"Two-dimensional perovskites can enhance the efficiency of PSCs when used as a passivation layer."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-9712dc0a56fc9d37a5dab12d75784ddb&lt;SEP&gt;chunk-5f60c536f55cb65d3f2f580cf324e04c&lt;SEP&gt;chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;BANDGAP&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Bandgap is an important property of perovskite materials affecting their performance."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;FERMI LEVEL&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"The Fermi level is a critical parameter in determining the electrical properties of PSCs."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;COMPOSITION ENGINEERING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process used to tune the bandgap of perovskite materials by altering their composition."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;MAPBI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Methylammonium lead iodide (MAPI) is a type of perovskite material."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;FAPBI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A type of perovskite material that requires precise annealing conditions for phase transition."&lt;SEP&gt;"Formamidinium lead iodide (FAPbI3) is a high-performance perovskite material."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;CSPBI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A type of perovskite material that requires high temperatures for phase transition."&lt;SEP&gt;"Cesium lead iodide (CsPbI3) is another type of perovskite material."&lt;SEP&gt;"CsPbI3 is an all-inorganic perovskite material that can be fabricated using dry methods."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-b9819513ea120f204abef4bea327b8d7&lt;SEP&gt;chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;SPIN COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A deposition method used for the active layer and charge-selective layers in PSCs."&lt;SEP&gt;"A method for depositing NiOx that is widely used but may not produce the highest quality films compared to dry methods."&lt;SEP&gt;"Spin coating is a deposition process for applying materials on perovskite films."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-d24cbbad22315c1dcc9989a756f9f784&lt;SEP&gt;chunk-af06abd9ef0c4b72be9600cf17586bd6</data>
+    </node>
+    <node id="&quot;SLOT-DIE COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process used to deposit materials for the active layer of PSCs."&lt;SEP&gt;"Slot-die coating is advantageous for solution-based process scalability."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+    </node>
+    <node id="&quot;THERMAL EVAPORATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method used for depositing materials such as electrodes and charge-selective layers in PSCs."&lt;SEP&gt;"Thermal evaporation is a process used to deposit metallic films with excellent control over thickness and purity but requires high vacuum conditions."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;SPRAY COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process used to apply thin films or coatings, often for the charge-selective layer of PSCs."&lt;SEP&gt;"Spray coating is a scalable, low-temperature method for large-area applications."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;SPUTTERING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A technique used for depositing materials such as electrodes in PSC fabrication."&lt;SEP&gt;"Sputtering is an industrial method for producing uniform thin metal films over large areas, despite being more complex and costly than thermal evaporation."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53&lt;SEP&gt;chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;ALD&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Atomic Layer Deposition (ALD) is a process used to deposit thin films of material, often for electrodes in PSCs."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;DIRECT LAMINATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method used for fabricating electrodes in PSCs."</data>
+      <data key="d2">chunk-d655a6bc3a29013e25d857eb07567c53</data>
+    </node>
+    <node id="&quot;OCTAHEDRAL FRAMEWORK&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"The octahedral framework in perovskite materials."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;LATTICE ENERGY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Lattice energy as a metric for material stability."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;FORMATION ENTHALPY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Formation enthalpy is used to measure the stability of perovskite phases."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;ROTATIONAL FREEDOM&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"Rotational freedom of FA cations at lower temperatures."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;ENTROPY CONTRIBUTION&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Entropy contribution to Gibbs free energy."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;CUBIC Α-FAPBI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Cubic phase of formamidinium lead iodide (FAPbI3)."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;HEXAGONAL Δ-FAPBI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Hexagonal phase of formamidinium lead iodide (FAPbI3)."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;PHASE INSTABILITY&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Mechanism describing the spontaneous transformation from α to δ phase."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;COMPOSITIONAL ENGINEERING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Engineering chemical composition to stabilize the α-FAPbI3 phase."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;SOLVENT ENGINEERING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Engineering solvents to improve the quality of perovskite films through better crystallization control."&lt;SEP&gt;"Using solvents and additives to control perovskite film formation."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988&lt;SEP&gt;chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;VOLATILE ORGANIC HALIDES&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Materials like methylammonium chloride (MACl) used in precursor solutions."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;METHYLAMMONIUM CHLORIDE (MACL)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A volatile organic halide used to stabilize the α-FAPbI3 phase."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;LEWIS ACID–BASE ADDUCT FORMATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Formation of intermediate phases through coordination with solvents."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+    </node>
+    <node id="&quot;ONE-STEP SPIN COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method for forming a perovskite from a controlled stoichiometric mixture of organometal halides dissolved in polar aprotic solvents."&lt;SEP&gt;"Technique for forming perovskite films from a controlled mixture of organometal halides."</data>
+      <data key="d2">chunk-8130047c8f3fb4770ae775ad05e16988&lt;SEP&gt;chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;TWO-STEP SPIN COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method that begins by separately dissolving lead halide and organic ammonium halide salts, then applying them sequentially to form dense perovskite films."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;ANTISOLVENT DRIPPING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A technique used during one-step spin coating to promote rapid supersaturation and crystallization into a uniform film."&lt;SEP&gt;"Antisolvent dripping produces uniform, pinhole-free films by adding SnF2 and EDAI2 during antisolvent dripping."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a&lt;SEP&gt;chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;LEWIS ACID–BASE ADDUCTS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Used in the one-step method to decelerate nucleation and crystallization, inducing well-oriented, structured and highly crystalline perovskite films."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;ORGANIC AMMONIUM SALTS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Materials used for compositional engineering to stabilize α-phase nuclei intermediates."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;HYDROHALIC ACIDS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Materials used for compositional engineering to stabilize α-phase nuclei intermediates."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;PBI2 PRECURSOR LAYER&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"A PbI2 layer formed by applying a PbI2 solution to the substrate in two-step spin coating."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;ORGANOHALIDE SALT SOLUTION&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Typically dissolved in isopropyl alcohol and applied during the second step of two-step spin coating."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;POST-TREATMENT ANNEALING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A thermal treatment to remove residual solvent and ensure full crystallization of perovskite phases."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;MACL (METHYLAMMONIUM CHLORIDE)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Used to refine the crystallization and phase energetics of FAPbI3."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;HUMIDITY CONTROL&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"A necessary condition during post-treatment annealing to minimize residual MA and Cl+"&lt;SEP&gt;"Humidity control is important during thermal annealing to minimize residual MA and Cl+−."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c&lt;SEP&gt;chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;POST-TREATMENT SURFACE PASSIVATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method for improving the stability and performance of perovskite materials."&lt;SEP&gt;"Post-treatment surface passivation involves creating 2D/3D perovskite heterojunctions to enhance efficiency and stability of PSCs."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c&lt;SEP&gt;chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;Δ-PHASE&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"An intermediate phase that needs to be transitioned to α-phase through annealing."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;Α-FAPBI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A highly crystalline and stable phase of formamidinium lead iodide."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;PBI2 TRANSFORMATION&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"The process by which PbI2 is transformed into perovskite films during two-step spin coating."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;RESIDUAL PBI2 REMOVAL&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A critical step in the two-step method to ensure complete precursor reaction and avoid non-radiative recombination."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;RBCL&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Used to convert inactive PbI2 to (PbI2)2RbCl, enhancing device stability."</data>
+      <data key="d2">chunk-5cf88a684699ae84f02f821cf6398d4a</data>
+    </node>
+    <node id="&quot;THERMAL ANNEALING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Thermal annealing aims to vapourize volatile MACl and maintain the inherent bandgap of cubic FAPbI3."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+    </node>
+    <node id="&quot;SOLVENT&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A suitable solvent is needed for dissolving bulky organic cations without damaging the underlying 3D perovskite layer."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+    </node>
+    <node id="&quot;BULKY ORGANIC CATION&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Typical bulky organic cations are linear alkylammonium or aromatic ammonium, such as butylammonium and octylammonium."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;2D PEROVSKITE LAYER&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"The 2D perovskite layer serves a dual purpose: trap passivation of the 3D perovskite surface and preventing ion migration."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;SPIN-COATING-BASED ONE-STEP AND TWO-STEP FABRICATION PROCESSES&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"These processes are effective for small-area PSCs but limited for scalable production."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+    </node>
+    <node id="&quot;BLADE COATING (D-BAR)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"D-bar coating uses a cylindrical bar to distribute a precursor solution, enabling precise control over film thickness."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+    </node>
+    <node id="&quot;INKJET AND SPRAY COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"These methods are developed to address the challenge of scalable production."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+    </node>
+    <node id="&quot;UNIFORMITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"The goal is to achieve uniform and highly crystalline perovskite layers with optimal composition and interfacial contacts."</data>
+      <data key="d2">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+    </node>
+    <node id="&quot;ASSISTED AIR KNIFE (ARGON OR NITROGEN)&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Assisted air knife using argon or nitrogen for blade coating."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;BLADE COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Blade coating process similar to D-bar, uses a different knife-shaped coater."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;UNIFORM FILM QUALITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Uniformity of the perovskite films is a critical metric."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;SURFACTANTS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Surfactants are used for scalable formation of homogeneous films."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;PEROVSKITE ISLAND FORMATION&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Mechanism describing the formation of perovskite islands during drying."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;SLOT-DIE COATER&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Slot-die coater contains a slot-die head or lip for coating."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;SLOT-DIE METHOD&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Process involving slot-die coating to produce perovskite films."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;FILM MORPHOLOGY AND PHOTOVOLTAIC PERFORMANCE&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Film morphology and photovoltaic performance are influenced by substrate temperature and air knife temperature."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;HIGH-PERFORMANCE PSCS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"High-performance perovskite solar cells require understanding of fluid dynamics and efficient slot-die designs."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;DROPLET STAGES&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Mechanism involving four successive droplet stages in spray coating: generation by atomization, transport to the substrate, coalescence into a wet film and drying."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;MEGASONIC NEBULIZERS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Advanced technique for generating smaller and more uniform droplets during spray coating."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;INKJET PRINTING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Inkjet printing process involves ejecting small droplets of ink using a piezoelectric transducer."</data>
+      <data key="d2">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;THERMAL EVAPORATION METHOD&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Alternative to solution-based techniques, thermal evaporation for perovskite film formation."&lt;SEP&gt;"Thermal evaporation is a solvent-free process used for depositing materials in perovskite solar cells."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7&lt;SEP&gt;chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+    </node>
+    <node id="&quot;LEAD PEROVSKITES&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Lead perovskites are used as active layers in dry methods."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;DRY METHODS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Dry methods refer to techniques such as thermal evaporation and co-evaporation that do not use solvents."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;SOLUTION-BASED TECHNIQUES&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Solution-based techniques involve the use of solvents to deposit materials, such as DMF and DMSO."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7</data>
+    </node>
+    <node id="&quot;REPRODUCIBILITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Reproducibility refers to the ability of a process to produce consistent results under repeated conditions."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7</data>
+    </node>
+    <node id="&quot;SCALABILITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Scalability is the capability of a process to be scaled up for commercial production."&lt;SEP&gt;"Scalability refers to the ability to produce high-quality perovskite layers at scale."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb&lt;SEP&gt;chunk-b9819513ea120f204abef4bea327b8d7</data>
+    </node>
+    <node id="&quot;CO-EVAPORATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Co-evaporation involves simultaneous vaporization and deposition of metal halide and ammonium/inorganic salts onto a substrate."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;SEQUENTIAL EVAPORATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Sequential evaporation is a process involving stage-wise deposition of precursors to form perovskite layers."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7</data>
+    </node>
+    <node id="&quot;MULTISTEP HYBRID DEPOSITION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Multistep hybrid deposition combines thermal evaporation with other processes like gas-phase and liquid-phase deposition."</data>
+      <data key="d2">chunk-b9819513ea120f204abef4bea327b8d7</data>
+    </node>
+    <node id="&quot;CVD&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Chemical vapor deposition (CVD) is used for depositing organic halides and reacting with inorganic precursors."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;SOLUTION METHODS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Solution methods involve depositing organic halide precursors followed by perovskite thermal evaporation."&lt;SEP&gt;"Solution methods require careful consideration of solvent compatibility for depositing layers above the perovskite layer."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb&lt;SEP&gt;chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;ADDITIVES&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Additives such as hypophosphorous acid, MACl-MABr mixtures or DMSO can enhance device performance and enable record-level PCEs."&lt;SEP&gt;"Carefully selected additives to enhance the quality of perovskite films through better crystallization control."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb&lt;SEP&gt;chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;PQD SOLAR CELLS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Perovskite quantum dot (PQD) solar cells offer several advantages over conventional bulk perovskite solar cells."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;PHASE STABILITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Phase stability is a metric for PQDs, which inhibits the transition to photoinactive polymorphs due to their high surface energy and surface-to-volume ratio."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;BANDGAP TUNABILITY&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"The bandgap of PQDs can be tuned by varying their sizes, making them versatile for diverse device structures and optoelectronic applications."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;FABRICATION SIMPLICITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Fabrication of PQD devices is simpler than bulk PSCs as it does not require a thermal annealing step."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;TOXICITY CONCERNS&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"Growing concerns over the environmental and health implications of lead ions challenge the sustainability of perovskite solar cells."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;TIN-BASED PEROVSKITES&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Tin-based perovskites are non-toxic alternatives to lead-containing perovskites, with lower toxicity, favourable optical bandgaps and high charge carrier mobilities."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;ONE-STEP SOLUTION PROCESSING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"One-step solution processing uses various A-site cations to enhance the perovskite film quality."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+    </node>
+    <node id="&quot;SEQUENTIAL DEPOSITION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method forming a layered structure using bulky ammonium cations and hexafluoro-2-propanol."&lt;SEP&gt;"Sequential deposition forms a layered structure using bulky ammonium cations and hexafluoro-2-propanol to give a 1D/3D hybrid tin–perovskite film."</data>
+      <data key="d2">chunk-48caa67f70073bdc5bf52f8f1738d1ca&lt;SEP&gt;chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;ISOLVENT DRIPPING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process where antisolvent is dripped to form uniform films."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;SNF2 AND EDAI2&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Materials added during the isolvent dripping process."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;FASNI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A material deposited by one-step or sequential methods in tin-based PSCs."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;PEDOT:PSS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Hydrophilic HTL used as a substrate for FASnI3 deposition."&lt;SEP&gt;"PEDOT:PSS is used as an HTL in inverted-type PSCs due to its high electrical conductivity and transparency."</data>
+      <data key="d2">chunk-af06abd9ef0c4b72be9600cf17586bd6&lt;SEP&gt;chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;PTAA&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A hydrophobic HTL material that can replace PEDOT:PSS in tin-based PSCs."&lt;SEP&gt;"PTAA is an alternative polymeric HTL material offering better stability than PEDOT:PSS."</data>
+      <data key="d2">chunk-af06abd9ef0c4b72be9600cf17586bd6&lt;SEP&gt;chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;HYDRAZINE VAPOUR POST-TREATMENT&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method used to enhance device stability by reducing Sn4+ to Sn2+."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;DMSO&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Lewis base material used in additive strategy for perovskite crystal growth."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;CS2AGBIX6&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"A double perovskite material offering a lead-free alternative to conventional lead halide perovskites."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;FA1−XCSXPB1−YSNYI3&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Lead–tin double perovskites enabling partial substitution of Pb2+ with Sn2+."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;TIO2 AND SNO2&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Metal oxide-based thin films used as charge transport layers in PSCs."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;SPIN-COATING AND SLOT-DIE COATING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Solution-type methods for synthesizing metal oxide thin films."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;MORPHOLOGICAL OPTIMIZATION, DOPING AND SURFACE TREATMENTS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Strategies to enhance the performance of TiO2 in PSCs."</data>
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+    </node>
+    <node id="&quot;EXTREMELY HIGH-TEMPERATURE ANNEALING (~500 °C)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process involving annealing at a temperature of approximately 500 degrees Celsius."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;TIO2&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Titanium dioxide, used as an electron transport layer material in perovskite solar cells."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;MORPHOLOGICAL OPTIMIZATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process aimed at improving the physical structure of TiO2 to enhance its performance."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;DOPING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"The addition of impurities to TiO2 to modify its electrical properties and improve performance."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;SURFACE TREATMENTS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Surface modification techniques applied to TiO2 to enhance its characteristics."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;SNO2&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Stannic oxide, used as an electron transport layer material in perovskite solar cells with a lower annealing temperature and higher electrical conductivity than TiO2."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;COLLOIDAL NANOPARTICLES DEPOSITION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method for depositing SnO2 using colloidal nanoparticles."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;CHEMICAL BATH DEPOSITION (CBD)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process used to deposit SnO2, producing denser films with fewer defects compared to conventional spin-coating methods but requiring longer post-treatment times."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;SPRAY PYROLYSIS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method for depositing SnO2 that can produce high-quality thin films."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;ZNO&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Zinc oxide, initially widely used in organic solar cells but less suitable for perovskite solar cells due to its reactivity with perovskites."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;NIOX (NICKEL OXIDE)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Nickel oxide, prominently used as a hole transport layer material in perovskite solar cells due to its wide bandgap and high open-circuit voltage."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;SPRAY PYROLYSIS (NIOX)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process for depositing NiOx, producing high-quality thin films."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;CHEMICAL BATH DEPOSITION (CBD) (NIOX)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A method for depositing NiOx that can produce dense and uniform layers but requires longer post-treatment times.""</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;ELECTROCHEMICAL DEPOSITION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process used to deposit NiOx, offering precise control over film thickness."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;ATOMIC LAYER DEPOSITION (ALD)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A dry-type method for depositing metal oxides such as NiOx, SnO2 and ZnO, producing high-quality films with fewer defects compared to solution methods."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;MAGNETRON SPUTTERING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process used to deposit NiOx, offering precise control over film thickness and quality.""</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;PULSED LASER DEPOSITION (PLD)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A dry-type method for depositing metal oxides such as NiOx, producing high-quality films with fewer defects compared to solution methods."</data>
+      <data key="d2">chunk-d24cbbad22315c1dcc9989a756f9f784</data>
+    </node>
+    <node id="&quot;LITHIUM BIS(TRIFLUOROMETHANESULFONYL)IMIDE (LI-TFSI)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Li-TFSI is a chemical doping agent used to enhance hole mobility."</data>
+      <data key="d2">chunk-af06abd9ef0c4b72be9600cf17586bd6</data>
+    </node>
+    <node id="&quot;TERT-BUTYLPYRIDINE (T-BP)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"t-BP is a chemical doping agent used to enhance hole mobility."</data>
+      <data key="d2">chunk-af06abd9ef0c4b72be9600cf17586bd6</data>
+    </node>
+    <node id="&quot;DROP CASTING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Drop casting is a method of depositing dopants onto perovskite films."</data>
+      <data key="d2">chunk-af06abd9ef0c4b72be9600cf17586bd6</data>
+    </node>
+    <node id="&quot;POLY(3-HEXYLTHIOPHENE) (P3HT)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"P3HT is a polymer HTL material with improved stability against thermal stress and moisture compared to PEDOT:PSS."</data>
+      <data key="d2">chunk-af06abd9ef0c4b72be9600cf17586bd6</data>
+    </node>
+    <node id="&quot;BHT&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"BHT is incorporated during film formation by mixing it into the precursor solution."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;FILM FORMATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Film formation involves incorporating BHT into the precursor solution and depositing it on a substrate."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;C60&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Fullerene C60 has denser packing and higher electron mobility than PCBM."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;VACUUM THERMAL EVAPORATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"High-quality crystalline C60 thin films are fabricated through vacuum thermal evaporation with slow evaporation rates and degassing of the C60 powder under high vacuum."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;FILM QUALITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"The process of thermal evaporation ensures minimal kinetic energy loss and enhanced film quality."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;INDIUM TIN OXIDE (ITO)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Indium tin oxide is commonly used as a transparent conductor in PSCs."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;RADIOFREQUENCY SPUTTERING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Radiofrequency sputtering followed by high-temperature post-treatment ensures compactness and maximizes DC-to-optical conductivity."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;DC-TO-OPTICAL CONDUCTIVITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"High-temperature post-treatment maximizes DC-to-optical conductivity."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;METAL MESH&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Metal meshes offer high conductivity and aerial voids ensure high transparency."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;PATTERNING PROCESS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"The patterning process of sputtering and etching is costly for metal meshes."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;METALLIC NANOWIRES (MENWS)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Metallic nanowires have widths of a few tens of nanometres and lengths on the micrometre scale."</data>
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+    </node>
+    <node id="&quot;METALLIC FILM&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Metallic films are commonly made from metals such as gold, silver, aluminium, and copper."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;SILVER PASTE&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Silver paste is a solution-based material used to form metallic films but can damage the perovskite layer and limit electrical conductivity."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;EUTECTIC GALLIUM-INDIUM ALLOY&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Eutectic gallium–indium alloy is another solution-based material for forming metallic films, though it poses risks of damaging the perovskite layer."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;ELECTRODEPOSITION (ELECTROPLATING)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Electrodeposition involves depositing metal from a metal salt solution onto the perovskite surface using an electrochemical process."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;CARBON-BASED COUNTER ELECTRODES (TOP ELECTRODES)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Carbon-based counter electrodes, such as CNTs and carbon paste, are emerging alternatives to metallic films in PSCs due to their cost-effectiveness."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;CNTS (CARBON NANOTUBES)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"CNTs are a type of carbon-based material used for top electrodes in PSCs."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;CARBON PASTE&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Carbon paste is another promising nanocarbon electrode material, offering high stability and conductivity but with thickness and transparency limitations."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;FCCVD CNT FILMS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Free-standing FCCVD CNT films can be directly laminated onto the perovskite layer without solvents or thermal annealing."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;PCE (POWER CONVERSION EFFICIENCY)&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"PCE is a performance metric used to evaluate the effectiveness of PSCs."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;FLEXIBLE SUBSTRATES (POLYMER SUBSTRATES)&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Flexible substrates made from polymer materials are essential for flexible PSCs."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;DRY DEPOSITION METHODS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Dry deposition methods involve high temperatures, physical bombardment or lamination pressure and can cause damage to underlying layers."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;NONPOLAR SOLVENTS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Nonpolar solvents are typically preferred for depositing layers above the perovskite to avoid dissolving it."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;ATOMIC FORCE MICROSCOPY (AFM)&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Atomic force microscopy is used to probe the morphology and composition of perovskite films at nanoscale, providing high-resolution images."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;CONDUCTIVE AFM&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Conductive atomic force microscopy enables simultaneous measurement of local electrical properties in perovskite films."</data>
+      <data key="d2">chunk-0679f172789afdae7825bb070a6904bb</data>
+    </node>
+    <node id="&quot;TRANSMISSION ELECTRON MICROSCOPY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Transmission electron microscopy is used for atomic-level imaging, revealing crystallographic information and identifying defects."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;X-RAY DIFFRACTION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"X-ray diffraction determines the crystallographic structure and phase composition of perovskite films."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;FOURIER-TRANSFORM INFRARED SPECTROSCOPY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Fourier-transform infrared spectroscopy identifies vibrational modes in the perovskite structure."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;ULTRAVIOLET–VISIBLE (UV–VIS) ABSORPTION SPECTROSCOPY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"UV–Vis absorption spectroscopy elucidates optical absorption properties of a perovskite film."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;PHOTOLUMINESCENCE SPECTROSCOPY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Photoluminescence spectroscopy studies charge carrier recombination processes in perovskite films."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;TIME-RESOLVED PHOTOLUMINESCENCE&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A characterization technique used to study carrier lifetimes in PSC interfaces."&lt;SEP&gt;"Time-resolved photoluminescence measures the decay dynamics of photoluminescence, providing information on charge carrier lifetimes and radiative recombination efficiency."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc&lt;SEP&gt;chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;FOUR-POINT PROBE MEASUREMENTS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Four-point probe measurements determine sheet resistance to assess electrical conductivity."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;UV–VIS SPECTROSCOPY (FOR TRANSPARENCY)&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"UV–Vis spectroscopy evaluates the optical transparency of electrodes."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;SPACE-CHARGE-LIMITED CURRENT METHOD&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Space-charge-limited current method characterizes trap density and mobility of perovskite films."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;CURRENT–VOLTAGE (I–V) MEASUREMENTS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"I–V measurements determine PCE and identify the maximum power point of PSCs."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;EXTERNAL QUANTUM EFFICIENCY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"External quantum efficiency measures the fraction of incident photons converted to electrons at each wavelength."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;INCIDENT PHOTON-TO-ELECTRON CONVERSION EFFICIENCY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Incident photon-to-electron conversion efficiency provides a spectral response by measuring the fraction of incident photons converted to electrons."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;JSC&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Jsc is determined by integrating external quantum efficiency over the solar spectrum."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;NANOINDENTATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Nanoindentation measures mechanical resistance and ability to withstand deformation."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;CYCLIC FOLDING TESTS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Cyclic folding tests assess mechanical endurance of flexible PSCs by repeatedly folding the substrate."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;UNIVERSAL TESTING MACHINES&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Universal testing machines apply controlled forces for tensile and compression testing of PSCs."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;MECHANICAL RESISTANCE TO DEFORMATION&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Mechanical resistance to deformation is measured by nanoindentation."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;TENSILE STRENGTH&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Tensile strength is a measure provided by universal testing machines for PSCs."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;ELONGATION AT BREAK&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Elongation at break is a metric measured by universal testing machines for PSCs."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;YOUNG’S MODULUS&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Young’s modulus measures the stiffness of materials under stress, provided by universal testing machines."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;INTERFACIAL CONTACT QUALITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Interfacial contact quality is critical for optimizing charge extraction and reducing losses in PSCs."</data>
+      <data key="d2">chunk-deb75f13e639b9cf883f4b726ab20ba0</data>
+    </node>
+    <node id="&quot;PSC INTERFACES&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Interfaces in perovskite solar cells (PSCs) where carrier dynamics, surface morphology, chemical composition, and charge transport behaviour are analyzed."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;ELECTROCHEMICAL IMPEDANCE SPECTROSCOPY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process for studying charge transport dynamics in PSC interfaces."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;AFM&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Atomic force microscopy, a tool used to probe surface morphology at the nanoscale."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;X-RAY PHOTOELECTRON SPECTROSCOPY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A technique for investigating chemical composition and electronic states at PSC interfaces."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;HIGH-RESOLUTION TRANSMISSION ELECTRON MICROSCOPY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Used to reveal atomic-scale crystalline structure and defects in PSC interfaces."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;TIME-OF-FLIGHT SECONDARY ION MASS SPECTROMETRY&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process for mapping elemental distributions across PSC interfaces."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;BIPV&quot;">
+      <data key="d0">"APPLICATION"</data>
+      <data key="d1">"Building-integrated photovoltaics application for PSCs."&lt;SEP&gt;"Building-integrated photovoltaics, an application where PSCs are incorporated into building structures to generate electricity."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc&lt;SEP&gt;chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;WEARABLE DEVICES&quot;">
+      <data key="d0">"APPLICATION"</data>
+      <data key="d1">"Portable electronics that can be integrated with PSCs for power supply."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;TANDEM SOLAR CELLS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Solar cells composed of stacked perovskite and silicon layers to achieve higher efficiencies."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;PEPPERONI&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"A company involved in the production of perovskite–silicon tandem solar cells."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;TEAMUP&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"An organization engaged in the development and production of perovskite–silicon tandem solar cells."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;ADDEPT&quot;">
+      <data key="d0">"ORGANIZATION"</data>
+      <data key="d1">"A company working on pilot production lines for perovskite–silicon tandem solar cells."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;PEROVSKITE MATERIAL STABILITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"The durability and resistance to environmental degradation of perovskite materials, crucial for commercial viability."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;LEVELIZED COST OF ELECTRICITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"A measure used to assess the competitiveness of solar energy based on efficiency improvements."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;PCES OVER 30%&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"The power conversion efficiencies achieved by perovskite–silicon tandem cells, surpassing single-junction silicon cell limits."</data>
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+    </node>
+    <node id="&quot;DEGRADATION MECHANISMS&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Degradation mechanisms such as ion migration and phase segregation affect the long-term stability of PSCs."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;ION MIGRATION&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Ion migration is a degradation mechanism involving halide ions moving in perovskite layers under continuous light exposure."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;PHASE SEGREGATION&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Phase segregation occurs in mixed-halide perovskites, leading to reduced efficiency due to bandgap changes."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;THERMAL EXPANSION MISMATCH&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"The thermal expansion mismatch between perovskite and silicon layers can cause mechanical strain and delamination."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;IEC61215&quot;">
+      <data key="d0">"DATASET_OR_BENCHMARK"</data>
+      <data key="d1">"IEC61215 is an international standard for testing solar photovoltaic modules."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;INTERNATIONAL SUMMIT ON ORGANIC PV STABILITY (ISOS)&quot;">
+      <data key="d0">"RESEARCH_EVENT"</data>
+      <data key="d1">"The ISOS introduced tailored protocols for PSC stability tests, such as light soaking and thermal cycling."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;LIGHT SOAKING TEST&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process used to evaluate the long-term performance of PSCs under continuous light exposure."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;THERMAL CYCLING TEST&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process that evaluates mechanical stress from temperature variations in perovskite–silicon tandem systems."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;DAMP-HEAT TEST&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A process simulating long-term moisture exposure to assess stability under high humidity conditions."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;I-V CHARACTERISTICS TRACKING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Tracking I-V characteristics over time provides insights into degradation patterns and efficiency retention."</data>
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+    </node>
+    <node id="&quot;ORGANIC SOLVENTS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Organic solvents are used in the deposition process of perovskite solar cells."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;SOLVENT-FREE DEPOSITION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A manufacturing process that aims to reduce environmental impact by avoiding the use of organic solvents."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;GREEN SOLVENT ALTERNATIVES&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Alternative materials used in place of traditional organic solvents to mitigate environmental concerns."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;NON-HAZARDOUS SOLVENT SYSTEMS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Solvent systems designed to minimize health and environmental risks during manufacturing."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;RECYCLABILITY OF PSCS&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"The ability to recover perovskite materials from solar cells for reuse or recycling."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;PEROVSKITE MATERIALS RECOVERY RATE&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Up to 90% recovery rate achieved in some studies."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;ENVIRONMENTAL FOOTPRINT OF PSCS&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"The ecological impact of perovskite solar cell technologies compared to traditional silicon cells."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;PSC ARCHITECTURES&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Different structural designs used for perovskite solar cells."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;STANDARDIZED RECYCLING PROCESSES&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A set of standardized procedures aimed at facilitating the recycling of PSCs."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;MATERIAL SCIENCE ADVANCES&quot;">
+      <data key="d0">"RESEARCH_EVENT"</data>
+      <data key="d1">"Advancements in developing stable, lead-free perovskites and environmentally benign manufacturing processes."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;REGULATORY FRAMEWORK&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A comprehensive set of rules governing the production, use, and end-of-life management of PSCs."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;EFFICIENCY AND STABILITY IMPROVEMENTS&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Continued enhancements in performance metrics for perovskite solar cells."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;REPRODUCIBILITY ISSUES&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Inconsistent batch-to-batch and lab-to-lab reproducibility of PSCs, affecting device performance and stability."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;HIDDEN VARIABLES DURING FABRICATION AND PROCESSING&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"Unintended variations in perovskite composition, defect density, and crystal quality due to hidden factors."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;PROCESSING CONDITIONS SENSITIVITY&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Perovskites are inherently sensitive to environmental conditions such as oxygen, humidity, and temperature fluctuations."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;ANTISOLVENT DROP METHOD&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A solution-processed coating technique involving the use of an antisolvent during thin film formation."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;ROBOT-CONTROLLED FABRICATION METHODS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Innovative approaches using robots and machine learning to enhance consistency in PSC manufacturing."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;SOLVENT-FREE VACUUM PROCESS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"A proposed method for improving reproducibility by avoiding solvents during the deposition of perovskite materials."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;PRECURSOR PURITY&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"The quality and consistency of precursor chemicals used in PSC fabrication."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;ENVIRONMENTAL CONDITIONS&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"Temperature, atmosphere, humidity, and other environmental factors affecting the manufacturing process."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;EQUIPMENT SPECIFICATIONS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Details about equipment used during the fabrication process that can influence reproducibility."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;VIDEO RECORDING OF FABRICATION PROCEDURES&quot;">
+      <data key="d0">"DATASET_OR_BENCHMARK"</data>
+      <data key="d1">"A full video demonstrating the fabrication and processing steps for PSCs to ensure reproducibility."</data>
+      <data key="d2">chunk-200f5b0fd2af9933f4a8f3775b073479</data>
+    </node>
+    <node id="&quot;PEROVSKITE ACTIVE LAYER FABRICATION&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"The process of fabricating the perovskite active layer in solar cells."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;PRECURSOR SOLUTIONS FINE-TUNING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Fine-tuning precursor solutions to control nucleation and crystal growth for better uniformity and reduced defects."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;MIXED SOLVENT SYSTEMS&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Mixed solvent systems used in perovskite fabrication for enhanced film quality."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;PASSIVATION LAYERS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Passivation layers incorporated into devices to mitigate defect sites and improve electronic properties."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;VAPOUR-ASSISTED DEPOSITION TECHNIQUES&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Advanced deposition technique using vapour assistance for high-quality perovskite layer fabrication."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;VACUUM-BASED METHODS&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Deposition method under vacuum conditions to achieve precise control over film composition and thickness."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;MACHINE-LEARNING ALGORITHMS&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Use of machine learning for real-time optimization in perovskite fabrication processes."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;AUTOMATED FABRICATION PROCESSES&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Automated systems used to optimize parameters during the fabrication of perovskite active layers."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;MATERIAL ENGINEERING&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Engineering materials for improved performance in perovskite solar cells."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;ADVANCED DEPOSITION TECHNIQUES&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Techniques such as hybrid deposition methods to enhance film quality and uniformity."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;AUTOMATION AND MACHINE LEARNING&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Combination of automation and AI for real-time optimization in perovskite fabrication."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;SOLUTION PROCESSING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Fabrication method involving liquid-based processes for depositing materials."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;HYBRID DEPOSITION TECHNIQUES&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Combination of solution and dry methods to enhance film quality in perovskite fabrication."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;ADDITIVE ENGINEERING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Engineering additives to improve the morphology and structure of perovskite films."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;COMPOSITION OPTIMIZATION&quot;">
+      <data key="d0">"MECHANISM"</data>
+      <data key="d1">"Optimizing the composition of materials for better performance in perovskite solar cells."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;LEAD-FREE ALTERNATIVES&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Materials developed to replace lead-based perovskites, such as tin-based compounds."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;ENVIRONMENTAL STABILITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Stability under environmental conditions is a critical metric for perovskite solar cells."</data>
+      <data key="d2">chunk-9712dc0a56fc9d37a5dab12d75784ddb</data>
+    </node>
+    <node id="&quot;MANUFACTURING COSTS&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"Lower manufacturing costs compared to established technologies like crystalline silicon."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;FABRICATION PROCESSES&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Simpler fabrication processes for PSCs."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;CRYSTALLINE SILICON&quot;">
+      <data key="d0">"MATERIAL"</data>
+      <data key="d1">"Energy-intensive production material for traditional solar cells."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;THIN FILM PHOTOVOLTAICS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Complex deposition methods required for thin film cells."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;MECHANICAL FLEXIBILITY&quot;">
+      <data key="d0">"CONDITION"</data>
+      <data key="d1">"Mechanical flexibility of PSCs compared to rigid silicon cells."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;ORGANIC SOLAR CELLS&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Flexible and lightweight but less efficient than PSCs."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;PORTABLE ELECTRONICS&quot;">
+      <data key="d0">"APPLICATION"</data>
+      <data key="d1">"Portable electronics applications for PSCs."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;LONG-TERM STABILITY&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Long-term stability challenges for PSCs."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;ENCAPSULATION STRATEGIES&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"Encapsulation methods to improve long-term stability of PSCs."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;ROLL-TO-ROLL MANUFACTURING&quot;">
+      <data key="d0">"PROCESS"</data>
+      <data key="d1">"High-throughput fabrication process for large-area modules."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;TANDEM STRUCTURES&quot;">
+      <data key="d0">"DEVICE_STRUCTURE"</data>
+      <data key="d1">"Combination of perovskites with other materials to enhance efficiency."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;RENEWABLE ENERGY ADOPTION&quot;">
+      <data key="d0">"METRIC"</data>
+      <data key="d1">"Potential impact on renewable energy adoption, especially in developing regions."</data>
+      <data key="d2">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+    </node>
+    <node id="&quot;BULKY AMMONIUM CATIONS AND HEXAFLUORO-2-PROPANOL&quot;">
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d1">"Sequential deposition uses these materials to form a layered structure."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;SN4+ TO SN2+&quot;">
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d1">"Hydrazine vapour post-treatment reduces Sn4+ to Sn2+, enhancing stability."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;PEROVSKITE CRYSTAL GROWTH&quot;">
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d1">"DMSO assists in the oriented slow growth of perovskite crystals."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;DOUBLE PEROVSKITES&quot;">
+      <data key="d2">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d1">"Cs2AgBiX6 is a representative double perovskite material."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;ITO&quot;">
+      <data key="d2">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d1">"Radiofrequency sputtering followed by high-temperature post-treatment ensures compactness and maximizes DC-to-optical conductivity."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;CARRIER LIFETIMES&quot;">
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d1">"Time-resolved photoluminescence is used to study carrier lifetimes in PSC interfaces."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;CHARGE TRANSPORT DYNAMICS&quot;">
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d1">"Electrochemical impedance spectroscopy studies charge transport dynamics in PSC interfaces."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;SURFACE MORPHOLOGY&quot;">
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d1">"AFM is used to probe the nanoscale surface features of PSC interfaces, affecting charge transfer and recombination."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;CHEMICAL COMPOSITION&quot;">
+      <data key="d2">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d1">"X-ray photoelectron spectroscopy investigates chemical composition and electronic states at PSC interfaces."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;MECHANICAL STRAIN&quot;">
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d1">"The text describes thermal expansion mismatch leading to mechanical strain in perovskite devices."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;MOISTURE EXPOSURE&quot;">
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d1">"The damp-heat test simulates long-term moisture exposure to assess stability under high humidity conditions."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;DEGRADATION PATTERNS&quot;">
+      <data key="d2">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d1">"Tracking I-V characteristics provides insights into degradation patterns and efficiency retention over time."</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <edge source="&quot;金属卤化物钙钛矿材料&quot;" target="&quot;光电转换效率(PCE)&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提到，通过优化金属卤化物钙钛矿材料的化学组成可以提高PSCs的光电转换效率。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;金属卤化物钙钛矿材料&quot;" target="&quot;电荷传输层(CSL)&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"金属卤化物钙钛矿材料作为光活性层，与电荷传输层共同作用以实现高效的光电转换。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;光电转换效率(PCE)&quot;" target="&quot;电荷传输层(CSL)&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"有效的电荷传输层设计能够减少复合损失，从而提升太阳能电池的整体性能和光电转换效率。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;光电转换效率(PCE)&quot;" target="&quot;倒置结构(P-I-N)&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中提到，通过优化PSCs的架构（如采用倒置结构），可以提高太阳能电池的整体性能和光电转换效率。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;光电转换效率(PCE)&quot;" target="&quot;正常结构(N-I-P)&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中同样指出，正常结构配置下的PSCs也能够通过优化设计提升其光电转换效率。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;电荷传输层(CSL)&quot;" target="&quot;正常结构(N-I-P)&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"在PSCs的正常结构中，电荷传输层位于金属卤化物钙钛矿材料和电极之间，负责有效收集光生载流子。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;电荷传输层(CSL)&quot;" target="&quot;倒置结构(P-I-N)&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"在PSCs的倒置结构中，电荷传输层同样位于金属卤化物钙钛矿材料和电极之间，但其位置与正常结构相反。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;正常结构(N-I-P)&quot;" target="&quot;倒置结构(P-I-N)&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中提到PSCs有两种主要的架构配置：正常结构（n-i-p）和倒置结构（p-i-n）。"</data>
+      <data key="d6">chunk-c76efd6a0e55b6469513c17bc77e8b01</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PSCS&quot;" target="&quot;EFFICIENCY&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"The text mentions that PSCs can exceed 30% efficiency."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PSCS&quot;" target="&quot;MECHANICAL FLEXIBILITY&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"The text states that PSCs have mechanical flexibility unlike rigid silicon cells."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PSCS&quot;" target="&quot;BIPV&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Versatility of PSCs makes them suitable for BIPV applications."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PSCS&quot;" target="&quot;PORTABLE ELECTRONICS&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The text mentions that PSCs are advantageous for portable electronics due to their lightweight and flexible nature."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;STABILITY&quot;" target="&quot;BULKY ORGANIC CATION&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The hydrophobic nature of bulky organic cations enhances the stability of PSCs."</data>
+      <data key="d6">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;STABILITY&quot;" target="&quot;DRY METHODS&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"Dry methods are linked with improved stability in perovskite solar cells."</data>
+      <data key="d6">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;STABILITY&quot;" target="&quot;CO-EVAPORATION&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Understanding nucleation and growth mechanisms in co-evaporation is vital for producing stable perovskite films."</data>
+      <data key="d6">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;STABILITY&quot;" target="&quot;BHT&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The counter anion in BHT molecules may interact with the perovskite precursor, modulating growth kinetics to improve stability."</data>
+      <data key="d6">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;STABILITY&quot;" target="&quot;DEGRADATION MECHANISMS&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"The text links the metric of stability with specific degradation mechanisms."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;STABILITY&quot;" target="&quot;IEC61215&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"IEC61215 is used as a standard protocol for assessing the stability of solar photovoltaic modules."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;EFFICIENCY&quot;" target="&quot;POST-TREATMENT SURFACE PASSIVATION&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Creating 2D/3D perovskite heterojunctions enhances the efficiency of PSCs."</data>
+      <data key="d6">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;EFFICIENCY&quot;" target="&quot;CRYSTALLINE SILICON&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"Crystalline silicon has higher production energy intensity but established efficiency levels."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;EFFICIENCY&quot;" target="&quot;ORGANIC SOLAR CELLS&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Organic solar cells are less efficient than PSCs despite similar mechanical properties."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;CSPBI3&quot;" target="&quot;THERMAL EVAPORATION METHOD&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Thermal evaporation can fabricate CsPbI3, an all-inorganic perovskite material."</data>
+      <data key="d6">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SPRAY COATING&quot;" target="&quot;DROPLET STAGES&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"Spray coating involves four successive droplet stages."</data>
+      <data key="d6">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;OCTAHEDRAL FRAMEWORK&quot;" target="&quot;LATTICE ENERGY&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The octahedral framework affects lattice energy, influencing material stability."</data>
+      <data key="d6">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;ROTATIONAL FREEDOM&quot;" target="&quot;ENTROPY CONTRIBUTION&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"Lower rotational freedom at lower temperatures reduces entropy contribution to Gibbs free energy."</data>
+      <data key="d6">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;CUBIC Α-FAPBI3&quot;" target="&quot;HEXAGONAL Δ-FAPBI3&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"At higher temperatures, cubic α-FAPbI3 is favored over hexagonal δ-FAPbI3 due to higher entropy."</data>
+      <data key="d6">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PHASE INSTABILITY&quot;" target="&quot;COMPOSITIONAL ENGINEERING&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Compositional engineering aims to stabilize the α-phase and mitigate phase instability challenges."</data>
+      <data key="d6">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SOLVENT ENGINEERING&quot;" target="&quot;VOLATILE ORGANIC HALIDES&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Solvent engineering uses volatile organic halides like MACl to form stable perovskite films."</data>
+      <data key="d6">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;METHYLAMMONIUM CHLORIDE (MACL)&quot;" target="&quot;ONE-STEP SPIN COATING&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"MACl is used in one-step spin coating processes to stabilize the α-FAPbI3 phase during film formation."</data>
+      <data key="d6">chunk-8130047c8f3fb4770ae775ad05e16988</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;HUMIDITY CONTROL&quot;" target="&quot;THERMAL ANNEALING&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The text states that humidity control is crucial during the thermal annealing process."</data>
+      <data key="d6">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;POST-TREATMENT SURFACE PASSIVATION&quot;" target="&quot;SOLVENT&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"A suitable solvent is needed to dissolve bulky organic cations for creating 2D/3D perovskite heterojunctions."</data>
+      <data key="d6">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;BULKY ORGANIC CATION&quot;" target="&quot;2D PEROVSKITE LAYER&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The choice of bulky organic cation affects the formation and properties of the 2D perovskite layer."</data>
+      <data key="d6">chunk-5f60c536f55cb65d3f2f580cf324e04c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;ASSISTED AIR KNIFE (ARGON OR NITROGEN)&quot;" target="&quot;BLADE COATING&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"The assisted air knife is used in the blade coating process."</data>
+      <data key="d6">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;UNIFORM FILM QUALITY&quot;" target="&quot;SLOT-DIE METHOD&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Slot-die method aims to achieve uniform film quality."</data>
+      <data key="d6">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SURFACTANTS&quot;" target="&quot;PEROVSKITE ISLAND FORMATION&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"Surfactants mitigate perovskite island formation during drying."</data>
+      <data key="d6">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SLOT-DIE COATER&quot;" target="&quot;SLOT-DIE METHOD&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Slot-die coater is used in the slot-die method for coating."</data>
+      <data key="d6">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SLOT-DIE METHOD&quot;" target="&quot;FILM MORPHOLOGY AND PHOTOVOLTAIC PERFORMANCE&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Temperature influences film morphology and photovoltaic performance during slot-die coating."</data>
+      <data key="d6">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SLOT-DIE METHOD&quot;" target="&quot;HIGH-PERFORMANCE PSCS&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"High-performance perovskite solar cells require efficient slot-die designs."</data>
+      <data key="d6">chunk-fc884b66e58e79d87e17bbaa5757ff73</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;THERMAL EVAPORATION METHOD&quot;" target="&quot;REPRODUCIBILITY&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Thermal evaporation has better reproducibility compared to solution-based methods."</data>
+      <data key="d6">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;LEAD PEROVSKITES&quot;" target="&quot;DRY METHODS&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Dry methods are used to deposit lead perovskites without solvents."</data>
+      <data key="d6">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;REPRODUCIBILITY&quot;" target="&quot;MULTISTEP HYBRID DEPOSITION&quot;">
+      <data key="d4">5.0</data>
+      <data key="d5">"Further research is needed to enhance the reproducibility of multistep hybrid deposition processes."</data>
+      <data key="d6">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SCALABILITY&quot;" target="&quot;SEQUENTIAL EVAPORATION&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"Sequential evaporation faces challenges with scalability but shows promise for higher efficiencies."</data>
+      <data key="d6">chunk-b9819513ea120f204abef4bea327b8d7</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;CVD&quot;" target="&quot;SOLUTION METHODS&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"The text mentions both CVD and solution methods as deposition processes for perovskite materials."</data>
+      <data key="d6">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;ADDITIVES&quot;" target="&quot;PQD SOLAR CELLS&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Additives can enhance the performance of PQD solar cells by improving stability and enabling record-level PCEs."</data>
+      <data key="d6">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;PQD SOLAR CELLS&quot;" target="&quot;PHASE STABILITY&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Phase stability is a key metric for PQDs, which enhances the overall performance of PQD solar cells."</data>
+      <data key="d6">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;BANDGAP TUNABILITY&quot;" target="&quot;FABRICATION SIMPLICITY&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"Bandgap tunability allows PQDs to be used in various device structures without complicating the fabrication process."</data>
+      <data key="d6">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;TOXICITY CONCERNS&quot;" target="&quot;TIN-BASED PEROVSKITES&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Tin-based perovskites are developed as a solution to mitigate toxicity concerns associated with lead-containing perovskites."</data>
+      <data key="d6">chunk-48caa67f70073bdc5bf52f8f1738d1ca</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;SEQUENTIAL DEPOSITION&quot;" target="&quot;BULKY AMMONIUM CATIONS AND HEXAFLUORO-2-PROPANOL&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Sequential deposition uses these materials to form a layered structure."</data>
+      <data key="d6">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;ISOLVENT DRIPPING&quot;" target="&quot;SNF2 AND EDAI2&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"These materials are added during isolvent dripping."</data>
+      <data key="d6">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;FASNI3&quot;" target="&quot;PEDOT:PSS&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"FASnI3 is deposited on PEDOT:PSS in tin-based PSCs."</data>
+      <data key="d6">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;HYDRAZINE VAPOUR POST-TREATMENT&quot;" target="&quot;SN4+ TO SN2+&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Hydrazine vapour post-treatment reduces Sn4+ to Sn2+, enhancing stability."</data>
+      <data key="d6">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;DMSO&quot;" target="&quot;PEROVSKITE CRYSTAL GROWTH&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"DMSO assists in the oriented slow growth of perovskite crystals."</data>
+      <data key="d6">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;CS2AGBIX6&quot;" target="&quot;DOUBLE PEROVSKITES&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Cs2AgBiX6 is a representative double perovskite material."</data>
+      <data key="d6">chunk-36a182571f182e328006fc2c9695be26</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;BHT&quot;" target="&quot;FILM FORMATION&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"BHT is incorporated during film formation by mixing it into the precursor solution."</data>
+      <data key="d6">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;C60&quot;" target="&quot;VACUUM THERMAL EVAPORATION&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"High-quality crystalline C60 thin films are fabricated through vacuum thermal evaporation with slow evaporation rates and degassing of the C60 powder under high vacuum."</data>
+      <data key="d6">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;VACUUM THERMAL EVAPORATION&quot;" target="&quot;FILM QUALITY&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Using an ultra-high vacuum environment during thermal evaporation can diminish the kinetic energy lost by evaporated particles, enhancing the resulting thin film quality."</data>
+      <data key="d6">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;RADIOFREQUENCY SPUTTERING&quot;" target="&quot;ITO&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Radiofrequency sputtering followed by high-temperature post-treatment ensures compactness and maximizes DC-to-optical conductivity."</data>
+      <data key="d6">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;RADIOFREQUENCY SPUTTERING&quot;" target="&quot;DC-TO-OPTICAL CONDUCTIVITY&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"High-temperature post-treatment following radiofrequency sputtering maximizes DC-to-optical conductivity."</data>
+      <data key="d6">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;METAL MESH&quot;" target="&quot;PATTERNING PROCESS&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"The patterning process of sputtering and etching is costly for metal meshes."</data>
+      <data key="d6">chunk-c6ccb4532b1e165edd100321de7becdd</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;TIME-RESOLVED PHOTOLUMINESCENCE&quot;" target="&quot;CARRIER LIFETIMES&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Time-resolved photoluminescence is used to study carrier lifetimes in PSC interfaces."</data>
+      <data key="d6">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;ELECTROCHEMICAL IMPEDANCE SPECTROSCOPY&quot;" target="&quot;CHARGE TRANSPORT DYNAMICS&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Electrochemical impedance spectroscopy studies charge transport dynamics in PSC interfaces."</data>
+      <data key="d6">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;AFM&quot;" target="&quot;SURFACE MORPHOLOGY&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"AFM is used to probe the nanoscale surface features of PSC interfaces, affecting charge transfer and recombination."</data>
+      <data key="d6">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;X-RAY PHOTOELECTRON SPECTROSCOPY&quot;" target="&quot;CHEMICAL COMPOSITION&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"X-ray photoelectron spectroscopy investigates chemical composition and electronic states at PSC interfaces."</data>
+      <data key="d6">chunk-81c2ea0689def4e4caf4c8646228d9cc</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;ION MIGRATION&quot;" target="&quot;PHASE SEGREGATION&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Both ion migration and phase segregation are mentioned as key degradation mechanisms affecting PSCs."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;THERMAL EXPANSION MISMATCH&quot;" target="&quot;MECHANICAL STRAIN&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"The text describes thermal expansion mismatch leading to mechanical strain in perovskite devices."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;INTERNATIONAL SUMMIT ON ORGANIC PV STABILITY (ISOS)&quot;" target="&quot;LIGHT SOAKING TEST&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The ISOS introduced light soaking tests to evaluate PSC stability under continuous light exposure."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;THERMAL CYCLING TEST&quot;" target="&quot;MECHANICAL STRAIN&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"Thermal cycling tests address mechanical stress from thermal expansion mismatches in perovskite–silicon tandem systems."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;DAMP-HEAT TEST&quot;" target="&quot;MOISTURE EXPOSURE&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"The damp-heat test simulates long-term moisture exposure to assess stability under high humidity conditions."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;I-V CHARACTERISTICS TRACKING&quot;" target="&quot;DEGRADATION PATTERNS&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Tracking I-V characteristics provides insights into degradation patterns and efficiency retention over time."</data>
+      <data key="d6">chunk-d088cbe1e296a8b00f972166780f5543</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;MANUFACTURING COSTS&quot;" target="&quot;FABRICATION PROCESSES&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Simpler fabrication processes contribute to lower manufacturing costs for PSCs."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;MANUFACTURING COSTS&quot;" target="&quot;ROLL-TO-ROLL MANUFACTURING&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"Roll-to-roll manufacturing can reduce production costs through high-throughput fabrication."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;LONG-TERM STABILITY&quot;" target="&quot;ENCAPSULATION STRATEGIES&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"Encapsulation methods aim to improve the long-term stability of PSCs."</data>
+      <data key="d6">chunk-90ab7d2cc39818fa13e7bc38631de4ae</data>
+      <data key="d7">1</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,3472 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="order" attr.type="long" />
+  <key id="d6" for="edge" attr.name="source_id" attr.type="string" />
+  <key id="d5" for="edge" attr.name="description" attr.type="string" />
+  <key id="d4" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d3" for="node" attr.name="clusters" attr.type="string" />
+  <key id="d2" for="node" attr.name="source_id" attr.type="string" />
+  <key id="d1" for="node" attr.name="description" attr.type="string" />
+  <key id="d0" for="node" attr.name="entity_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="&quot;宣帝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"宣帝即司马懿，在文中被提及是景帝之父。"&lt;SEP&gt;"晋书中的重要人物，即司马懿。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879&lt;SEP&gt;chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 5}]</data>
+    </node>
+    <node id="&quot;司马懿&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"字仲达，河内温县人，晋朝开国皇帝的先祖之一。"&lt;SEP&gt;"曹魏时期的军事家和政治家，曾讨伐孟达并平定蜀汉入侵。"&lt;SEP&gt;"曹魏时期的著名将领，与诸葛亮多次交战。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-9463cd93d6daafef59c3af2e4fed727f&lt;SEP&gt;chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;魏武帝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曹操在建立魏国前的称号，与司马懿有君臣关系。"</data>
+      <data key="d2">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+    </node>
+    <node id="&quot;南阳太守杨俊&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"汉末名士，以识人著称，曾评价年轻的司马懿为非常之器。"</data>
+      <data key="d2">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;尚书清河崔琰&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与司马懿兄长关系密切，并对其能力有高度评价。"</data>
+      <data key="d2">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;刘备&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"刘备是三国时期蜀汉的开国皇帝。"&lt;SEP&gt;"汉末三国时期的重要人物，曾夺取刘璋的益州。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;张鲁&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"汉末割据势力之一，在汉中地区活动。"</data>
+      <data key="d2">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 11}]</data>
+    </node>
+    <node id="&quot;孙权&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"三国时期吴国君主，曾出兵声援文懿。"&lt;SEP&gt;"东吴君主，曾派兵西进并攻占公安。"&lt;SEP&gt;"东吴的建立者，与魏国时有交战和议和。"</data>
+      <data key="d2">chunk-c7888bcf143b0a3fc11a44ae606bbb0c&lt;SEP&gt;chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;胡修&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"荆州刺史，因粗暴被司马懿评价为不可居边。"</data>
+      <data key="d2">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;傅方&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"南乡太守，因骄奢被司马懿评价为不可居边。"</data>
+      <data key="d2">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;吕蒙&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"东吴名将，曾攻占公安并俘获关羽。"&lt;SEP&gt;"东吴将领，在关羽围樊城时袭击了公安。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-c90e3719782f621123d86b5529919f80</data>
+    </node>
+    <node id="&quot;关羽&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"关羽为蜀汉名将，在此段落中提到被吕蒙击败。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;魏武&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"魏武指曹操，文中多次提及他做出决策和任命官员。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;帝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"帝即位时焚毁了奇技异服，表明其对礼仪的重视。"&lt;SEP&gt;"指代当时在位的皇帝，未具体命名。"&lt;SEP&gt;"指代曹魏皇帝，与司马懿有直接对话关系。"&lt;SEP&gt;"文中指代的军事指挥官，可能是司马氏家族成员之一。"&lt;SEP&gt;"文中指代的司马懿，魏国军事统帅。"&lt;SEP&gt;"文中指代的皇帝，未明确具体身份。"&lt;SEP&gt;"文中指曹魏时期的某位皇帝或高级官员，具体身份需结合上下文确定。"&lt;SEP&gt;"文中未明确指出具体人物，但根据上下文推测为司马昭。"&lt;SEP&gt;"文中未明确指出具体人物，但根据上下文推测可能是晋朝皇帝之一。"&lt;SEP&gt;"文中未明确指出具体身份的皇帝，但根据上下文推测为曹魏时期的君主。"&lt;SEP&gt;"文中未明确指出具体身份的皇帝，但根据上下文推测应指曹魏时期的某位君主。"&lt;SEP&gt;"文中的‘帝’指的是曹丕或后来的明帝，具体根据上下文判断。此处以曹丕为主。"</data>
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf&lt;SEP&gt;chunk-a6a3d2d030016f29fdbdb807c9d37526&lt;SEP&gt;chunk-0aab18802c20dd9828d38ec762aecff5&lt;SEP&gt;chunk-0d14f92c38e51fee9794371cd81f9a50&lt;SEP&gt;chunk-27fb2da51d1461ad36b25bdc1be16def&lt;SEP&gt;chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05&lt;SEP&gt;chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-bd4af21bba0f61af52df5053079ed0e4&lt;SEP&gt;chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-41ba236519baa8fba85c3d55e9c809c0&lt;SEP&gt;chunk-ff0179a3255ac823d318e2d122ba6437</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;河津亭侯&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"魏文帝封给‘帝’的爵位。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;曹仁&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曹操手下的将领，在襄阳驻守。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;萧何&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"历史上有匡佐之功，被用来比较帝的贡献。"&lt;SEP&gt;"汉初名臣，文中用来比喻重要性的人物。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;曹参&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"汉初名臣，文中用来对比说明人物的重要性。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+    </node>
+    <node id="&quot;襄阳&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于荆州的重要城市，是军事要地。"&lt;SEP&gt;"襄阳是一个地点，曾遭受万郁的侵袭。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6&lt;SEP&gt;chunk-ca22ed63e4b7605766376d7262916dac</data>
+    </node>
+    <node id="&quot;许昌&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"帝崩逝之地。"&lt;SEP&gt;"文中提到的地名，曹爽未前往。"&lt;SEP&gt;"魏国的都城之一，在此段落中作为驻守地点提及。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-a6a3d2d030016f29fdbdb807c9d37526&lt;SEP&gt;chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;广陵&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"东吴的一个地方，文中提到天子从这里返回洛阳。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+    </node>
+    <node id="&quot;江夏&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于荆州的重要城市，曾被孙权围困。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+    </node>
+    <node id="&quot;孟达&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"投降魏国后受到重用，但被认为不可信任。"&lt;SEP&gt;"曾与司马懿有交集，后被诛杀。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 8}]</data>
+    </node>
+    <node id="&quot;申仪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与孟达有矛盾的魏兴太守。"&lt;SEP&gt;"魏兴地区的专权者，因怀疑而被捕送京师。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;诸葛亮&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"三国时期蜀汉丞相，以智谋和军事才能著称。"&lt;SEP&gt;"蜀汉丞相，军事家和政治家。"&lt;SEP&gt;"蜀汉丞相，在此段落中提到对孟达有所行动。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 10}]</data>
+    </node>
+    <node id="&quot;郭模&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被派遣假装投降以泄露孟达的计划。"</data>
+      <data key="d2">chunk-ca22ed63e4b7605766376d7262916dac</data>
+    </node>
+    <node id="&quot;邓贤&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"孟达的外甥，在孟达被围时投降。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;李辅&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"孟达的手下将领之一，在孟达被围时投降。"&lt;SEP&gt;"李辅为前将军，与钟会一同进攻蜀汉。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;吴国&quot;">
+      <data key="d0">"REGIME"</data>
+      <data key="d1">"三国时期的一个政权，与蜀汉有联盟关系。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;上庸城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于魏兴地区，是孟达的驻地之一。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 8}]</data>
+    </node>
+    <node id="&quot;西城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿进攻孟达时经过的地方。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;宛&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿平定孟达后返回并劝农桑之地。"&lt;SEP&gt;"天子派遣使者劳军到达的地名。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;魏兴&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"申仪专权的地区，位于汉中附近。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;黄钺&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"古代高级武官所持的象征权力的兵器。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;大将军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"曹魏时期的重要军事职位之一。"&lt;SEP&gt;"魏嘉平四年春正月被任命为大将军。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;假黄钺&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"授予司马懿的特殊军衔，表示其地位崇高。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;车骑将军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"张郃所担任的高级武官职务。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;后将军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"费曜所担任的高级武官职务。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;征蜀护军&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"负责防御和讨伐蜀汉的军事机构。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;雍州刺史&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"郭淮所担任的地方行政长官职位。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;祁山&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"中国古代军事战略中的重要地点之一，位于今甘肃省境内。"&lt;SEP&gt;"诸葛亮北伐时的重要据点之一。"&lt;SEP&gt;"诸葛绪军队的集结地。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-e07e0f0945c27edf5f639ca2099c9a50&lt;SEP&gt;chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+    </node>
+    <node id="&quot;天水&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于中国西北部，是三国时期重要的军事要地。"</data>
+      <data key="d2">chunk-0626119b3690436749f3a159594a1bdb</data>
+    </node>
+    <node id="&quot;渭水&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于中国陕西省中部的一条河流，是古代重要的交通要道。"</data>
+      <data key="d2">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+    </node>
+    <node id="&quot;卤城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"诸葛亮屯兵之地，在祁山东南方向。"</data>
+      <data key="d2">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+    </node>
+    <node id="&quot;陈仓&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"古代关中地区的重要城镇，位于今陕西省宝鸡市。"</data>
+      <data key="d2">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+    </node>
+    <node id="&quot;天子&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指当时的皇帝，与司马昭有直接冲突关系。"&lt;SEP&gt;"指当时的皇帝，对军事行动有决策权。"&lt;SEP&gt;"指曹魏时期的皇帝，可能指的是明帝或后来的齐王即位前的身份。"&lt;SEP&gt;"文中多次提到的天子，指当时的皇帝。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-9463cd93d6daafef59c3af2e4fed727f&lt;SEP&gt;chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d3">[{"level": 0, "cluster": 6}]</data>
+    </node>
+    <node id="&quot;征蜀护军秦朗&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"负责防御蜀汉军队的官员。"</data>
+      <data key="d2">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;辛毗&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"魏国大臣，以忠诚和正直著称。"</data>
+      <data key="d2">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d3">[{"level": 0, "cluster": 6}]</data>
+    </node>
+    <node id="&quot;姜维&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"三国时期蜀汉的重要将领。"&lt;SEP&gt;"姜维是蜀汉的重要将领，在沓中与魏军对抗。"&lt;SEP&gt;"蜀汉将领，多次进攻陇右地区。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50&lt;SEP&gt;chunk-9463cd93d6daafef59c3af2e4fed727f&lt;SEP&gt;chunk-0aab18802c20dd9828d38ec762aecff5</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 10}]</data>
+    </node>
+    <node id="&quot;杨仪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"诸葛亮的长史，在诸葛亮死后负责指挥军队撤退。"&lt;SEP&gt;"诸葛亮部将，与魏延争权并斩杀魏延。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50&lt;SEP&gt;chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 10}]</data>
+    </node>
+    <node id="&quot;诸葛公&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"诸葛亮，蜀汉丞相，与司马懿对峙。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;魏延&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"诸葛亮部将，在权力斗争中被杨仪所杀。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 10}]</data>
+    </node>
+    <node id="&quot;关中&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿追击诸葛亮的地点之一，地名。"&lt;SEP&gt;"文中提到的地名，地理位置在中原西部。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;赤岸&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿追到的地方，得知诸葛亮已死。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+    </node>
+    <node id="&quot;辽东太守公孙文懿&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"反叛魏国的辽东地方官员。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;牛金&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司马懿部下将军，曾击退蜀将马岱入侵。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;武都氐王苻双、强端&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"率领族人六千余人投降魏国的部落首领。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;长安&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿从这里运送粮食到京师的地方。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+    </node>
+    <node id="&quot;京师&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"文中指代的魏国首都，即洛阳。"</data>
+      <data key="d2">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+    </node>
+    <node id="&quot;太尉&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马懿被升迁为太尉的官职。"&lt;SEP&gt;"邓艾因功被表为太尉，但随后因叛乱而被贬。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;司马公&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指文中提到的善于用兵的将领，即司马懿。"</data>
+      <data key="d2">chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;文懿&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中提到的被反对者的人物，可能是司马昭或类似人物。"&lt;SEP&gt;"被围困于襄平城的敌方首领，可能指公孙渊。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;襄平&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于文中提及的地理位置，是文懿据守的城市。"&lt;SEP&gt;"辽东地区的地名，在今辽宁沈阳附近。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;上庸&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿曾经攻取的地方，用于对比当前战役策略。"</data>
+      <data key="d2">chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d3">[{"level": 0, "cluster": 0}]</data>
+    </node>
+    <node id="&quot;纶直&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"将军纶直是文懿时期的一名官员，在文懿反叛前苦谏却被杀。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;贾范&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与纶直同为反对文懿的官员，同样被杀害。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;蓟&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"曹魏时期的北方重镇，位于今天北京地区。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;昆阳&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"曹魏时期的一个县名，增封给帝的食邑之一。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;齐王&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中提到的新即位的皇帝，可能是司马昭或类似人物。"&lt;SEP&gt;"遭遇多难时期的执政者。"&lt;SEP&gt;"齐王是司马攸被封的爵位。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-41ba236519baa8fba85c3d55e9c809c0&lt;SEP&gt;chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;大将军曹爽&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"与太傅共同辅佐少主的大将军职位。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;侍中、持节、都督中外诸军、录尚书事&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"帝被授予的官职，显示其在朝中的重要地位。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;大司马&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"最初提议给帝的职位，后改为太傅。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;太傅&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"文中提到的人物职位之一，具体未明确说明。"&lt;SEP&gt;"最终给予帝的实际职位，与汉代萧何相似待遇。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;散骑常侍&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马炎历任的官职之一。"&lt;SEP&gt;"帝之子师被授予的官职。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;列侯&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"帝的多个子弟都被封为列侯。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;骑都尉&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"帝的四个儿子被任命为骑都尉。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;东倭&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于东方的一个国家，向曹魏进贡。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;焉耆、危须诸国&quot;">
+      <data key="d0">"REGIME"</data>
+      <data key="d1">"西域地区的多个小国，向曹魏朝贡。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;弱水以南&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"指弱水河以南的地区，包括一些国家或部落。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;鲜卑名王&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"鲜卑族中的重要首领，向曹魏朝贡。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;芍陂、樊城、柤中&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"吴国将领进攻的地点，位于曹魏境内。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;三州口&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"吴军撤退后被追击到的地方。"</data>
+      <data key="d2">chunk-b9c78912aaedc064d2dbc1043c0263bb</data>
+    </node>
+    <node id="&quot;太常&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"太常是古代官职名，负责掌管国家祭祀、礼仪等事务。"</data>
+      <data key="d2">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;曹爽&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曹魏时期的重要人物，与司马懿有矛盾，并试图专擅朝政。"&lt;SEP&gt;"被司马懿计划诛杀的人物之一。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d3">[{"level": 0, "cluster": 6}]</data>
+    </node>
+    <node id="&quot;诸葛恪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴国太傅，曾围攻新城。"&lt;SEP&gt;"吴国将领，在文中被提及屯驻皖城。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;津阳门&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"曹魏都城洛阳的城门之一，帝送军时经过的地方。"</data>
+      <data key="d2">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;舒&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"地名，诸葛恪弃城而遁后，帝军驻扎之地。"</data>
+      <data key="d2">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+    </node>
+    <node id="&quot;淮阳、百尺二渠&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"曹魏时期修建的水利工程，用于灌溉和屯田。"</data>
+      <data key="d2">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;沔南&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"地名，文中提到需要留百姓在此以防贼寇再次来袭的地方。"</data>
+      <data key="d2">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+    </node>
+    <node id="&quot;柤中&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"地名，吴国侵犯后曹爽命令百姓返回此地，但帝认为不宜。"</data>
+      <data key="d2">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+    </node>
+    <node id="&quot;永宁宫&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"太后被迁往的宫殿，位于京城内。"</data>
+      <data key="d2">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d3">[{"level": 0, "cluster": 6}]</data>
+    </node>
+    <node id="&quot;明公&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指代文中提到的司马懿或类似人物。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;胜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"可能是文中提到的人物，具体身份未明确说明。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;爽&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指的是曹爽，在文中有被废除的记载。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;景帝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指代司马师或类似人物，与曹魏政权有直接关系。"&lt;SEP&gt;"景帝指司马师，宣帝长子，早逝无后嗣。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879</data>
+      <data key="d3">[{"level": 0, "cluster": 5}]</data>
+    </node>
+    <node id="&quot;司徒高柔&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"文中提到的官员机构。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;中领军&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"文中提到的军事领导职务。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;太尉蒋济&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指代具体人物，与曹魏政权有直接关系。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;皇太后&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"文中提到的人物职位之一，具体未明确说明。"&lt;SEP&gt;"皇太后是指皇帝的母亲或祖母，享有崇高地位和权力。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526&lt;SEP&gt;chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;大将军爽&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"文中提到的军事领导职务，被废除。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;黄门张当&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与曹爽有直接关系的人。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;桓范&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"劝说曹爽的人物之一。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;洛水浮桥&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿屯兵之地。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;嘉平元年春正月甲午&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"废除曹爽兄弟的事件发生时间。"</data>
+      <data key="d2">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+    </node>
+    <node id="&quot;发爽与何晏等反事&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指代曹爽及其党羽谋反的事件。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;曹真之勋&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指曹真的功绩，蒋济认为应该祭祀。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;鲁芝、杨综&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司马懿的手下，在曹爽被杀时劝谏司马懿。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;天子以帝为丞相&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指皇帝任命司马懿为丞相的事件。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;九锡之礼&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"古代帝王赐给大臣的一种荣誉，象征着极高的地位和权力。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;洛阳&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"曹魏时期的重要城市，是政治中心。"&lt;SEP&gt;"洛阳为西晋的都城，接收了孙皓的投降并处理战后事宜。"&lt;SEP&gt;"魏国的都城，军队出发的地方。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e&lt;SEP&gt;chunk-e07e0f0945c27edf5f639ca2099c9a50&lt;SEP&gt;chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;令狐愚、王凌贰于帝&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指兖州刺史令狐愚与太尉王凌背叛司马懿的事件。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;吴人塞涂水&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"王凌诈称吴国军队堵塞了涂水，请求发兵讨伐。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;贾逵庙&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"位于贾逵墓地旁的祠堂。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;安平郡公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马懿被封为安平郡公，这是极高的爵位。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;宣王&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司马懿死后追尊的称号之一。"&lt;SEP&gt;"宣王即司马懿，西晋的奠基人之一。"&lt;SEP&gt;"文中提到的历史人物，倚重山甫以享中兴之业。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e&lt;SEP&gt;chunk-41ba236519baa8fba85c3d55e9c809c0&lt;SEP&gt;chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+      <data key="d3">[{"level": 0, "cluster": 4}, {"level": 1, "cluster": 9}]</data>
+    </node>
+    <node id="&quot;文贞、文宣&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指司马懿去世后获得的谥号变化。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;首阳山为土藏&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"司马懿为自己准备的陵墓，位于首阳山。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;高原&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"司马懿的陵寝地名。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;高祖庙&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"司马懿死后建立的宗庙名称。"</data>
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+    </node>
+    <node id="&quot;太子&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与帝关系良好，在关键时刻保护了帝。"</data>
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;元&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司马懿长子，字子元，有风彩和大略，曾任散骑常侍、中护军等职。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+      <data key="d3">[{"level": 0, "cluster": 5}]</data>
+    </node>
+    <node id="&quot;夏侯玄&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与何晏齐名，魏景初年间被任命为散骑常侍。"&lt;SEP&gt;"被司马元密谋废黜的人物之一。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;何晏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与司马元和夏侯玄齐名，有美誉。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;宣穆皇后&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"宣帝之妻，去世后司马元以孝闻名。"&lt;SEP&gt;"宣穆皇后是司马懿的妻子张氏在西晋时所受封的称号。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;文帝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文帝即曹丕，在文中被提及封赏司马炎为北平亭侯。"&lt;SEP&gt;"继承帝位的人，处理了追加谥号的事宜。"&lt;SEP&gt;"魏国君主，在司马元辅政期间与其有互动关系。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;伊尹&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"古代贤臣，此处用于比喻宣帝之死后的继任者。"&lt;SEP&gt;"商朝时期的重要政治家和改革者，曾放逐太甲以安定殷商。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+    </node>
+    <node id="&quot;伊陟&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"伊尹之后的贤臣，此处指司马元继承宣帝职位。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;长平乡侯&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"因功被封为长平乡侯，食邑千户。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;卫将军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"加官卫将军，显示其地位提升。"&lt;SEP&gt;"官职名，在景帝去世时由文中人物担任。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;抚军大将军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"辅政时的职位，后改任大将军。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;侍中&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"与大将军一同加封的官职。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;都督中外诸军、录尚书事&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"统率内外军队，管理尚书事务。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;毌丘俭&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"举兵作乱的镇东大将军。"&lt;SEP&gt;"镇东将军，与文钦共同抵御诸葛恪。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;文钦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"举兵作乱的扬州刺史。"&lt;SEP&gt;"扬州刺史，参与抵抗诸葛恪的行动。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f&lt;SEP&gt;chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;张缉&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"后父光禄大夫，与李丰一同被处死。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;苏铄&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"黄门监，在阴谋中被捕。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;乐敦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"永宁署令，在阴谋中被捕。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;刘宝贤&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"冗从仆射，参与阴谋被处死。"</data>
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+    </node>
+    <node id="&quot;霍光&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"历史上有匡佐之功，被用来比较帝的贡献。"&lt;SEP&gt;"西汉时期的权臣，废黜昌邑王刘贺，立汉宣帝刘询为皇帝。"</data>
+      <data key="d2">chunk-3158625a78b92daec26ccc9cbd6fb100&lt;SEP&gt;chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;郭怀、袁信等&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被指控参与淫戏的宫廷艺人。"</data>
+      <data key="d2">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;清商令令狐景&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"因谏言而遭受酷刑的大臣。"</data>
+      <data key="d2">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;庞熙&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"因谏言而遭受皇帝怒斥的大臣。"</data>
+      <data key="d2">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;彭城王据&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太祖之子，被提议为继承人但未被立为帝。"</data>
+      <data key="d2">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;东海定王&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"明帝之弟，其子高贵乡公髦最终被立为皇帝。"</data>
+      <data key="d2">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+    </node>
+    <node id="&quot;高贵乡公髦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被立为新皇帝的明帝之侄。"</data>
+      <data key="d2">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+    </node>
+    <node id="&quot;吕召&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中的历史人物，与宣王并列提及。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;山甫&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"宣王倚重的人物，未明确具体身份。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;公&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中指代的忠诚辅佐之人，未明确定义。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;伊挚&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中的历史人物，保乂殷邦。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;公旦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中的历史人物，绥宁周室。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;黄轩五代之主&quot;">
+      <data key="d0">"REGIME"</data>
+      <data key="d1">"文中提到的古代帝王系列。"&lt;SEP&gt;"颛顼、高辛等帝王系列。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;颛顼&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"黄轩五代之一，受学于绿图。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;绿图&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"颛顼的学习对象。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;高辛&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"黄轩五代之一，问道于柏招。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;柏招&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"高辛的求教对象。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;周成&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中的帝王，旦望作辅。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;王肃&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"劝帝自行征讨毌丘俭、文钦的人之一。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;傅嘏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"劝帝自行征讨毌丘俭、文钦的人之一。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;钟会&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"劝帝自行征讨毌丘俭、文钦的人之一。"&lt;SEP&gt;"钟会为镇西将军，率兵从骆谷袭击汉中。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50&lt;SEP&gt;chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;太后令移檄郡国&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"毌丘俭、文钦矫太后命令发布的文书。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;荆山之璞&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"文中用来比喻人才的地方或物象。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;颜冉&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中提到的贤才，未明确具体身份。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;仲尼&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"即孔子，文中的引述者。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;淮南将士&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"毌丘俭和文钦的部下士兵。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;史招&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"毌丘俭的手下，投降于帝军。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;李绩&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"毌丘俭的手下，先后投降于帝军。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;项城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"毌丘俭和文钦移入的地点。"</data>
+      <data key="d2">chunk-41ba236519baa8fba85c3d55e9c809c0</data>
+    </node>
+    <node id="&quot;邓艾&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"竞州刺史，受命督太山诸军进屯乐嘉。"&lt;SEP&gt;"邓艾为魏国征西将军，负责攻打姜维。"&lt;SEP&gt;"邓艾是魏国将领，曾率军攻破蜀汉。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05&lt;SEP&gt;chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;钦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与帝对阵的将领，后败走吴国。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;鸯&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"钦之子，勇冠三军，在战斗中表现英勇。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;太山诸军&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"邓艾督领的军队机构。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;乐嘉&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"邓艾进屯之地，帝轻造之处。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;安风津都尉&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"追捕并斩杀文钦的人。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;俭&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与文钦有关联的将领，在钦败后弃众宵遁淮南。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;张良&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"历史上有匡佐之功，被用来比较帝的贡献。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;司马琏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"左长史，督骁骑八千翼而追之。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;乐林&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"将军，督步兵继其后。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;魏景初二年&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"封新城乡侯的时间点。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;正始初&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"为洛阳典农中郎将的时间点。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;骆谷&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"伐蜀时的行军路线之一。"&lt;SEP&gt;"位于长安以南，文中人物曾在此布疑兵迷惑敌人。"&lt;SEP&gt;"钟会从这里进攻汉中地区。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05&lt;SEP&gt;chunk-0aab18802c20dd9828d38ec762aecff5&lt;SEP&gt;chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;兴势&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"伐蜀时军队驻扎之地。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;三岭&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"费祎驰兵争险之处。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+    </node>
+    <node id="&quot;句安&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"蜀汉将领，在麹地被郭淮围攻后投降魏军。"&lt;SEP&gt;"被郭淮攻于麹的将领。"</data>
+      <data key="d2">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05&lt;SEP&gt;chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;郭淮&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"魏国征西将军，在对抗姜维时有重要表现。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;安西将军、持节&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"官职名，由文中人物担任，负责关中地区的军事事务。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;长城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于麹地附近，是郭淮与姜维交战时的战场之一。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;安东将军、持节&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"官职名，由文中人物担任，负责镇守许昌地区。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;陈泰&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"仆射，在事件后被召见并提出建议。"&lt;SEP&gt;"雍州刺史，在姜维进攻时有军事行动建议。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;狄道&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于陇右地区，是蜀汉将领姜维曾扬言要攻打的地方。"&lt;SEP&gt;"邓艾从这里进攻姜维所在的沓中地区。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50&lt;SEP&gt;chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;新平羌胡叛乱&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"发生在文中人物镇守期间的一次少数民族反叛事件。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;灵州&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于关中地区，是文中人物击败羌胡后耀兵之地。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;毌丘俭、文钦之乱&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"发生在魏国东部的一次军事叛乱事件。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;高都侯&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"封号，因参定策而获得的爵位。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;大将军加侍中&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"高级军事和政治职位，辅政并有特殊权力。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;诸葛诞&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"诸葛诞在寿春城内叛乱，最终被司马炎击败并处决。"&lt;SEP&gt;"魏国镇东大将军，在淮南发动叛乱。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5&lt;SEP&gt;chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;乐綝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"扬州刺史，在诸葛诞叛乱时被杀。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;青、徐、荆、豫&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"四个州名，文中提到的征兵区域。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;项&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于淮北地区，是东征军队集结地之一。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;丘头&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于淮南地区，是东征时进军地点之一。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;文钦、唐咨、全端、全怿等三万余人&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴国派来救援诸葛诞的军队将领及其人数。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5</data>
+    </node>
+    <node id="&quot;硃异&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴国将领，在黎浆与魏军交战时被击败。"&lt;SEP&gt;"硃异率领军队与石苞和州泰对抗。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5&lt;SEP&gt;chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;都陆&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"位于淮南地区，是吴军留辎重之地。"&lt;SEP&gt;"都陆是胡烈袭击并焚毁敌军粮运的地方。"</data>
+      <data key="d2">chunk-0aab18802c20dd9828d38ec762aecff5&lt;SEP&gt;chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;石苞&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司徒、乐陵公，在二月去世。"&lt;SEP&gt;"监军石苞参与了对硃异的军事行动。"&lt;SEP&gt;"石苞曾任司徒，在铭飨中被列名。"&lt;SEP&gt;"镇东将军，负责应对萧慎的诈降。"&lt;SEP&gt;"骠骑将军，后被封为大司马、乐陵公。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3&lt;SEP&gt;chunk-44b09d9164f614c4e39dc971953430a6&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5&lt;SEP&gt;chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;衮州刺史&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"衮州刺史是州泰担任的官职，负责抵御硃异军队。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;州泰&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"州泰作为衮州刺史参与了对硃异的军事行动。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;胡烈&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"右将军胡烈参与了讨伐叛逆的钟会。"&lt;SEP&gt;"泰山太守胡烈以奇兵袭击都陆，焚烧了敌军粮草。"&lt;SEP&gt;"胡烈担任征蜀护军，参与攻打蜀汉。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-e07e0f0945c27edf5f639ca2099c9a50&lt;SEP&gt;chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;黎浆&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"黎浆是硃异轻兵到达的地点。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;司马炎（帝）&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司马炎对寿春之战有详细的军事策略和部署。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;全怿母（孙权女）&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"全怿的母亲是孙权的女儿，在吴国犯了罪后投奔魏国。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;全端兄子祎及仪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"奉其母亲来投奔司马炎的两人，后来被派遣去迷惑静兄弟。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;静兄弟五人&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"静及其四位兄弟率领部众投降了司马炎。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;寿春城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"诸葛诞等人在寿春城内叛乱，最终被攻破。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;长围&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指包围寿春城的军事行动。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;唐咨、孙弥、徐韶等&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"吴国将领及其部下投降司马炎。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;丘头（武丘）&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"魏帝将丘头改名为武丘，以表彰司马炎的武功。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;晋公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"天子封司马炎为晋公，并加九锡，进位相国。"&lt;SEP&gt;"晋公是司马昭的封号之一，在伐蜀后被授以相国总百揆之职。"&lt;SEP&gt;"晋国的最高统治者，接受九锡之礼。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-c8f5c114d090c46892d6db7b457df6dc&lt;SEP&gt;chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;三河&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"吴兵被迁徙到三河地区。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;并州之太原上党西河乐平新兴雁门、司州之河东平阳八郡&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"这些地方被封给司马炎作为晋国的领土。"</data>
+      <data key="d2">chunk-44b09d9164f614c4e39dc971953430a6</data>
+    </node>
+    <node id="&quot;李昭&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"受命于天子，负责调动军队。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+      <data key="d3">[{"level": 0, "cluster": 6}]</data>
+    </node>
+    <node id="&quot;王沈&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"侍中，参与告知司马昭天子意图的事件。"&lt;SEP&gt;"王沈为镇南将军，晋初任御史大夫。"&lt;SEP&gt;"王沈是晋朝初期的重要官员。"&lt;SEP&gt;"王沈曾任骠骑将军，在铭飨中被列名。"&lt;SEP&gt;"骠骑将军博陵公，卒于壬子日。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879&lt;SEP&gt;chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+      <data key="d3">[{"level": 0, "cluster": 7}]</data>
+    </node>
+    <node id="&quot;王业&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"中护军，后任尚书左仆射。"&lt;SEP&gt;"散骑常侍，与王沈一同告知司马昭天子意图。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-1476c172998fa25613c786d8bee43dde</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;王经&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"尚书，在事件后被杀。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;贾充&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"中护军贾充正法律，并被派遣督诸军据汉中。"&lt;SEP&gt;"卫将军，后升任车骑将军、鲁公。"&lt;SEP&gt;"护军，参与应对天子进攻相府的行动。"&lt;SEP&gt;"贾充为中护军，晋初任卫将军。"&lt;SEP&gt;"贾充曾任司空，在铭飨中被列名。"&lt;SEP&gt;"车骑将军，后任司空。"&lt;SEP&gt;"车骑将军，曾任都督秦、凉二州诸军事及司空。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3&lt;SEP&gt;chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-1476c172998fa25613c786d8bee43dde&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879&lt;SEP&gt;chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-b1223f682e976a4d82847d0d399b6f91</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;成济&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太子舍人，刺杀了天子。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;荀顗&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司空荀顗负责定礼仪之事。"&lt;SEP&gt;"太尉、临淮公，在四月去世。"&lt;SEP&gt;"荀顔曾任太尉，在铭飨中被列名。"&lt;SEP&gt;"陈泰的舅父，负责将陈泰带到司马昭处。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;太后&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"去世后影响了皇帝的行为和政策制定。"&lt;SEP&gt;"在事件中下令处理相关事宜。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;汉昌邑王&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被废黜的历史人物，与文中提到的‘此兒’情况类似。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;燕王宇之子常道乡公璜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被立为新帝。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;高柔&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太尉，负责向司马昭授予相国印绶。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;郑冲&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司空，负责致晋公茅土九锡。"&lt;SEP&gt;"太保郑冲总而裁焉，在礼仪、法律和官制的讨论中起协调作用。"&lt;SEP&gt;"太保，后升任太傅、寿光公。"&lt;SEP&gt;"太傅、寿光公，在闰月去世。"&lt;SEP&gt;"郑冲为太保，在文中被提及奉策命于晋王。"&lt;SEP&gt;"郑冲曾任太傅，在铭飨中被列名。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3&lt;SEP&gt;chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879&lt;SEP&gt;chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;肃慎&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"古代东北地区的部落，向大将军府献贡品。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;萧慎&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴国吉阳督，假装投降石苞。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;相国印绶&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"天子授予司马昭的职位和象征物。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;晋公茅土九锡&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"天子给予司马昭的一种特殊待遇，包括土地、礼器等。"</data>
+      <data key="d2">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+    </node>
+    <node id="&quot;蜀&quot;">
+      <data key="d0">"REGIME"</data>
+      <data key="d1">"蜀指三国时期的蜀汉政权。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;诸葛绪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"诸葛绪是雍州刺史，在武街阻断姜维的退路。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;王颀&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"天水太守王颀负责攻击姜维的营地。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;牵弘&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"凉州刺史，讨伐北地胡寇并阵亡于青山。"&lt;SEP&gt;"陇西太守牵弘拦截姜维部队前进路线。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50&lt;SEP&gt;chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;杨颀&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"金城太守杨颀进攻甘松地区。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;邓敦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"将军邓敦因认为蜀汉不可讨伐而被斩首示众。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;王含&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"前将军王含在乐城被围困。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;蒋斌&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"步将蒋斌在汉城被攻击。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;易恺&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"步将易恺进攻蒋斌所在的汉城。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;刘禅&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"刘禅为蜀汉末代皇帝，向魏国投降。"&lt;SEP&gt;"蜀汉的末代皇帝，昏庸无能。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+      <data key="d3">[{"level": 0, "cluster": 2}]</data>
+    </node>
+    <node id="&quot;沓中&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"姜维驻扎的地方，被邓艾围攻。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;武街&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"诸葛绪阻断姜维退路的位置。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;斜谷&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"钟会进入蜀地的通道之一。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;乐城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"王含被围困的地方。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;阳安&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"胡烈攻陷关城的位置。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;剑阁&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"姜维与张翼、廖化联合防守的要塞。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;强川&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"王颀追击姜维的地方。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;甘松&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"杨颀进攻的目标地。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;汉城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"蒋斌被攻击的地点。"</data>
+      <data key="d2">chunk-e07e0f0945c27edf5f639ca2099c9a50</data>
+    </node>
+    <node id="&quot;王室之难&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指发生在宫廷内部的变故。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;宗庙危而获安&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指在困难时期保护了宗庙的安全。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;社稷坠而复宁&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指国家从动荡中恢复稳定。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;相国&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"加于群后的崇高职位，代表权力和地位的提升。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;齐鲁&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"古代中国东部地区的两个重要诸侯国。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;东夷西戎南蛮北狄&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"指周边不同民族或部落。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;海隅幽裔&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"边远地区，远离中原的偏远地带。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;庸蜀未宾蛮荆作猾&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"指西南地区的叛乱和骚扰事件。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;并州之太原上党西河乐平新兴雁门司州之河东平阳弘农雍州之冯翊&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"晋公被封的十郡，涵盖山西、河南及陕西部分地区。"</data>
+      <data key="d2">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+    </node>
+    <node id="&quot;使持节、兼司徒、司隶校尉陔&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"负责向晋公授予印绶和策书等重要文书的人。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;金兽符第一至第五&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一种重要的信物，用于证明身份或传达命令。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;竹使符第一至第十&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"另一种重要的信物，与金兽符一起使用以确保命令的合法性。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;玄土&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"象征土地和权力的一种颜色，用于封赐晋公。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;白茅&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"用作包裹或垫底物，象征纯洁与尊重。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;周召&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指西周时期的两位著名大臣周公和召公。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;酂侯萧何&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"汉朝初期的重要功臣之一，曾任相国。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;大辂、戎辂各一，玄牡二驷&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"晋公被赐予的车马和牲畜，象征权力与地位。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;衮冕之服，赤舄副焉&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"晋公被赐予的服饰和鞋子，代表其尊贵身份。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;轩悬之乐、六佾之舞&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"晋公被赐予的音乐与舞蹈表演形式，象征文化地位。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;硃户以居&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"晋公居住的地方，因其特殊身份而获得的一种荣誉。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;纳陛以登&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"晋公被赐予的特权，允许他通过特定的台阶进入宫殿。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;武贲之士三百人&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"晋公被赐予的一支精锐部队，用于保护和执行命令。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;鈇钺各一&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"象征权力与军事指挥权的武器。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;彤弓一、彤矢百，ＪＦ弓十、ＪＦ矢千&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"晋公被赐予的弓箭，用于军事行动和仪式。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;秬鬯一卣，圭瓚副焉&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"一种祭祀用酒器及其配套器具，象征宗教与政治权力。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;司空郑冲&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"晋国的重要官员，负责劝说晋公接受封赏。"</data>
+      <data key="d2">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+    </node>
+    <node id="&quot;盛勋&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中提到的‘明公盛勋’指的是司马昭在伐蜀中的功绩。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;诸葛瞻&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"诸葛瞻为蜀汉将领，在绵竹之战中被邓艾所杀。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;司徒&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司徒是由尚书令李胤担任的官职。"&lt;SEP&gt;"钟会被封为司徒，后因谋反被杀。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;卫瓘&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"卫瓘是监军，在平定钟会之乱中立功。"&lt;SEP&gt;"征东大将军，转任征北大将军并都督幽州诸军事。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;邵悌&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"西曹属，曾提醒司马昭注意钟会不可信。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;晋宣王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"追加舞阳宣文侯为晋宣王，是司马懿的封号之一。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;晋景王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"追加舞阳忠武侯为晋景王，也是司马懿的封号之一。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;裴秀&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司空、巨鹿公，泰始年间人物。"&lt;SEP&gt;"尚书仆射裴秀议官制，参与制定晋国制度。"&lt;SEP&gt;"尚书令，后被封为巨鹿公。"&lt;SEP&gt;"曾任尚书令，后升任司空。"&lt;SEP&gt;"裴秀为议郎，晋初任尚书令、光禄大夫。"&lt;SEP&gt;"裴秀曾任司空，在铭飨中被列名。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3&lt;SEP&gt;chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-1476c172998fa25613c786d8bee43dde&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879&lt;SEP&gt;chunk-a8bdd53d6e64159a8842860bfcde7ee9&lt;SEP&gt;chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;徐劭&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被派遣至吴，传达平蜀之事，并送马锦等物。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;孙彧&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与徐劭一同出使吴国，传达平蜀之事。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;孙皓&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"东吴末代君主，曾率军趋寿阳。"&lt;SEP&gt;"东吴末代皇帝，在司马昭伐蜀后派遣纪陟来聘。"&lt;SEP&gt;"孙皓是东吴末代君主，向西晋投降。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-1476c172998fa25613c786d8bee43dde&lt;SEP&gt;chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;纪陟&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被派往魏国进行访问，并献上方物。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+    </node>
+    <node id="&quot;文王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马昭死后，谥号为文王。"&lt;SEP&gt;"文王即司马昭，是西晋开国皇帝武帝的父亲。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;武帝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指晋朝开国皇帝司马炎，受禅后追尊其父司马昭为太祖。"&lt;SEP&gt;"武帝即司马炎，晋朝开国皇帝，文帝长子。"</data>
+      <data key="d2">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;太祖&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太祖指曹操，文中提到他以雄才大略成就事业。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;世宗&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"世宗即曹丕，在文中被提及继承文帝之位。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;世祖&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"世祖指魏明帝，文中提到他平定了灵关的混乱。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;武皇帝&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"武皇帝指司马炎，字安世，晋朝开国之君。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;何曾&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"丞相，后升任太尉、郎陵公。"&lt;SEP&gt;"何曾为魏司徒，晋初任丞相。"&lt;SEP&gt;"何曾曾任太保，在铭飨中被列名。"&lt;SEP&gt;"太保，领司徒。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-ac60587965e547f9823786ef38dd5ea3&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5&lt;SEP&gt;chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;北平亭侯&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"魏嘉平中，司马炎因功绩封此爵位。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;给事中&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马炎历任的官职之一。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;奉车都尉&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马炎历任的官职之一。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;中垒将军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马炎历任的官职之一。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;中护军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"司马炎历任的官职之一，后升迁为假节。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;晋王&quot;">
+      <data key="d0">"REGIME"</data>
+      <data key="d1">"司马炎被封为晋国之主，后成为晋朝开国皇帝。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;南阳&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"文中提到轩悬之乐大启于南阳。"</data>
+      <data key="d2">chunk-5538735b1e9e2f38b2e197c849086879</data>
+    </node>
+    <node id="&quot;泰始元年&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"泰始元年是指西晋武帝司马炎即位后的第一个年号纪年。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;南郊&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"南郊是古代举行祭祀天地仪式的地方，位于都城南部。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;匈奴南单于&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"匈奴南单于是指居住在中国北方的匈奴部落首领之一。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;洛阳宫&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"洛阳宫是西晋时期的重要宫殿建筑群，位于当时的都城洛阳。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;太极前殿&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"太极前殿是洛阳宫中的重要殿堂，用于举行重大仪式和庆典活动。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;景王&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"景王即司马师，是西晋的重要人物，其父为宣王。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;魏氏诸王&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"魏氏诸王指的是曹魏时期的各个封爵的王室成员。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;陈留王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"陈留王是被废黜的魏国皇帝曹奂在西晋时所受封的称号。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;鄴宫&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"鄴宫位于邺城，是曹魏时期的重要宫殿建筑群。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;安平王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"安平王是司马孚被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;平原王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"平原王是司马干被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;扶风王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"扶风王是司马亮被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;东莞王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"东莞王是司马伷被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;汝阴王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"汝阴王是司马骏被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;梁王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"梁王是司马肜被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;琅邪王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"琅邪王是司马伦被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;乐安王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"乐安王是司马鉴被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;燕王&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"燕王是司马几被封的爵位。"</data>
+      <data key="d2">chunk-99582519ac7f4a8b4d30ad7c6455de2b</data>
+    </node>
+    <node id="&quot;文&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"沛王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;泰&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"陇西王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;权&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"彭城王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;绥&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"范阳王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;遂&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"济南王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;逊&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"谯王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;睦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"中山王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;凌&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"北海王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;斌&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"陈王，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;洪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"河间王，皇从父兄，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;楙&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"东平王，皇从父弟，曹魏宗室成员之一。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;乐陵公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"石苞因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;陈骞&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"车骑将军，后被封为高平公。"&lt;SEP&gt;"陈骞曾任太尉，在铭飨中被列名。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;高平公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"陈骞因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;鲁公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"贾充因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;巨鹿公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"裴秀因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;荀勖&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"侍中，后被封为济北公。"&lt;SEP&gt;"荀勖曾任中书监，在铭飨中被列名。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;济北公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"荀勖因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;寿光公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"郑冲因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;王祥&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太尉，后升任太保、睢陵公。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;睢陵公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"王祥因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;郎陵公&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"何曾因功绩被封的爵位。"</data>
+      <data key="d2">chunk-ac60587965e547f9823786ef38dd5ea3</data>
+    </node>
+    <node id="&quot;陈留王操&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"陈留王即曹操的后代或相关人物，在诏书中被提及。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;济南王遂&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"济南王，薨于六月壬申日。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;谯王逊&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"谯王，薨于戊戌日。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;太庙&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"营建中的太庙，使用了荆山的木材和华山的石头。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;舜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"古代帝王，其葬礼影响了当时的政策制定。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;禹&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"古代帝王，其葬礼影响了当时的政策制定。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;右将军官&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"被省去的职位。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;皇甫陶&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"右将军，与皇帝争言被郑徽上表请罪。"&lt;SEP&gt;"散骑常侍之一，上书谏诤。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde&lt;SEP&gt;chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;傅玄&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"散骑常侍之一，上书谏诤。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;大晋&quot;">
+      <data key="d0">"REGIME"</data>
+      <data key="d1">"继三皇之踪的政权，受禅于魏。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;圜丘、方丘&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"祭祀场所，在南、北郊合并。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;山阳公国督军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"被罢免的职位。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;景帝夫人夏侯氏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"追尊为景怀皇后。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;李憙&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被任命为太子太傅。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;白龙&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"在弘农渑池出现两次的白色龙。"&lt;SEP&gt;"在梁国出现两次。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4&lt;SEP&gt;chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;皇太子衷&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"立为皇太子，诏书中提及。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;张掖太守焦胜&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"上言发现玄石的地方官员。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;氐池县大柳谷口的玄石&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"白画成文的玄石，被认为是吉祥之兆。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;都护将军&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"被罢免的职位。"</data>
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;太尉何曾&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曾任太尉，后被任命为太保。"&lt;SEP&gt;"被任命为太保。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9&lt;SEP&gt;chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+    </node>
+    <node id="&quot;禄&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"古代官员的俸禄制度，文中提到需要增加官吏的俸禄。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;王公&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"指朝廷中的高级官员或贵族，文中提到赐予不同等级的丝绸。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;义阳王望&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"原任太尉，后由荀顗接替此职。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d3">[{"level": 0, "cluster": 1}]</data>
+    </node>
+    <node id="&quot;司空荀顗&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曾任司空，后转任司徒。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;河津亭侯孔震&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"宗圣侯孔震被改封为奉圣亭侯。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;山阳公刘康&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"来朝见皇帝的山阳公，即刘康。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;藉田&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"皇帝举行耕作仪式的地点。"&lt;SEP&gt;"皇帝亲耕的地方，位于京城附近。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9&lt;SEP&gt;chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;山阳公国相、郎中令等职&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"为山阳公新设的官职和机构。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;王太后&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"皇太后王氏去世的消息被记录在文中。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;太保王祥&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曾任太保，后因病逝世。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;文明皇后王氏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"与皇帝同葬于崇阳陵的皇后。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;东海刘俭&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"因其高尚品行被任命为郎官。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;羊祜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曾任中军将军，后转任尚书左仆射。"&lt;SEP&gt;"羊祜曾任平南将军，在铭飨中被列名。"&lt;SEP&gt;"羊祜被任命为征南大将军。"&lt;SEP&gt;"车骑将军，率军出江陵支援步阐。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9&lt;SEP&gt;chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;王伷&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曾任尚书右仆射。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;崇阳陵&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"崇阳陵是一个地点，可能是某位帝王或贵族的陵墓。"&lt;SEP&gt;"皇太后与文明皇后同葬于此地。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9&lt;SEP&gt;chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;振威、扬威护军官职&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"被撤销的官职，后设立左右积弩将军。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;侯史光&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"受命巡视全国的使者。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;青徐兖豫四州大水&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"发生在秋季的大规模洪水事件。"</data>
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+    </node>
+    <node id="&quot;史光&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"史光是进行巡视的官员。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;青、徐、兗、豫四州大水&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"青、徐、兗、豫四州发生的大规模洪水事件。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;伊洛溢&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"伊洛河泛滥的自然灾害事件。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;太尉义阳王望&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"义阳王望担任太尉，负责军事事务。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;龙陂&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"龙陂是一个地点，可能是军事驻扎地或战略要地。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;荆州刺史胡烈&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"胡烈是荆州的行政长官，曾击败万郁。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;吴将施绩&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"施绩是东吴的一名将领，入侵江夏地区。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;万郁&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"万郁是一名敌对势力的首领，被胡烈击败。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;吴将顾容&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"顾容是东吴的一名将领，入侵郁林地区。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;太守毛炅&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"毛炅担任太守，击败了顾容，并斩杀了刘俊和修则。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;交州刺史刘俊&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"刘俊是被毛炅所杀的东吴官员。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;将军修则&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"修则是被毛炅所杀的东吴将领。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;芍陂&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"芍陂是一个地点，丁奉等入侵的地方。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;安东将军汝阴王骏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"汝阴王骏担任安东将军，与义阳王望共同击退了东吴的军队。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;诏书五条&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"皇帝颁布的关于官员行为准则的法令。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;听讼观&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"听讼观是一个地点，皇帝在此审理案件和囚犯。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;扶南、林邑&quot;">
+      <data key="d0">"REGIME"</data>
+      <data key="d1">"两个向晋朝进贡的外国政权或部落。"</data>
+      <data key="d2">chunk-af76738eb663a8bbad07744710d207f6</data>
+    </node>
+    <node id="&quot;刘猛&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"匈奴首领，曾叛出塞。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;高阳王珪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"曾任尚书右仆射。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;孙秀&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"前将军，率众来奔并被封为骠骑将军、开府仪同三司及会稽公。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;何崇&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"孙秀部将，率领五千人投降。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;董元&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"九真太守，在与吴军交战中阵亡。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;孙宪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"城阳王景度之子，后亦去世。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;郑徽&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"散骑常侍，在皇帝与皇甫陶争言时上表请罪。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;郑袤&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"光禄大夫，后任司空。"&lt;SEP&gt;"司空、密陵侯，在九年春正月去世。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;何桢&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"监军，讨伐匈奴刘猛并取得胜利。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;李恪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"左部帅，在击败刘猛后将其杀死并投降。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;张弘&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"益州牙门，诬陷刺史皇甫晏反叛并杀害之。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;皇甫晏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"益州刺史，在张弘的诬告下被杀。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;步阐&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴西陵督，投降晋朝并被封为卫将军、开府仪同三司及宜都公。"&lt;SEP&gt;"吴西陵督，率众来降。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;泰始&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"晋武帝司马炎年号时期，标志着晋朝初期的重要事件。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;西陵&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"吴国督府所在地，步阐率众来降之处。"</data>
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+    </node>
+    <node id="&quot;反者&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"文中提到的谋反之人，被杀并传首京师。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;弘&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"因伏诛而夷三族的人。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;陆抗&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴将，攻伐步阐。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;杨肇&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"荆州刺史，迎步阐于西陵。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;徐胤&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"巴东监军，击建平以救步阐。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;隆&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"安平亭侯，被立为安平王。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;祗&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"皇子，被立为东海王，并在六月去世。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;鲁淑&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴将，围弋阳，被击败。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;王浑&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"征虏将军，击败鲁淑。"&lt;SEP&gt;"王浑攻克吴寻阳赖乡诸城，并俘获周兴。"&lt;SEP&gt;"被任命为都督扬州诸军事。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5&lt;SEP&gt;chunk-ff0179a3255ac823d318e2d122ba6437&lt;SEP&gt;chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;鲜卑&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"入侵广宁的部落，杀掠五千人。"&lt;SEP&gt;"鲜卑是一个古代北方游牧民族部落。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;珪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"高阳王，在二月去世。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;瑰&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太原王，在三月去世。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;嵇喜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太守，击破吴将孙遵和李承的军队。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;骏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"镇西将军、汝阴王，讨伐凉州虏。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;杨氏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"杨氏被立为皇后，皇帝大赦天下。"&lt;SEP&gt;"皇后，在七月去世。"&lt;SEP&gt;"立为皇后，赐予赦免和赏赐。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-323d5105ee319a9f704f1215d4fdcbd5&lt;SEP&gt;chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;孟泰&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴平虏将军，率众投降晋朝。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;孙遵&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴将，率领军队侵犯江夏。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;李承&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴将，率领军队侵犯江夏。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;严聪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"威北将军，投降晋朝。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;严整&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"扬威将军，投降晋朝。"</data>
+      <data key="d2">chunk-323d5105ee319a9f704f1215d4fdcbd5</data>
+    </node>
+    <node id="&quot;夏谡&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"夏谡曾任鄴令，以清廉著称。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+      <data key="d3">[{"level": 0, "cluster": 5}]</data>
+    </node>
+    <node id="&quot;安平献王孚&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"安平献王孚在铭飨中被列名。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;齐王攸&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"齐王攸在铭飨中被列名，曾任镇军大将军。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;宣帝庙&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"宣帝庙因追尊为高祖而地位提升。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;景帝庙&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"景帝庙因追尊为世宗而地位提升。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;文帝庙&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"文帝庙因追尊为太祖而地位提升。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;裴頠&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"裴頠被封为钜鹿公。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;河间王洪&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"河间王洪去世后，皇帝赦免五岁刑以下囚犯。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;常山王殷&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"常山王殷去世。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;彭城王权&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"彭城王权去世。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+    </node>
+    <node id="&quot;汝阴王骏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"汝阴王骏被任命为征西大将军。"&lt;SEP&gt;"汝阴王骏被封为征西大将军。"&lt;SEP&gt;"被徙封为扶风王。"</data>
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d&lt;SEP&gt;chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;平南将军羊祜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"平南将军羊祜被封为征南大将军。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;皇甫谧&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被征召为太子中庶子。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;镇军将军杨骏&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"后父，封临晋侯。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;傅询&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"因清白有闻而受赐。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;孟桓&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"因清白有闻而受赐。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;卫将军、扶风王亮&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"被任命为宗师，负责指导宗室事务。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;始平王裕&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"立为皇子后不久去世。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;鲜卑力微&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"由征北大将军卫雚讨伐的部落首领。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;树机能等&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"被平虏护军文淑讨伐的叛乱者。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;吴将邵凯、夏祥&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"率领七千余人投降。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;益、梁八郡水灾&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"导致三百余人死亡，邸阁别仓受损。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;中山王睦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"因罪废为丹水侯。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;扶风王亮&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"被徙封为汝南王，后任镇南大将军。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;东莞王伷&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为琅邪王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;琅邪王伦&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为赵王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;渤海王辅&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为太原王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;太原王颙&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为河间王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;北海王陵&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为任城王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;陈王斌&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为西河王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;汝南王柬&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为南阳王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;济南王耽&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为中山王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;河间王威&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"被徙封为章武王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;玮&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"立为始平王，允为濮阳王，该为新都王，遐为清河王。"</data>
+      <data key="d2">chunk-d1dd6e416912d1a8b1dbd5963794d3eb</data>
+    </node>
+    <node id="&quot;景献皇后羊氏&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"景献皇后羊氏是被祔葬于峻平陵的皇后。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;高阳王缉&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"高阳王缉在秋七月去世。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;范阳王绥&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"范阳王绥在秋七月去世。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;荆、扬郡国二十&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"荆、扬郡国二十地发生了严重的水灾。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;大傅何曾&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"大傅何曾在九月被任命为太宰。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;太宰&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"太宰是高级官职，由何曾任此职。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;尚书令李胤&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"尚书令李胤在九月被任命为司徒。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;征北大将军卫瓘&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"卫瓘在冬十月被任命为尚书令。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;尚书令&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"尚书令是卫瓘所任之职。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;扬州刺史应绰&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"扬州刺史应绰伐吴皖城，斩首五千级。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;吴皖城&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"吴皖城被扬州刺史应绰攻占并屠杀大量敌人。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;太医司马程据&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太医司马程据说献了雉头裘给皇帝。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;吴昭武将军刘翻&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴昭武将军刘翻来降。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;厉武将军祖始&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"厉武将军祖始来降。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;尚书杜预&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"尚书杜预被任命为都督荆州诸军事。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;征南大将军羊祜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"征南大将军羊祜去世。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;西河王斌&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"西河王斌在十二月去世。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;太宰郎陵公何曾&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"太宰郎陵公何曾在十二月去世。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;虏帅树机能&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"虏帅树机能攻陷凉州，后被马隆击败并斩杀。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;武威太守马隆&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"武威太守马隆受命讨伐树机能。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;白麟&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"白麟在平原出现，被视为祥瑞之兆。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;匈奴都督拔弈虚&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"匈奴都督拔弈虚率领部落归化。"</data>
+      <data key="d2">chunk-ff0179a3255ac823d318e2d122ba6437</data>
+    </node>
+    <node id="&quot;王浚&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"王浚是西晋时期的重要将领，曾平定吴国。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;周浚&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"周浚为西晋官员，参与平定吴国的战役。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;张悌&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"张悌为东吴丞相，在版桥之战中被王浑、周浚击败并斩首。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;琅邪王伷&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"琅邪王伷为西晋官员，在平定吴国时接收了孙皓的投降。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;夏口&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"夏口是东吴的重要据点，被周浚攻破。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;武昌&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"武昌为东吴重镇，在西晋平定吴国时被攻克。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;建鄴之石头&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"建鄴之石头是孙皓投降的地方，位于今天的南京。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;河东&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"河东地区遭受雹灾，影响农作物收成。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;高平&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"高平地区也遭遇雹灾，损害秋稼。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;三河、魏郡、弘农&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"这些地方在夏季遭遇雹灾，破坏了宿麦作物。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;顿丘&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"白麟出现在顿丘地区。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;东夷十国&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"东夷的十个部落归顺西晋政权。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;轲成泥&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"轲成泥是入侵西平、浩亹地区的少数民族部落。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;车师前部&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"车师前部派遣其子入侍，表示臣服于晋朝。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;东夷二十国&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"东夷的二十个部落向西晋进贡。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;鲜卑慕容廆&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"鲜卑慕容廆入侵昌黎地区，对当地造成威胁。"&lt;SEP&gt;"鲜卑慕容廆是被安北将军严询打败的鲜卑部落首领。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e&lt;SEP&gt;chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;秦州&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"秦州在三年春被撤销，并入雍州。"&lt;SEP&gt;"秦州是一个行政区划，被并入雍州。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e&lt;SEP&gt;chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;尚书张华&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"尚书张华为幽州诸军事的都督，在平定吴国后负责北方防御。"</data>
+      <data key="d2">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;安北将军严询&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"安北将军严询在三年三月击败鲜卑，保卫边疆安全。"&lt;SEP&gt;"安北将军严询在昌黎击败鲜卑慕容廆。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e&lt;SEP&gt;chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+    </node>
+    <node id="&quot;马陈骞&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"马陈骞是文中提到的去世的人物之一。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;轩辕&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"轩辕是指天上的星宿区域，有彗星出现于此。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;辽西&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"辽西是鲜卑入侵的地方。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;平州刺史鲜于婴&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"平州刺史鲜于婴负责讨伐鲜卑。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;雍州&quot;">
+      <data key="d0">"INSTITUTION"</data>
+      <data key="d1">"雍州是秦州合并后的行政区划。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;张华&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"张华被任命为都督幽州诸军事。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;太尉、鲁公贾充&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"太尉、鲁公贾充去世。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;司徒、广陆侯李胤&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司徒、广陆侯李胤去世。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;济南&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"白龙两次出现在济南地区。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;东夷二十九国&quot;">
+      <data key="d0">"TRIBE"</data>
+      <data key="d1">"东夷二十九国归顺并献上贡品。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;吴故将莞恭、帛奉&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"吴故将莞恭、帛奉举兵反叛，被嵇喜平定。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;建鄴令&quot;">
+      <data key="d0">"OFFICE"</data>
+      <data key="d1">"建鄴令是被吴故将攻击的对象之一。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;扬州&quot;">
+      <data key="d0">"GEO"</data>
+      <data key="d1">"扬州受到围攻。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;徐州刺史嵇喜&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"徐州刺史嵇喜讨平了叛乱。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;司空齐王攸&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"司空齐王攸被任命为大司马、督青州诸军事。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;镇东大将军、琅邪王伷&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"镇东大将军、琅邪王伷被任命为抚军大将军。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;汝南王亮&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"汝南王亮被任命为太尉。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;光禄大夫山涛&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"光禄大夫山涛被任命为司徒。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;尚书令卫瓘&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"尚书令卫瓘被任命为司空。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;四方水旱甚者无出田租&quot;">
+      <data key="d0">"EVENT"</data>
+      <data key="d1">"诏令对于受灾严重的地区免除田租。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;魏舒&quot;">
+      <data key="d0">"PERSON"</data>
+      <data key="d1">"魏舒被任命为尚书左仆射。"</data>
+      <data key="d2">chunk-9ff45d24e94e590616158ce820549e0e</data>
+    </node>
+    <node id="&quot;曹爽与何晏等反事&quot;">
+      <data key="d2">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d1">"鲁芝和杨综在曹爽被杀时劝谏，表明他们支持曹爽及其党羽。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;公孙文懿&quot;">
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d1">"文本记载帝平定了公孙文懿，并进行了大规模屠杀，二者存在敌对关系。"</data>
+      <data key="d0">"UNKNOWN"</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;王导&quot;">
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d1">"文本记载王导侍坐并讨论前朝得失，二者存在臣子与君主的关系。"</data>
+      <data key="d0">"UNKNOWN"</data>
+      <data key="d3">[{"level": 0, "cluster": 3}]</data>
+    </node>
+    <node id="&quot;宣皇&quot;">
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d1">"文中提到宣皇为天挺之姿应期佐命，表明其对晋朝建立有重要贡献。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;晋朝&quot;">
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d1">"文中提到宣皇为天挺之姿应期佐命，表明其对晋朝建立有重要贡献。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;魏国&quot;">
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d1">"文本记载文帝辅佐政权，表明二者之间存在君臣关系。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;高贵乡公&quot;">
+      <data key="d2">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d1">"文中提到的魏国君主之一，与晋朝有关联事件。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;魏文帝&quot;">
+      <data key="d2">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+      <data key="d1">"文本记载元在魏景初中被封为散骑常侍，与君主存在任命关系。"</data>
+      <data key="d0">"UNKNOWN"</data>
+      <data key="d3">[{"level": 0, "cluster": 5}]</data>
+    </node>
+    <node id="&quot;骠骑将军博陵公&quot;">
+      <data key="d2">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+      <data key="d1">"王沈是骠骑将军博陵公的职位持有者，在其去世时被提及。"</data>
+      <data key="d0">"UNKNOWN"</data>
+      <data key="d3">[{"level": 0, "cluster": 7}]</data>
+    </node>
+    <node id="&quot;太保&quot;">
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d1">"文中记载太尉何曾被任命为太保，二者存在官职变动关系。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;奉圣亭侯&quot;">
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d1">"文中提到宗圣侯孔震被改封为奉圣亭侯，表明其爵位变化。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;孔震&quot;">
+      <data key="d2">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d1">"文中提到宗圣侯孔震被改封为奉圣亭侯，表明其爵位变化。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;司马炎&quot;">
+      <data key="d2">chunk-1476c172998fa25613c786d8bee43dde</data>
+      <data key="d1">"文本记载孙秀率众来奔，并被封为骠骑将军、开府仪同三司及会稽公，表明与晋朝皇帝存在任命关系。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;郑冲等多人&quot;">
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+      <data key="d1">"文本记载这些人在铭飨中被列名，表示他们与铭飨活动有关联。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <node id="&quot;铭飨&quot;">
+      <data key="d2">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+      <data key="d1">"文本记载这些人在铭飨中被列名，表示他们与铭飨活动有关联。"</data>
+      <data key="d0">"UNKNOWN"</data>
+    </node>
+    <edge source="&quot;宣帝&quot;" target="&quot;景帝&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"景帝为宣帝长子，继承父业，二者存在父子关系。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;宣帝&quot;" target="&quot;元&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载元是宣帝长子，继承了父亲的事业和地位。"</data>
+      <data key="d6">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;魏武帝&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载曹操多次征召司马懿，二人存在君臣关系及军事合作。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;南阳太守杨俊&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"杨俊评价年轻的司马懿为非常之器，显示了对后者的高度认可。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;尚书清河崔琰&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"崔琰与司马懿兄长关系密切，并对其能力有高度评价，间接反映了司马懿的能力和影响力。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;刘备&quot;">
+      <data key="d4">5.0</data>
+      <data key="d5">"文本记载司马懿建议曹操趁机攻打蜀汉，显示了他对刘备的军事行动有所关注。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;孙权&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"文本记载司马懿建议曹操利用孙权与刘备之间的矛盾，显示了他对东吴的战略认识。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;胡修&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"司马懿曾评价胡修为不可居边，并预言其投降关羽，显示出对地方官员的深刻洞察力。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;傅方&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"同上，傅方因骄奢被司马懿评价为不可居边，并最终降于关羽。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;孟达&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载司马懿讨伐并斩杀孟达，二者存在敌对关系。"</data>
+      <data key="d6">chunk-0626119b3690436749f3a159594a1bdb</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;诸葛亮&quot;">
+      <data key="d4">17.0</data>
+      <data key="d5">"文本记载二人多次交战，存在军事对抗关系。"&lt;SEP&gt;"文本记载司马懿与诸葛亮在祁山有过军事对抗，二者存在军事对立关系。"</data>
+      <data key="d6">chunk-0626119b3690436749f3a159594a1bdb&lt;SEP&gt;chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;申仪&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文本记载司马懿捕获并处置了怀疑的申仪，二者存在敌对和司法关系。"</data>
+      <data key="d6">chunk-0626119b3690436749f3a159594a1bdb</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;天子&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"皇帝派遣司马懿与蜀汉作战，并给予其指挥权。"</data>
+      <data key="d6">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;征蜀护军秦朗&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"秦朗受命于司马懿，共同防御诸葛亮的军队。"</data>
+      <data key="d6">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;天子以帝为丞相&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"皇帝任命司马懿为丞相，显示了对他的信任与重用。"</data>
+      <data key="d6">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;九锡之礼&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"司马懿被赐予九锡之礼，象征着极高的地位和权力。"</data>
+      <data key="d6">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;令狐愚、王凌贰于帝&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"令狐愚与王凌背叛了司马懿，显示了政治斗争的复杂性。"</data>
+      <data key="d6">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;安平郡公&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"司马懿被封为安平郡公，这是极高的爵位和荣誉。"</data>
+      <data key="d6">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马懿&quot;" target="&quot;宣王&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"司马懿死后追尊的称号之一，显示了其历史地位的重要性。"</data>
+      <data key="d6">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;魏武帝&quot;" target="&quot;张鲁&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"司马懿曾随魏武帝讨伐张鲁，表明二人有共同的敌人和战略目标。"</data>
+      <data key="d6">chunk-c90e3719782f621123d86b5529919f80</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;孙权&quot;" target="&quot;关羽&quot;">
+      <data key="d4">16.0</data>
+      <data key="d5">"文本提到孙权派遣吕蒙击败并俘获关羽，显示两者之间有敌对关系。"</data>
+      <data key="d6">chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;孙权&quot;" target="&quot;司马公&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文本记载孙权出兵声援文懿，并致书表达对司马公的担忧，表明二者存在军事上的对立关系。"</data>
+      <data key="d6">chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;魏武&quot;" target="&quot;帝&quot;">
+      <data key="d4">16.0</data>
+      <data key="d5">"文中记载‘帝’遵从了魏武（曹操）关于迁徙荆州民众的建议，表明二者存在君臣关系和决策咨询关系。"&lt;SEP&gt;"魏武对帝的行为有所关注和评价，表明两者之间有君臣关系。"</data>
+      <data key="d6">chunk-ca22ed63e4b7605766376d7262916dac&lt;SEP&gt;chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;曹仁&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中记载‘帝’建议不要召回曹仁，表明二者存在军事指挥和决策咨询的关系。"</data>
+      <data key="d6">chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;河津亭侯&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文中记载‘帝’被封为河津亭侯，表明人物与爵位存在授封关系。"</data>
+      <data key="d6">chunk-ca22ed63e4b7605766376d7262916dac</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;诸葛公&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载了帝与诸葛公之间的军事对峙关系，以及帝对诸葛公饮食和政务情况的询问。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;关中&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提到帝令军士著软材平底木屐前行以清除蒺藜，然后马步俱进追击诸葛亮至赤岸，显示了人物与地点的军事行动关系。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;辽东太守公孙文懿&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文本记载帝被征召前往京师应对辽东叛乱，表明二者之间存在敌对关系。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;牛金&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提到帝派遣牛金击退蜀将马岱的入侵，并斩首千余人，显示了将军与统帅之间的指挥关系。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;武都氐王苻双、强端&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文本记载苻双和强端率领族人六千余人来降，表明部落首领向魏国投降的关系。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;太尉&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载帝升迁为太尉，表明人物与官职的授任关系。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;天子&quot;">
+      <data key="d4">17.0</data>
+      <data key="d5">"文中多次提到天子追封、诏令等行为，表明二者存在君臣关系。"&lt;SEP&gt;"文中记载帝与天子之间存在直接冲突和权力斗争关系。"</data>
+      <data key="d6">chunk-b1223f682e976a4d82847d0d399b6f91&lt;SEP&gt;chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;太常&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"文中记载帝以太常常林乡邑旧齿见之每拜，显示了对太常的尊敬态度。"</data>
+      <data key="d6">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;诸葛恪&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中记载帝督诸军击诸葛恪，显示了二者之间的军事对抗关系。"</data>
+      <data key="d6">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;津阳门&quot;">
+      <data key="d4">5.0</data>
+      <data key="d5">"文中提到帝送军时经过津阳门，表明此地与帝的活动有关联。"</data>
+      <data key="d6">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;淮阳、百尺二渠&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中记载帝下令修建这些渠道，显示了二者之间的建设关系。"</data>
+      <data key="d6">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;明公&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中记载帝与明公有直接对话，存在君臣关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;胜&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"胜向帝报告司马懿的情况，二者存在信息传递关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;景帝&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"景帝为中护军，参与了废除曹爽兄弟的行动，二者存在合作关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;司徒高柔&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"帝假司徒节行大将军事，二者有直接任命关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;太尉蒋济&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"太尉参与了废除曹爽兄弟的行动，与帝存在合作关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;皇太后&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"皇太后敕如奏施行，二者有直接命令关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;太子&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载太子保护了帝免于灾祸，二者存在庇护关系。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;公孙文懿&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载帝平定了公孙文懿，并进行了大规模屠杀，二者存在敌对关系。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;曹爽&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"在诛杀曹爽时，帝对其支党进行大屠杀，表明两者之间有对立关系。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;王导&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文本记载王导侍坐并讨论前朝得失，二者存在臣子与君主的关系。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;郭怀、袁信等&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"被指控参与淫戏的宫廷艺人受到皇帝庇护。"</data>
+      <data key="d6">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;清商令令狐景&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"因谏言而遭受酷刑的大臣，与皇帝存在对立关系。"</data>
+      <data key="d6">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;庞熙&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"因谏言而遭受怒斥的大臣，与皇帝存在对立关系。"</data>
+      <data key="d6">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;彭城王据&quot;">
+      <data key="d4">5.0</data>
+      <data key="d5">"被提议为继承人但未被立为帝，显示了权力斗争中的复杂性。"</data>
+      <data key="d6">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;邓艾&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"帝派遣邓艾督太山诸军进屯乐嘉，二者存在军事指挥关系。"</data>
+      <data key="d6">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;钦&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"帝与钦在战场上交锋，双方有对抗关系。"</data>
+      <data key="d6">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;王沈&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"告知帝关于天子意图的信息，参与事件处理。"</data>
+      <data key="d6">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;王业&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"与王沈一同告知帝关于天子意图的信息。"</data>
+      <data key="d6">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;贾充&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"在帝的命令下负责应对天子进攻相府的行动。"</data>
+      <data key="d6">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;陈留王操&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"诏书中提到陈留王操尚谦冲，非所以优崇之也，表明两者存在一定的关系。"</data>
+      <data key="d6">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;帝&quot;" target="&quot;济南王遂&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"济南王遂薨，表明与皇帝有直接关系或影响。"</data>
+      <data key="d6">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;孟达&quot;" target="&quot;上庸城&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载孟达驻守于上庸城，并被围攻时坚守此地。"</data>
+      <data key="d6">chunk-0626119b3690436749f3a159594a1bdb</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;诸葛亮&quot;" target="&quot;姜维&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"姜维是诸葛亮的重要将领和军事顾问。"</data>
+      <data key="d6">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;诸葛亮&quot;" target="&quot;杨仪&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"杨仪在诸葛亮死后负责指挥军队撤退，显示其为诸葛亮的亲信。"</data>
+      <data key="d6">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;天子&quot;" target="&quot;辛毗&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"皇帝派遣辛毗持节为军师以制司马懿，显示君臣关系紧密。"</data>
+      <data key="d6">chunk-9463cd93d6daafef59c3af2e4fed727f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;天子&quot;" target="&quot;曹爽&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提到曹爽欲伐蜀、迁太后等行为，表明其在朝政中拥有较大权力，与天子关系密切。"</data>
+      <data key="d6">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;天子&quot;" target="&quot;李昭&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"受命于天子，负责调动军队以应对司马昭的行动。"</data>
+      <data key="d6">chunk-b1223f682e976a4d82847d0d399b6f91</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;杨仪&quot;" target="&quot;魏延&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文本记载了杨仪斩杀魏延并吞并其部众的事实，表明二人之间存在权力斗争的关系。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;长安&quot;" target="&quot;京师&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"文中提到帝从长安运送五百万斛粟到京师以缓解饥荒，显示了两地之间的粮食运输关系。"</data>
+      <data key="d6">chunk-0d14f92c38e51fee9794371cd81f9a50</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;太尉&quot;" target="&quot;义阳王望&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提到义阳王望由太尉转任其他职位，表明其曾任此职。"</data>
+      <data key="d6">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马公&quot;" target="&quot;文懿&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"文中多次提到司马公与文懿之间的战斗和策略对抗，显示双方为敌对关系。"</data>
+      <data key="d6">chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司马公&quot;" target="&quot;上庸&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"文中提到司马公曾攻取上庸，并以此对比当前战役策略，显示两者在历史上的关联性。"</data>
+      <data key="d6">chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;文懿&quot;" target="&quot;襄平&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载文懿据守襄平城，二者存在驻扎关系。"</data>
+      <data key="d6">chunk-c7888bcf143b0a3fc11a44ae606bbb0c</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;太傅&quot;" target="&quot;爽&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提到的曹爽被废除职位，与太傅有直接关联。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;曹爽&quot;" target="&quot;永宁宫&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中提到曹爽迁太后于永宁宫，表明其对宫殿的控制权。"</data>
+      <data key="d6">chunk-27fb2da51d1461ad36b25bdc1be16def</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;爽&quot;" target="&quot;桓范&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"桓范劝说曹爽采取行动，二者有直接建议关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;大将军爽&quot;" target="&quot;黄门张当&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中提到的曹爽与黄门张当有关联，存在共事或信任关系。"</data>
+      <data key="d6">chunk-a6a3d2d030016f29fdbdb807c9d37526</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;鲁芝、杨综&quot;" target="&quot;曹爽与何晏等反事&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"鲁芝和杨综在曹爽被杀时劝谏，表明他们支持曹爽及其党羽。"</data>
+      <data key="d6">chunk-1bce367140b70ec24d4ad7fdd412a01e</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;元&quot;" target="&quot;魏文帝&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载元在魏景初中被封为散骑常侍，与君主存在任命关系。"</data>
+      <data key="d6">chunk-d79e00ff77f5ddeb8a03bc11a0484d9f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;文帝&quot;" target="&quot;魏国&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载文帝辅佐政权，表明二者之间存在君臣关系。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;文帝&quot;" target="&quot;武帝&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文中记载司马炎为文帝长子，并在文帝去世后继位晋王，表明父子关系和继承关系。"</data>
+      <data key="d6">chunk-5538735b1e9e2f38b2e197c849086879</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;伊尹&quot;" target="&quot;霍光&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"两者均在历史上因权臣身份而废黜不当君主，以安定国家。"</data>
+      <data key="d6">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;东海定王&quot;" target="&quot;高贵乡公髦&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"其子最终被立为新皇帝，体现了家族传承的重要性。"</data>
+      <data key="d6">chunk-3158625a78b92daec26ccc9cbd6fb100</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;邓艾&quot;" target="&quot;太山诸军&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"邓艾督领太山诸军进屯乐嘉，二者存在军事指挥关系。"</data>
+      <data key="d6">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;邓艾&quot;" target="&quot;乐嘉&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"邓艾受命进屯于乐嘉，人物与地点有驻扎关系。"</data>
+      <data key="d6">chunk-cad659cf4b2f8a3a2fae08d0bb0c0d05</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;邓艾&quot;" target="&quot;刘禅&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"邓艾攻破蜀汉军队，并迫使刘禅投降，二者存在征服与被征服的关系。"</data>
+      <data key="d6">chunk-f1d21f1c6fbd5ebe429bcab89ed82e07</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;硃异&quot;" target="&quot;石苞&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载石苞与州泰共同抵御了硃异，二者存在军事对抗关系。"</data>
+      <data key="d6">chunk-44b09d9164f614c4e39dc971953430a6</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;硃异&quot;" target="&quot;胡烈&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"胡烈袭击并焚毁了硃异的粮运，二人之间存在敌对关系。"</data>
+      <data key="d6">chunk-44b09d9164f614c4e39dc971953430a6</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;相国&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"文本提到晋公被任命为相国，二者存在授职关系。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;齐鲁&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中提及齐鲁作为古代诸侯国的例子来强调晋公的地位和贡献。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;东夷西戎南蛮北狄&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载这些部落因感义怀惠而内附，与晋公的威望有关联。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;海隅幽裔&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文中提到边远地区的人们来享王德，反映了晋公的影响范围广泛。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;庸蜀未宾蛮荆作猾&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载晋公平定了西南地区的叛乱和骚扰事件，二者存在镇压关系。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;并州之太原上党西河乐平新兴雁门司州之河东平阳弘农雍州之冯翊&quot;">
+      <data key="d4">10.0</data>
+      <data key="d5">"文中提到这些地区被封给晋公作为领地，二者存在封赐关系。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;使持节、兼司徒、司隶校尉陔&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载使持节等官职向晋公授予印绶和策书，二者存在授受关系。"</data>
+      <data key="d6">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;周召&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"文本提到周召作为历史先例，与晋公的封赏有类比关系。"</data>
+      <data key="d6">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;晋公&quot;" target="&quot;酂侯萧何&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"文本提及酂侯萧何的历史事迹，与晋公的封赏形成对比或参照。"</data>
+      <data key="d6">chunk-c8f5c114d090c46892d6db7b457df6dc</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;王沈&quot;" target="&quot;骠骑将军博陵公&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"王沈是骠骑将军博陵公的职位持有者，在其去世时被提及。"</data>
+      <data key="d6">chunk-bd4af21bba0f61af52df5053079ed0e4</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;王室之难&quot;" target="&quot;宗庙危而获安&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载在宫廷内部变故后保护了宗庙的安全，二者存在因果关系。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;王室之难&quot;" target="&quot;社稷坠而复宁&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载国家从动荡中恢复稳定，与宫廷内部的困难事件有直接联系。"</data>
+      <data key="d6">chunk-22e6960a22ff826a0c018dca93a22b7f</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;司徒&quot;" target="&quot;司空荀顗&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文中记载荀顗从司空转为司徒，二者存在官职变动关系。"</data>
+      <data key="d6">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;孙皓&quot;" target="&quot;王浚&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载王浚攻破夏口、武昌后迫使孙皓投降于建鄴之石头，二者存在征服与被征服关系。"</data>
+      <data key="d6">chunk-e89afbe0d96b5ca158e5a104a22f7013</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;太祖&quot;" target="&quot;世宗&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提及太祖雄才成务，而世宗继承其位，二者存在君臣关系及传承关系。"</data>
+      <data key="d6">chunk-5538735b1e9e2f38b2e197c849086879</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;太尉何曾&quot;" target="&quot;太保&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文中记载太尉何曾被任命为太保，二者存在官职变动关系。"</data>
+      <data key="d6">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;崇阳陵&quot;" target="&quot;史光&quot;">
+      <data key="d4">7.0</data>
+      <data key="d5">"史光谒见了崇阳陵，表明他可能在进行某种仪式或巡视活动。"</data>
+      <data key="d6">chunk-af76738eb663a8bbad07744710d207f6</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;青、徐、兗、豫四州大水&quot;" target="&quot;伊洛溢&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"伊洛河泛滥导致了这四个州的大规模洪水事件。"</data>
+      <data key="d6">chunk-af76738eb663a8bbad07744710d207f6</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;太尉义阳王望&quot;" target="&quot;龙陂&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"义阳王望屯于龙陂，表明他在此地负责军事防御或指挥任务。"</data>
+      <data key="d6">chunk-af76738eb663a8bbad07744710d207f6</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;孙秀&quot;" target="&quot;司马炎&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载孙秀率众来奔，并被封为骠骑将军、开府仪同三司及会稽公，表明与晋朝皇帝存在任命关系。"</data>
+      <data key="d6">chunk-1476c172998fa25613c786d8bee43dde</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;夏谡&quot;" target="&quot;魏文帝&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文本记载因夏谡有清称，故赐谷百斛，表明二者存在赏赐关系。"</data>
+      <data key="d6">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;宣皇&quot;" target="&quot;晋朝&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文中提到宣皇为天挺之姿应期佐命，表明其对晋朝建立有重要贡献。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;魏国&quot;" target="&quot;高贵乡公&quot;">
+      <data key="d4">6.0</data>
+      <data key="d5">"文中提到的魏国君主之一，与晋朝有关联事件。"</data>
+      <data key="d6">chunk-c81c7ad8e63c69cbf7e0710a764739cf</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;奉圣亭侯&quot;" target="&quot;孔震&quot;">
+      <data key="d4">8.0</data>
+      <data key="d5">"文中提到宗圣侯孔震被改封为奉圣亭侯，表明其爵位变化。"</data>
+      <data key="d6">chunk-a8bdd53d6e64159a8842860bfcde7ee9</data>
+      <data key="d7">1</data>
+    </edge>
+    <edge source="&quot;郑冲等多人&quot;" target="&quot;铭飨&quot;">
+      <data key="d4">9.0</data>
+      <data key="d5">"文本记载这些人在铭飨中被列名，表示他们与铭飨活动有关联。"</data>
+      <data key="d6">chunk-957d20f5eebcbbff62a6ba6094edcc8d</data>
+      <data key="d7">1</data>
+    </edge>
+  </graph>
+</graphml>
